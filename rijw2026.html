@@ -306,10 +306,42 @@ async function init() {
 
 
   try {
+
+    /*
     const res = await fetch('./DB/RiJW2026-schedule.json');
     if (!res.ok) {
       throw new Error(`賽程 JSON 載入失敗：HTTP ${res.status}`);
     }
+    */
+
+    try {
+      // 優先讀取官方 API
+      const res = await fetch(
+        'https://rtain.jp/schedule/data/rtaijw2026.json',
+        { cache: 'no-cache' }
+      );
+
+      if (!res.ok) {
+        throw new Error(`API HTTP ${res.status}`);
+      }
+
+      data = await res.json();
+      console.log('✅ 官方 API 賽程載入成功');
+
+    } catch (apiError) {
+      // API 失敗，改讀取本機 DB
+      console.warn('⚠️ 官方 API 讀取失敗，改用 Github DB', apiError);
+
+      const res = await fetch('./DB/RiJW2026-schedule.json');
+
+      if (!res.ok) {
+        throw new Error(`Github DB 載入失敗：HTTP ${res.status}`);
+      }
+
+      data = await res.json();
+      console.log('✅ Github DB 賽程載入成功');
+    }
+
 
     const data = await res.json();
     console.log("📦 RiJW2026-schedule.json 頂層欄位：", Object.keys(data ?? {}));
