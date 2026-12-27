@@ -7,12 +7,14 @@
     "startsAt": "2026-12-25T06:00:00.000Z",
     "description": "- この大会は、任天堂の協賛・提携を受けたものではありません。\n- 任天堂が定める[「コミュニティ大会への出場および観戦に関する規約」](https://www.nintendo.co.jp/tournament_guideline/rules.html)をご確認ください。",
     "links": {
-      "twitter": "RTAinJapan",
+      "bids": "https://tracker.rtain.jp/bids/rtaijw2026",
       "bluesky": "rtainjapan.bsky.social",
-      "youtube": "@rtainjapan",
-      "twitch": "rtainjapan"
+      "twitter": "RTAinJapan",
+      "twitch": "rtainjapan",
+      "youtube": "@rtainjapan"
     },
-    "updatedAt": "2026-10-25T11:20:30.448Z",
+    "updatedAt": "2026-12-27T16:01:44.545Z",
+    "trackerEventId": 13,
     "theme": "rij-winter"
   },
   "runs": [
@@ -31,7 +33,8 @@
         }
       ],
       "estimateSeconds": 7500,
-      "setupSeconds": 480
+      "setupSeconds": 2640,
+      "trackerRunId": 1183
     },
     {
       "id": "run-002",
@@ -47,7 +50,15 @@
         }
       ],
       "estimateSeconds": 6900,
-      "setupSeconds": 480
+      "setupSeconds": 660,
+      "trackerRunId": 1193,
+      "commentators": [
+        {
+          "name": "shiro",
+          "twitch": "https://www.twitch.tv/shirokirby",
+          "youtube": "https://www.youtube.com/@shirokirby"
+        }
+      ]
     },
     {
       "id": "run-003",
@@ -57,11 +68,36 @@
       "platform": "PC",
       "runners": [
         {
-          "name": "ねいがー"
+          "name": "ねいがー",
+          "twitch": "https://www.twitch.tv/magicklava",
+          "x": "https://x.com/magicklava0080",
+          "youtube": "https://www.youtube.com/@magicklava0080"
         }
       ],
       "estimateSeconds": 2400,
-      "setupSeconds": 480
+      "setupSeconds": 180,
+      "trackerRunId": 1118,
+      "commentators": [
+        {
+          "name": "ZIEQ",
+          "twitch": "https://www.twitch.tv/zieq_",
+          "x": "https://x.com/_ZIEQ_"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3320",
+          "title": "DLC要素追加",
+          "url": "https://tracker.rtain.jp/bid/3320",
+          "hasGoal": true
+        },
+        {
+          "id": "bid-3247",
+          "title": "主人公の名前",
+          "url": "https://tracker.rtain.jp/bid/3247",
+          "hasGoal": false
+        }
+      ]
     },
     {
       "id": "run-004",
@@ -74,11 +110,20 @@
           "name": "ふぃそふぃー",
           "twitch": "https://www.twitch.tv/sfsf_630",
           "x": "https://x.com/sfsf_630",
-          "youtube": "https://www.youtube.com/@h_sophy"
+          "youtube": "https://www.youtube.com/@h-sophy"
         }
       ],
       "estimateSeconds": 3600,
-      "setupSeconds": 480
+      "setupSeconds": 180,
+      "trackerRunId": 1125,
+      "commentators": [
+        {
+          "name": "＠らんたん",
+          "twitch": "https://www.twitch.tv/rantan1016",
+          "x": "https://x.com/aki19911016",
+          "youtube": "https://www.youtube.com/@rantan1016"
+        }
+      ]
     },
     {
       "id": "run-005",
@@ -90,11 +135,17 @@
         {
           "name": "レトルネア",
           "x": "https://x.com/retorunea",
-          "youtube": "https://www.youtube.com/@レトルネア"
+          "youtube": "https://www.youtube.com/@%E3%83%AC%E3%83%88%E3%83%AB%E3%83%8D%E3%82%A2"
         }
       ],
-      "estimateSeconds": 2700,
-      "setupSeconds": 480
+      "estimateSeconds": 2340,
+      "setupSeconds": 480,
+      "trackerRunId": 1201,
+      "commentators": [
+        {
+          "name": "くらげ"
+        }
+      ]
     },
     {
       "id": "run-006",
@@ -110,8 +161,24 @@
           "youtube": "https://www.youtube.com/@koboldcl2"
         }
       ],
-      "estimateSeconds": 18600,
-      "setupSeconds": 480
+      "estimateSeconds": 18240,
+      "setupSeconds": 480,
+      "trackerRunId": 1187,
+      "commentators": [
+        {
+          "name": "ヤミフネ",
+          "x": "https://x.com/yamihune1211",
+          "youtube": "https://www.youtube.com/@yamihune1211"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3334",
+          "title": "合わせ鏡イベントを見る？",
+          "url": "https://tracker.rtain.jp/bid/3334",
+          "hasGoal": true
+        }
+      ]
     },
     {
       "id": "run-007",
@@ -127,8 +194,9 @@
           "youtube": "https://www.youtube.com/@sawayoshisy"
         }
       ],
-      "estimateSeconds": 3900,
-      "setupSeconds": 480
+      "estimateSeconds": 3480,
+      "setupSeconds": 480,
+      "trackerRunId": 1115
     },
     {
       "id": "run-008",
@@ -144,8 +212,16 @@
           "youtube": "https://www.youtube.com/@maxko-im7ho"
         }
       ],
-      "estimateSeconds": 5400,
-      "setupSeconds": 480
+      "estimateSeconds": 4920,
+      "setupSeconds": 480,
+      "trackerRunId": 1105,
+      "commentators": [
+        {
+          "name": "ZIEQ",
+          "twitch": "https://www.twitch.tv/zieq_",
+          "x": "https://x.com/_ZIEQ_"
+        }
+      ]
     },
     {
       "id": "run-009",
@@ -160,8 +236,17 @@
           "youtube": "https://www.youtube.com/@akimaro8318"
         }
       ],
-      "estimateSeconds": 9900,
-      "setupSeconds": 480
+      "estimateSeconds": 9300,
+      "setupSeconds": 480,
+      "trackerRunId": 1121,
+      "commentators": [
+        {
+          "name": "かいのかせき",
+          "twitch": "https://www.twitch.tv/helixfossilrta",
+          "x": "https://x.com/kainokaseki",
+          "youtube": "https://www.youtube.com/@kainokaseki"
+        }
+      ]
     },
     {
       "id": "run-010",
@@ -177,8 +262,25 @@
           "youtube": "https://www.youtube.com/@su_cstrakm"
         }
       ],
-      "estimateSeconds": 4500,
-      "setupSeconds": 480
+      "estimateSeconds": 3300,
+      "setupSeconds": 480,
+      "trackerRunId": 1176,
+      "commentators": [
+        {
+          "name": "貧弱",
+          "twitch": "https://www.twitch.tv/hinjaku_pc",
+          "x": "https://x.com/hinjaku",
+          "youtube": "https://www.youtube.com/@hinjaku"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3292",
+          "title": "スピンカットを使用する？",
+          "url": "https://tracker.rtain.jp/bid/3292",
+          "hasGoal": false
+        }
+      ]
     },
     {
       "id": "run-011",
@@ -192,8 +294,25 @@
           "youtube": "https://www.youtube.com/@ToshiCivRTA"
         }
       ],
-      "estimateSeconds": 2400,
-      "setupSeconds": 480
+      "estimateSeconds": 1740,
+      "setupSeconds": 480,
+      "trackerRunId": 1102,
+      "commentators": [
+        {
+          "name": "vinca",
+          "twitch": "https://www.twitch.tv/vinca_civ6",
+          "x": "https://x.com/vinca21412",
+          "youtube": "https://www.youtube.com/@vinca-o6f"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3237",
+          "title": "使用する指導者",
+          "url": "https://tracker.rtain.jp/bid/3237",
+          "hasGoal": false
+        }
+      ]
     },
     {
       "id": "run-012",
@@ -209,8 +328,9 @@
           "youtube": "https://www.youtube.com/@hiesho3"
         }
       ],
-      "estimateSeconds": 5520,
-      "setupSeconds": 480
+      "estimateSeconds": 5460,
+      "setupSeconds": 480,
+      "trackerRunId": 1101
     },
     {
       "id": "run-013",
@@ -223,16 +343,17 @@
           "name": "ダリ",
           "twitch": "https://www.twitch.tv/lysandre_20",
           "x": "https://x.com/Lysandre_20",
-          "youtube": "https://www.youtube.com/@ダリ_Lysandre_20"
+          "youtube": "https://www.youtube.com/@%E3%83%80%E3%83%AA_Lysandre_20"
         }
       ],
-      "estimateSeconds": 3960,
-      "setupSeconds": 480
+      "estimateSeconds": 3720,
+      "setupSeconds": 480,
+      "trackerRunId": 1161
     },
     {
       "id": "run-014",
       "game": "ドンキーコングジャングルクライマー",
-      "category": "All Stages",
+      "category": "All Adventure Stages",
       "runType": "single",
       "platform": "WiiU",
       "runners": [
@@ -243,15 +364,24 @@
           "youtube": "https://www.youtube.com/@ref0417"
         }
       ],
-      "estimateSeconds": 3900,
-      "setupSeconds": 480
+      "estimateSeconds": 4080,
+      "setupSeconds": 480,
+      "trackerRunId": 1166,
+      "commentators": [
+        {
+          "name": "とんこつ",
+          "twitch": "https://www.twitch.tv/tonkotsu_tnkt",
+          "x": "https://x.com/tnkt_kong",
+          "youtube": "https://www.youtube.com/@tonkotsu_tnkt"
+        }
+      ]
     },
     {
       "id": "run-015",
       "game": "ドンキーコング64",
       "category": "0.0% (Low%)",
       "runType": "single",
-      "platform": "N64 (Nintendo Switch Online)",
+      "platform": "N64 (NSO)",
       "runners": [
         {
           "name": "signakong",
@@ -260,8 +390,17 @@
           "youtube": "https://www.youtube.com/@signakong"
         }
       ],
-      "estimateSeconds": 2100,
-      "setupSeconds": 480
+      "estimateSeconds": 1620,
+      "setupSeconds": 480,
+      "trackerRunId": 1165,
+      "commentators": [
+        {
+          "name": "HiST",
+          "twitch": "https://www.twitch.tv/hist1889",
+          "x": "https://x.com/hukujunn",
+          "youtube": "https://www.youtube.com/@hist1889"
+        }
+      ]
     },
     {
       "id": "run-016",
@@ -275,8 +414,9 @@
           "youtube": "https://www.youtube.com/@wyiwyiwyebi"
         }
       ],
-      "estimateSeconds": 8100,
-      "setupSeconds": 480
+      "estimateSeconds": 7200,
+      "setupSeconds": 240,
+      "trackerRunId": 1145
     },
     {
       "id": "run-017",
@@ -293,7 +433,16 @@
         }
       ],
       "estimateSeconds": 6300,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1178,
+      "commentators": [
+        {
+          "name": "なまたす",
+          "twitch": "https://www.twitch.tv/namatasu",
+          "x": "https://x.com/nama_tasu",
+          "youtube": "https://www.youtube.com/@namatasu"
+        }
+      ]
     },
     {
       "id": "run-018",
@@ -310,7 +459,22 @@
         }
       ],
       "estimateSeconds": 1500,
-      "setupSeconds": 480
+      "setupSeconds": 660,
+      "trackerRunId": 1126,
+      "commentators": [
+        {
+          "name": "noalga",
+          "twitch": "https://www.twitch.tv/noalga",
+          "x": "https://x.com/noalga_TR",
+          "youtube": "https://www.youtube.com/@noalga_coopTR"
+        },
+        {
+          "name": "晩翠マヤ",
+          "twitch": "https://www.twitch.tv/maya_bansui",
+          "x": "https://x.com/maya_bansui",
+          "youtube": "https://www.youtube.com/@maya_bansui"
+        }
+      ]
     },
     {
       "id": "run-019",
@@ -325,8 +489,30 @@
           "x": "https://x.com/Plumeria_kaa"
         }
       ],
-      "estimateSeconds": 25200,
-      "setupSeconds": 480
+      "estimateSeconds": 25620,
+      "setupSeconds": 480,
+      "trackerRunId": 1111,
+      "commentators": [
+        {
+          "name": "白石",
+          "twitch": "https://www.twitch.tv/whiterockey5",
+          "x": "https://x.com/whiterock_chill"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3242",
+          "title": "入手するDLC武器",
+          "url": "https://tracker.rtain.jp/bid/3242",
+          "hasGoal": false
+        },
+        {
+          "id": "bid-3319",
+          "title": "オメガアイオーニオス戦（ノーダメージ）",
+          "url": "https://tracker.rtain.jp/bid/3319",
+          "hasGoal": true
+        }
+      ]
     },
     {
       "id": "run-020",
@@ -339,11 +525,20 @@
           "name": "カエル候",
           "twitch": "https://www.twitch.tv/kaeru_4tb",
           "x": "https://x.com/KAERU_KOUSHAKU",
-          "youtube": "https://www.youtube.com/@カエル侯"
+          "youtube": "https://www.youtube.com/@%E3%82%AB%E3%82%A8%E3%83%AB%E4%BE%AF"
         }
       ],
       "estimateSeconds": 7800,
-      "setupSeconds": 480
+      "setupSeconds": 1200,
+      "trackerRunId": 1110,
+      "commentators": [
+        {
+          "name": "乾あき",
+          "twitch": "https://www.twitch.tv/milchandog",
+          "x": "https://x.com/akiinui1109",
+          "youtube": "https://www.youtube.com/@%E3%81%84%E3%81%AC%E3%81%84%E3%81%82%E3%81%8D"
+        }
+      ]
     },
     {
       "id": "run-021",
@@ -358,27 +553,51 @@
           "x": "https://x.com/deviyasi"
         }
       ],
-      "estimateSeconds": 12000,
-      "setupSeconds": 480
+      "estimateSeconds": 11280,
+      "setupSeconds": 480,
+      "trackerRunId": 1168,
+      "commentators": [
+        {
+          "name": "うづきちゃん",
+          "x": "https://x.com/4910_hok"
+        }
+      ]
     },
     {
       "id": "run-022",
+      "game": "真・女神転生デビルチルドレン 闇の書",
+      "category": "Any%",
+      "runType": "single",
+      "platform": "GBA",
+      "runners": [
+        {
+          "name": "ふじくら",
+          "twitch": "https://www.twitch.tv/fujikura123",
+          "x": "https://x.com/fujikuraart"
+        }
+      ],
+      "estimateSeconds": 12300,
+      "setupSeconds": 0,
+      "trackerRunId": 1197
+    },
+    {
+      "id": "run-023",
       "game": "遊☆戯☆王 真デュエルモンスターズ 封印されし記憶",
       "category": "Any% (Trading, No Pocketstation)",
       "runType": "race",
       "platform": "PlayStation",
       "runners": [
         {
-          "name": "Arus",
-          "twitch": "https://www.twitch.tv/arus103",
-          "x": "https://x.com/arus103",
-          "youtube": "https://www.youtube.com/@arus9028"
-        },
-        {
           "name": "AsneL",
           "twitch": "https://www.twitch.tv/AsneL",
           "x": "https://x.com/asnel49",
           "youtube": "https://www.youtube.com/@asnel49"
+        },
+        {
+          "name": "Arus",
+          "twitch": "https://www.twitch.tv/arus103",
+          "x": "https://x.com/arus103",
+          "youtube": "https://www.youtube.com/@arus9028"
         },
         {
           "name": "もず",
@@ -387,11 +606,28 @@
           "youtube": "https://www.youtube.com/@arkthunder"
         }
       ],
-      "estimateSeconds": 7200,
-      "setupSeconds": 480
+      "estimateSeconds": 9480,
+      "setupSeconds": 480,
+      "trackerRunId": 1203,
+      "commentators": [
+        {
+          "name": "SAS",
+          "twitch": "https://www.twitch.tv/SAS_rta",
+          "x": "https://x.com/sassbu",
+          "youtube": "https://www.youtube.com/@sas4769"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3311",
+          "title": "プレイヤーネーム選択",
+          "url": "https://tracker.rtain.jp/bid/3311",
+          "hasGoal": false
+        }
+      ]
     },
     {
-      "id": "run-023",
+      "id": "run-024",
       "game": "ウマ娘 プリティーダービー 熱血ハチャメチャ大感謝祭！",
       "category": "Team Rose All Win",
       "runType": "single",
@@ -405,10 +641,27 @@
         }
       ],
       "estimateSeconds": 1800,
-      "setupSeconds": 480
+      "setupSeconds": 1560,
+      "trackerRunId": 1141,
+      "commentators": [
+        {
+          "name": "@のーまる",
+          "twitch": "https://www.twitch.tv/inomal_normal",
+          "x": "https://x.com/sbNormal_VVV",
+          "youtube": "https://www.youtube.com/@INomal_Normal"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3325",
+          "title": "うまぴょい伝説",
+          "url": "https://tracker.rtain.jp/bid/3325",
+          "hasGoal": true
+        }
+      ]
     },
     {
-      "id": "run-024",
+      "id": "run-025",
       "game": "あつまれ どうぶつの森",
       "category": "Credits",
       "runType": "single",
@@ -416,28 +669,22 @@
       "runners": [
         {
           "name": "篠崎青葉",
+          "twitch": "https://www.twitch.tv/shinosaki_aoba",
           "x": "https://x.com/ShinosakiAobaV",
           "youtube": "https://www.youtube.com/@ShinosakiAobaV"
         }
       ],
       "estimateSeconds": 7200,
-      "setupSeconds": 480
-    },
-    {
-      "id": "run-025",
-      "game": "F-ZERO",
-      "category": "Grand Prix Fire stingray",
-      "runType": "single",
-      "platform": "SFC",
-      "runners": [
+      "setupSeconds": 480,
+      "trackerRunId": 1137,
+      "commentators": [
         {
-          "name": "FAL",
-          "x": "https://x.com/FALCONMk3",
-          "youtube": "https://www.youtube.com/@FAL-YT"
+          "name": "猫押(Nec-Os)",
+          "twitch": "https://www.twitch.tv/nec_os",
+          "x": "https://x.com/nec_os",
+          "youtube": "https://www.youtube.com/@nec_os"
         }
-      ],
-      "estimateSeconds": 3000,
-      "setupSeconds": 480
+      ]
     },
     {
       "id": "run-026",
@@ -450,14 +697,47 @@
           "name": "せんノ利休",
           "twitch": "https://www.twitch.tv/sennorikyu_1522",
           "x": "https://x.com/sennorikyu_w",
-          "youtube": "https://www.youtube.com/@せんの利休-l1g"
+          "youtube": "https://www.youtube.com/@%E3%81%9B%E3%82%93%E3%81%AE%E5%88%A9%E4%BC%91-l1g"
         }
       ],
-      "estimateSeconds": 1110,
-      "setupSeconds": 480
+      "estimateSeconds": 1260,
+      "setupSeconds": 720,
+      "trackerRunId": 1155
     },
     {
       "id": "run-027",
+      "game": "F-ZERO",
+      "category": "Grand Prix Fire Stingray",
+      "runType": "single",
+      "platform": "SFC",
+      "runners": [
+        {
+          "name": "FAL",
+          "x": "https://x.com/FALCONMk3",
+          "youtube": "https://www.youtube.com/@FAL-YT"
+        }
+      ],
+      "estimateSeconds": 3000,
+      "setupSeconds": 1680,
+      "trackerRunId": 1107,
+      "commentators": [
+        {
+          "name": "Zeroken",
+          "twitch": "https://www.twitch.tv/zeroken7",
+          "youtube": "https://www.youtube.com/@ZerokenFXGX"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3318",
+          "title": "最難関チャレンジ",
+          "url": "https://tracker.rtain.jp/bid/3318",
+          "hasGoal": true
+        }
+      ]
+    },
+    {
+      "id": "run-028",
       "game": "ロックマン＆フォルテ",
       "category": "Any% (Forte)",
       "runType": "single",
@@ -471,24 +751,51 @@
         }
       ],
       "estimateSeconds": 2400,
-      "setupSeconds": 480
+      "setupSeconds": 1800,
+      "trackerRunId": 1184,
+      "commentators": [
+        {
+          "name": "tarisuman",
+          "twitch": "https://www.twitch.tv/tarisuman",
+          "x": "https://x.com/freedommanzo",
+          "youtube": "https://www.youtube.com/@tarisuman"
+        }
+      ]
     },
     {
-      "id": "run-028",
+      "id": "run-029",
       "game": "ロックマン11 運命の歯車!!",
       "category": "Any% No OoB (Normal)",
       "runType": "single",
       "platform": "PC",
       "runners": [
         {
-          "name": "ふぁいる"
+          "name": "ふぁいる",
+          "twitch": "https://www.twitch.tv/file__"
         }
       ],
       "estimateSeconds": 2280,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1182,
+      "commentators": [
+        {
+          "name": "SCRB",
+          "twitch": "https://www.twitch.tv/SCRB_0",
+          "x": "https://x.com/scarab0209",
+          "youtube": "https://www.youtube.com/@scrb9447"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3299",
+          "title": "BGM選択",
+          "url": "https://tracker.rtain.jp/bid/3299",
+          "hasGoal": false
+        }
+      ]
     },
     {
-      "id": "run-029",
+      "id": "run-030",
       "game": "星のカービィ 20周年スペシャルコレクション",
       "category": "King Trophy",
       "runType": "single",
@@ -497,14 +804,23 @@
         {
           "name": "shiro",
           "twitch": "https://www.twitch.tv/shirokirby",
+          "x": "https://x.com/shirokirby",
           "youtube": "https://www.youtube.com/@shirokirby"
         }
       ],
       "estimateSeconds": 1800,
-      "setupSeconds": 480
+      "setupSeconds": 2160,
+      "trackerRunId": 1192,
+      "commentators": [
+        {
+          "name": "きつねソーダ",
+          "twitch": "https://www.twitch.tv/kitsun3soda",
+          "x": "https://x.com/kitsun3soda"
+        }
+      ]
     },
     {
-      "id": "run-030",
+      "id": "run-031",
       "game": "星のカービィ 参上!ドロッチェ団",
       "category": "100%",
       "runType": "single",
@@ -518,10 +834,19 @@
         }
       ],
       "estimateSeconds": 3600,
-      "setupSeconds": 480
+      "setupSeconds": 1080,
+      "trackerRunId": 1194,
+      "commentators": [
+        {
+          "name": "わかざ",
+          "twitch": "https://www.twitch.tv/Wakaza2389",
+          "x": "https://x.com/Wakaza_wkz",
+          "youtube": "https://www.youtube.com/@Wakaza"
+        }
+      ]
     },
     {
-      "id": "run-031",
+      "id": "run-032",
       "game": "Super Meat Boy 3D",
       "category": "Any%",
       "runType": "single",
@@ -535,10 +860,11 @@
         }
       ],
       "estimateSeconds": 1800,
-      "setupSeconds": 480
+      "setupSeconds": 660,
+      "trackerRunId": 1128
     },
     {
-      "id": "run-032",
+      "id": "run-033",
       "game": "StepManiaX",
       "category": "Team Showcase",
       "runType": "coop",
@@ -558,10 +884,27 @@
       ],
       "estimateSeconds": 3600,
       "setupSeconds": 480,
-      "showcase": true
+      "trackerRunId": 1127,
+      "showcase": true,
+      "commentators": [
+        {
+          "name": "SENZOMODS",
+          "twitch": "https://www.twitch.tv/SENZOMODS",
+          "x": "https://x.com/untsuri",
+          "youtube": "https://www.youtube.com/@SENZOMODS"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3322",
+          "title": "最難Team譜面にチャレンジ",
+          "url": "https://tracker.rtain.jp/bid/3322",
+          "hasGoal": true
+        }
+      ]
     },
     {
-      "id": "run-033",
+      "id": "run-034",
       "game": "UNBEATABLE",
       "category": "Arcade Mode Showcase",
       "runType": "single",
@@ -575,10 +918,27 @@
       ],
       "estimateSeconds": 3000,
       "setupSeconds": 480,
-      "showcase": true
+      "trackerRunId": 1132,
+      "showcase": true,
+      "commentators": [
+        {
+          "name": "yagamuu",
+          "twitch": "https://www.twitch.tv/yagamuu",
+          "x": "https://x.com/yagamuu",
+          "youtube": "https://www.youtube.com/@yagamuu"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3323",
+          "title": "カスタム譜面初見プレイ",
+          "url": "https://tracker.rtain.jp/bid/3323",
+          "hasGoal": true
+        }
+      ]
     },
     {
-      "id": "run-034",
+      "id": "run-035",
       "game": "オーライル",
       "category": "Any%",
       "runType": "single",
@@ -586,15 +946,17 @@
       "runners": [
         {
           "name": "よりぬき",
+          "twitch": "https://www.twitch.tv/yorinuki9999",
           "x": "https://x.com/yorinuki9999",
           "youtube": "https://www.youtube.com/@yorinuki_retroArcade_yukkuri"
         }
       ],
       "estimateSeconds": 2100,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1142
     },
     {
-      "id": "run-035",
+      "id": "run-036",
       "game": "Momodora: 月影のエンドロール",
       "category": "NMG Light",
       "runType": "single",
@@ -608,10 +970,17 @@
         }
       ],
       "estimateSeconds": 4500,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1119,
+      "commentators": [
+        {
+          "name": "ぼぶそん",
+          "x": "https://x.com/BOBSON27"
+        }
+      ]
     },
     {
-      "id": "run-036",
+      "id": "run-037",
       "game": "Gimmick! 2",
       "category": "Any% (Gimmick!)",
       "runType": "single",
@@ -623,10 +992,19 @@
         }
       ],
       "estimateSeconds": 2100,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1112,
+      "commentators": [
+        {
+          "name": "Ksms_Buxter",
+          "twitch": "https://www.twitch.tv/kusomushi_buxter",
+          "x": "https://x.com/Kusomushi_Bxtr",
+          "youtube": "https://www.youtube.com/@hachi_cham"
+        }
+      ]
     },
     {
-      "id": "run-037",
+      "id": "run-038",
       "game": "ドラゴンクエストモンスターズ ジョーカー",
       "category": "Any%（ガルマッゾ撃破まで）",
       "runType": "single",
@@ -639,10 +1017,11 @@
         }
       ],
       "estimateSeconds": 13500,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1163
     },
     {
-      "id": "run-038",
+      "id": "run-039",
       "game": "クロックタワー2",
       "category": "Jennifer 100%",
       "runType": "single",
@@ -655,10 +1034,11 @@
         }
       ],
       "estimateSeconds": 3300,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1147
     },
     {
-      "id": "run-039",
+      "id": "run-040",
       "game": "カービィのエアライダー",
       "category": "ロードトリップ Any% スーパーハード",
       "runType": "single",
@@ -672,24 +1052,22 @@
         }
       ],
       "estimateSeconds": 6900,
-      "setupSeconds": 480
-    },
-    {
-      "id": "run-040",
-      "game": "ポケットモンスター ソード",
-      "category": "Any%",
-      "runType": "single",
-      "platform": "Switch",
-      "runners": [
+      "setupSeconds": 480,
+      "trackerRunId": 1143,
+      "bids": [
         {
-          "name": "yuki",
-          "twitch": "https://www.twitch.tv/yuki_rta",
-          "x": "https://x.com/yuki_RTA",
-          "youtube": "https://www.youtube.com/@yukiRTA"
+          "id": "bid-3266",
+          "title": "帽子を選択",
+          "url": "https://tracker.rtain.jp/bid/3266",
+          "hasGoal": false
+        },
+        {
+          "id": "bid-3261",
+          "title": "カラー選択",
+          "url": "https://tracker.rtain.jp/bid/3261",
+          "hasGoal": false
         }
-      ],
-      "estimateSeconds": 14700,
-      "setupSeconds": 480
+      ]
     },
     {
       "id": "run-041",
@@ -706,10 +1084,50 @@
         }
       ],
       "estimateSeconds": 2820,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1200,
+      "commentators": [
+        {
+          "name": "ぼぶそん",
+          "x": "https://x.com/BOBSON27"
+        }
+      ]
     },
     {
       "id": "run-042",
+      "game": "ポケットモンスター ソード",
+      "category": "Any%",
+      "runType": "single",
+      "platform": "Switch",
+      "runners": [
+        {
+          "name": "yuki",
+          "twitch": "https://www.twitch.tv/yuki_rta",
+          "x": "https://x.com/yuki_RTA",
+          "youtube": "https://www.youtube.com/@yukiRTA"
+        }
+      ],
+      "estimateSeconds": 14700,
+      "setupSeconds": 480,
+      "trackerRunId": 1171,
+      "commentators": [
+        {
+          "name": "シュウああ",
+          "x": "https://x.com/Y_Shuichi_KCJ",
+          "youtube": "https://www.youtube.com/@shu_ah"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3282",
+          "title": "主人公の名前",
+          "url": "https://tracker.rtain.jp/bid/3282",
+          "hasGoal": false
+        }
+      ]
+    },
+    {
+      "id": "run-043",
       "game": "ザ・キングオブドラゴンズ",
       "category": "Any%",
       "runType": "single",
@@ -723,10 +1141,19 @@
         }
       ],
       "estimateSeconds": 1740,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1150,
+      "commentators": [
+        {
+          "name": "ムゥニィ",
+          "twitch": "https://www.twitch.tv/hiromunny",
+          "x": "https://x.com/hiromunny",
+          "youtube": "https://www.youtube.com/@%E3%83%A0%E3%82%A5%E3%83%8B%E3%82%A3-r9h"
+        }
+      ]
     },
     {
-      "id": "run-043",
+      "id": "run-044",
       "game": "スーパーマリオランド2 6つの金貨",
       "category": "Any% Glitchless",
       "runType": "single",
@@ -740,10 +1167,18 @@
         }
       ],
       "estimateSeconds": 1800,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1156,
+      "commentators": [
+        {
+          "name": "グラタン",
+          "twitch": "https://www.twitch.tv/guratan_315315",
+          "x": "https://x.com/guratan_315315"
+        }
+      ]
     },
     {
-      "id": "run-044",
+      "id": "run-045",
       "game": "Terraria",
       "category": "Reduced All Achievements",
       "runType": "single",
@@ -755,10 +1190,17 @@
         }
       ],
       "estimateSeconds": 5700,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1129,
+      "commentators": [
+        {
+          "name": "ジェットP",
+          "x": "https://x.com/JetP_Mk2"
+        }
+      ]
     },
     {
-      "id": "run-045",
+      "id": "run-046",
       "game": "わびさび寿司ダービー",
       "category": "Any% Normal （Ver.1.0.0‐1.0.2）",
       "runType": "race",
@@ -772,15 +1214,25 @@
         },
         {
           "name": "だんごむし",
+          "twitch": "https://www.twitch.tv/agnooom",
           "x": "https://x.com/dangomusi_poke",
           "youtube": "https://www.youtube.com/@dangomushigame"
         }
       ],
       "estimateSeconds": 1200,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1139,
+      "commentators": [
+        {
+          "name": "ゅゆゆ",
+          "twitch": "https://www.twitch.tv/yuyuyuburger",
+          "x": "https://x.com/yuyuyuburger",
+          "youtube": "https://www.youtube.com/@yuyuyuburger"
+        }
+      ]
     },
     {
-      "id": "run-046",
+      "id": "run-047",
       "game": "スター・ウォーズ ローグ スコードロン III：レベルストライク",
       "category": "NG+ All Missions",
       "runType": "single",
@@ -794,10 +1246,17 @@
         }
       ],
       "estimateSeconds": 6000,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1153,
+      "commentators": [
+        {
+          "name": "世界遺産(ゴロー)",
+          "x": "https://x.com/orega_sekaiisan"
+        }
+      ]
     },
     {
-      "id": "run-047",
+      "id": "run-048",
       "game": "クレイジータクシー",
       "category": "Crazy Box NG+",
       "runType": "single",
@@ -811,10 +1270,19 @@
         }
       ],
       "estimateSeconds": 1200,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1146,
+      "commentators": [
+        {
+          "name": "ミクロン",
+          "twitch": "https://www.twitch.tv/mikurom12",
+          "x": "https://x.com/mikurom12",
+          "youtube": "https://www.youtube.com/@mikurom12"
+        }
+      ]
     },
     {
-      "id": "run-048",
+      "id": "run-049",
       "game": "ベヨネッタ2",
       "category": "Any% Rosa ∞ Climax",
       "runType": "single",
@@ -828,10 +1296,27 @@
         }
       ],
       "estimateSeconds": 5400,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1170,
+      "commentators": [
+        {
+          "name": "たもも",
+          "twitch": "https://www.twitch.tv/tamomo0098",
+          "x": "https://x.com/tamomo0098",
+          "youtube": "https://www.youtube.com/@tamomo0098"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3329",
+          "title": "目隠しでスタッフロール戦闘",
+          "url": "https://tracker.rtain.jp/bid/3329",
+          "hasGoal": true
+        }
+      ]
     },
     {
-      "id": "run-049",
+      "id": "run-050",
       "game": "東方地霊殿 〜 Subterranean Animism.",
       "category": "Lunatic スコアアタック",
       "runType": "single",
@@ -846,10 +1331,19 @@
       ],
       "estimateSeconds": 2820,
       "setupSeconds": 480,
-      "showcase": true
+      "trackerRunId": 1195,
+      "showcase": true,
+      "commentators": [
+        {
+          "name": "ごぼう",
+          "twitch": "https://www.twitch.tv/gobousa",
+          "x": "https://x.com/gobou_th",
+          "youtube": "https://www.youtube.com/@%E3%81%86%E3%81%95%E3%81%93th"
+        }
+      ]
     },
     {
-      "id": "run-050",
+      "id": "run-051",
       "game": "Öoo",
       "category": "Any%",
       "runType": "single",
@@ -862,10 +1356,11 @@
         }
       ],
       "estimateSeconds": 900,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1136
     },
     {
-      "id": "run-051",
+      "id": "run-052",
       "game": "Pogostuck: Rage With Your Friends",
       "category": "17 Maps",
       "runType": "single",
@@ -879,11 +1374,32 @@
         }
       ],
       "estimateSeconds": 3360,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1123,
+      "commentators": [
+        {
+          "name": "タニシ",
+          "twitch": "https://www.twitch.tv/lioplacinae",
+          "x": "https://x.com/tanishicube"
+        },
+        {
+          "name": "さるのきのこ",
+          "twitch": "https://www.twitch.tv/saruno_kskk",
+          "x": "https://x.com/saruno_nagisa"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3321",
+          "title": "縛り付きポゴレジェンド試験に挑戦",
+          "url": "https://tracker.rtain.jp/bid/3321",
+          "hasGoal": true
+        }
+      ]
     },
     {
-      "id": "run-052",
-      "game": "続ボクらの太陽太陽少年ジャンゴ (Boktai 2: Solar Boy Django)",
+      "id": "run-053",
+      "game": "続・ボクらの太陽: 太陽少年ジャンゴ",
       "category": "Any%",
       "runType": "single",
       "platform": "GBA",
@@ -896,10 +1412,18 @@
         }
       ],
       "estimateSeconds": 6900,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1198,
+      "commentators": [
+        {
+          "name": "えむてぃ",
+          "twitch": "https://www.twitch.tv/mttkm",
+          "x": "https://x.com/info_mt_"
+        }
+      ]
     },
     {
-      "id": "run-053",
+      "id": "run-054",
       "game": "スーパーマリオ64",
       "category": "目隠し 9枚",
       "runType": "single",
@@ -909,14 +1433,37 @@
           "name": "Bubzia",
           "twitch": "https://www.twitch.tv/bubzia",
           "x": "https://x.com/bubzia1",
-          "youtube": "https://www.youtube.com/@bubzia"
+          "youtube": "https://www.youtube.com/@Bubzia"
         }
       ],
-      "estimateSeconds": 1200,
-      "setupSeconds": 480
+      "estimateSeconds": 1320,
+      "setupSeconds": 480,
+      "trackerRunId": 1157,
+      "commentators": [
+        {
+          "name": "宇佐美まさむね",
+          "twitch": "https://www.twitch.tv/circumark994",
+          "x": "https://x.com/circumark994",
+          "youtube": "https://www.youtube.com/@circumark994"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3326",
+          "title": "100コインスターに挑戦",
+          "url": "https://tracker.rtain.jp/bid/3326",
+          "hasGoal": true
+        },
+        {
+          "id": "bid-3272",
+          "title": "目隠しを選択",
+          "url": "https://tracker.rtain.jp/bid/3272",
+          "hasGoal": false
+        }
+      ]
     },
     {
-      "id": "run-054",
+      "id": "run-055",
       "game": "ゼルダの伝説 トワイライトプリンセスHD",
       "category": "Any%",
       "runType": "single",
@@ -930,10 +1477,19 @@
         }
       ],
       "estimateSeconds": 12300,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1159,
+      "commentators": [
+        {
+          "name": "タペくん",
+          "twitch": "https://www.twitch.tv/tapekun",
+          "x": "https://x.com/tapetape_000",
+          "youtube": "https://www.youtube.com/@tapekun_1003"
+        }
+      ]
     },
     {
-      "id": "run-055",
+      "id": "run-056",
       "game": "ゼルダの伝説 スカイウォードソード",
       "category": "Any%",
       "runType": "single",
@@ -947,10 +1503,11 @@
         }
       ],
       "estimateSeconds": 4680,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1158
     },
     {
-      "id": "run-056",
+      "id": "run-057",
       "game": "ゼルダの伝説1",
       "category": "Swordless First Quest",
       "runType": "single",
@@ -964,10 +1521,11 @@
         }
       ],
       "estimateSeconds": 2640,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1160
     },
     {
-      "id": "run-057",
+      "id": "run-058",
       "game": "EASTWARD",
       "category": "Any% FGS",
       "runType": "single",
@@ -980,24 +1538,41 @@
         }
       ],
       "estimateSeconds": 9600,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1106,
+      "commentators": [
+        {
+          "name": "ぼぶそん",
+          "x": "https://x.com/BOBSON27"
+        }
+      ]
     },
     {
-      "id": "run-058",
+      "id": "run-059",
       "game": "聴音RPG【失われた音問村】",
       "category": "Any%",
       "runType": "single",
       "platform": "Web",
       "runners": [
         {
-          "name": "まっつ"
+          "name": "まっつ",
+          "twitch": "https://www.twitch.tv/k_matz",
+          "x": "https://x.com/kmatz723"
         }
       ],
       "estimateSeconds": 2520,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1199,
+      "commentators": [
+        {
+          "name": "おとといむらびと",
+          "twitch": "https://www.twitch.tv/ototoimurabito",
+          "youtube": "https://www.youtube.com/@ototoimurabito"
+        }
+      ]
     },
     {
-      "id": "run-059",
+      "id": "run-060",
       "game": "亜電",
       "category": "Hard 100%",
       "runType": "single",
@@ -1005,15 +1580,23 @@
       "runners": [
         {
           "name": "369",
+          "twitch": "https://www.twitch.tv/hrugis",
           "x": "https://x.com/369wasawasa",
           "youtube": "https://www.youtube.com/@hrugis369"
         }
       ],
       "estimateSeconds": 6600,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1186,
+      "commentators": [
+        {
+          "name": "ぼぶそん",
+          "x": "https://x.com/BOBSON27"
+        }
+      ]
     },
     {
-      "id": "run-060",
+      "id": "run-061",
       "game": "マリオ&ルイージRPG2",
       "category": "Any%",
       "runType": "single",
@@ -1027,33 +1610,43 @@
         }
       ],
       "estimateSeconds": 8700,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1175,
+      "commentators": [
+        {
+          "name": "りふ",
+          "twitch": "https://www.twitch.tv/ref0417",
+          "x": "https://x.com/ref0417",
+          "youtube": "https://www.youtube.com/@ref0417"
+        }
+      ]
     },
     {
-      "id": "run-061",
+      "id": "run-062",
       "game": "悪魔城ドラキュラ Revisited",
       "category": "Any% Easy",
       "runType": "race",
       "platform": "PC/XboxSeriesS",
       "runners": [
         {
+          "name": "偏差値60",
+          "twitch": "https://www.twitch.tv/hensachi60",
+          "x": "https://x.com/hensachi60",
+          "youtube": "https://www.youtube.com/@%E5%81%8F%E5%B7%AE%E5%80%A460"
+        },
+        {
           "name": "SAS",
           "twitch": "https://www.twitch.tv/sas_rta",
           "x": "https://x.com/sassbu",
           "youtube": "https://www.youtube.com/@sas4769"
-        },
-        {
-          "name": "偏差値60",
-          "twitch": "https://www.twitch.tv/hensachi60",
-          "x": "https://x.com/hensachi60",
-          "youtube": "https://www.youtube.com/@偏差値60"
         }
       ],
       "estimateSeconds": 960,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1190
     },
     {
-      "id": "run-062",
+      "id": "run-063",
       "game": "Isopod: A Webbed Spin-off",
       "category": "Any% NMG",
       "runType": "single",
@@ -1067,10 +1660,18 @@
         }
       ],
       "estimateSeconds": 2700,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1116,
+      "commentators": [
+        {
+          "name": "赤猫",
+          "twitch": "https://www.twitch.tv/akanekocats",
+          "x": "https://x.com/akanekocats"
+        }
+      ]
     },
     {
-      "id": "run-063",
+      "id": "run-064",
       "game": "ポケモンスナップ",
       "category": "100%",
       "runType": "single",
@@ -1084,10 +1685,19 @@
         }
       ],
       "estimateSeconds": 1680,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1172,
+      "commentators": [
+        {
+          "name": "ふゆさんご(・8・)",
+          "twitch": "https://www.twitch.tv/ifuyusango",
+          "x": "https://x.com/iFuyusango",
+          "youtube": "https://www.youtube.com/@iFuyusango"
+        }
+      ]
     },
     {
-      "id": "run-064",
+      "id": "run-065",
       "game": "モンスターハンター4G",
       "category": "Caravan Any% (Shagaru Magala)",
       "runType": "single",
@@ -1101,10 +1711,11 @@
         }
       ],
       "estimateSeconds": 12600,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1179
     },
     {
-      "id": "run-065",
+      "id": "run-066",
       "game": "Do You even Forklift?",
       "category": "Any%",
       "runType": "single",
@@ -1117,10 +1728,11 @@
         }
       ],
       "estimateSeconds": 1680,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1103
     },
     {
-      "id": "run-066",
+      "id": "run-067",
       "game": "マイティ・グース",
       "category": "Any% - Normal",
       "runType": "single",
@@ -1130,14 +1742,15 @@
           "name": "Keiichi",
           "twitch": "https://www.twitch.tv/keiichi",
           "x": "https://x.com/Keiichied",
-          "youtube": "https://www.youtube.com/@keiichi1996 、 @KeiichiRTA"
+          "youtube": "https://www.youtube.com/@keiichi1996"
         }
       ],
       "estimateSeconds": 2100,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1174
     },
     {
-      "id": "run-067",
+      "id": "run-068",
       "game": "シャドウゲイト",
       "category": "Glitched",
       "runType": "single",
@@ -1151,10 +1764,18 @@
         }
       ],
       "estimateSeconds": 720,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1151,
+      "commentators": [
+        {
+          "name": "asasumi",
+          "twitch": "https://www.twitch.tv/asasumi",
+          "x": "https://x.com/asasumi"
+        }
+      ]
     },
     {
-      "id": "run-068",
+      "id": "run-069",
       "game": "ドンキーコング バナンザ",
       "category": "Any% Restricted 1P",
       "runType": "race",
@@ -1174,10 +1795,19 @@
         }
       ],
       "estimateSeconds": 4800,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1164,
+      "commentators": [
+        {
+          "name": "とんこつ",
+          "twitch": "https://www.twitch.tv/tonkotsu_tnkt",
+          "x": "https://x.com/tnkt_kong",
+          "youtube": "https://www.youtube.com/@tonkotsu_tnkt"
+        }
+      ]
     },
     {
-      "id": "run-069",
+      "id": "run-070",
       "game": "スーパードンキーコング2 ディクシー&ディディー",
       "category": "True Ending",
       "runType": "single",
@@ -1189,10 +1819,16 @@
         }
       ],
       "estimateSeconds": 2160,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1154,
+      "commentators": [
+        {
+          "name": "炎龍"
+        }
+      ]
     },
     {
-      "id": "run-070",
+      "id": "run-071",
       "game": "タイムクライシス2",
       "category": "Single_Controller_Ammo:Normal",
       "runType": "single",
@@ -1205,10 +1841,11 @@
         }
       ],
       "estimateSeconds": 1200,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1162
     },
     {
-      "id": "run-071",
+      "id": "run-072",
       "game": "Doom 64 (2020)",
       "category": "Watch Me Die-Max",
       "runType": "single",
@@ -1222,10 +1859,11 @@
         }
       ],
       "estimateSeconds": 5700,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1104
     },
     {
-      "id": "run-072",
+      "id": "run-073",
       "game": "リング",
       "category": "Any%",
       "runType": "single",
@@ -1238,10 +1876,11 @@
         }
       ],
       "estimateSeconds": 4500,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1180
     },
     {
-      "id": "run-073",
+      "id": "run-074",
       "game": "九日ナインソール",
       "category": "Any% Restricted",
       "runType": "single",
@@ -1253,10 +1892,18 @@
         }
       ],
       "estimateSeconds": 4200,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1185,
+      "commentators": [
+        {
+          "name": "クー",
+          "twitch": "https://www.twitch.tv/foxqoo",
+          "x": "https://x.com/foxqoo3969"
+        }
+      ]
     },
     {
-      "id": "run-074",
+      "id": "run-075",
       "game": "マリオパーティDS",
       "category": "Story Mode",
       "runType": "single",
@@ -1269,10 +1916,16 @@
         }
       ],
       "estimateSeconds": 10200,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1177,
+      "commentators": [
+        {
+          "name": "うやくん"
+        }
+      ]
     },
     {
-      "id": "run-075",
+      "id": "run-076",
       "game": "ポケモン不思議のダンジョン 空の探検隊",
       "category": "Any% No-WM",
       "runType": "single",
@@ -1280,27 +1933,30 @@
       "runners": [
         {
           "name": "イカロす",
-          "twitch": "https://www.twitch.tv/icars0219",
-          "x": "https://x.com/icars0219",
-          "youtube": "https://www.youtube.com/@icars0219"
+          "twitch": "https://www.twitch.tv/icarus0219",
+          "x": "https://x.com/icarus0219",
+          "youtube": "https://www.youtube.com/@icarus0219"
         }
       ],
       "estimateSeconds": 17700,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1173,
+      "commentators": [
+        {
+          "name": "ライねる",
+          "twitch": "https://www.twitch.tv/laioxy",
+          "x": "https://x.com/Laioxy",
+          "youtube": "https://www.youtube.com/@%E3%83%A9%E3%82%A4%E3%81%AD%E3%82%8B"
+        }
+      ]
     },
     {
-      "id": "run-076",
+      "id": "run-077",
       "game": "New スーパーマリオブラザーズ Wii",
       "category": "Any%",
       "runType": "race",
       "platform": "Wii",
       "runners": [
-        {
-          "name": "Karume",
-          "twitch": "https://www.twitch.tv/karumerta",
-          "x": "https://x.com/KarumeRta",
-          "youtube": "https://www.youtube.com/@karume9663"
-        },
         {
           "name": "MW",
           "twitch": "https://www.twitch.tv/mw_65536",
@@ -1308,23 +1964,44 @@
           "youtube": "https://www.youtube.com/@mw65536"
         },
         {
-          "name": "Noz",
-          "twitch": "https://www.twitch.tv/Noz1150",
-          "x": "https://x.com/Noz1150",
-          "youtube": "https://www.youtube.com/@Noz1150"
+          "name": "Karume",
+          "twitch": "https://www.twitch.tv/karumerta",
+          "x": "https://x.com/KarumeRta",
+          "youtube": "https://www.youtube.com/@karume9663"
         },
         {
           "name": "sunflower",
           "twitch": "https://www.twitch.tv/sunflower8814",
           "x": "https://x.com/sunflower_8814",
           "youtube": "https://www.youtube.com/@sunflower.8814"
+        },
+        {
+          "name": "Noz",
+          "twitch": "https://www.twitch.tv/Noz1150",
+          "x": "https://x.com/Noz1150",
+          "youtube": "https://www.youtube.com/@Noz1150"
         }
       ],
       "estimateSeconds": 1800,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1122,
+      "commentators": [
+        {
+          "name": "Is_RTA",
+          "twitch": "https://www.twitch.tv/is_rta",
+          "x": "https://x.com/I_S2110",
+          "youtube": "https://www.youtube.com/@is_rta6305"
+        },
+        {
+          "name": "Tanishy",
+          "twitch": "https://www.twitch.tv/tanishy",
+          "x": "https://x.com/TanishyRTA",
+          "youtube": "https://www.youtube.com/@tanishy"
+        }
+      ]
     },
     {
-      "id": "run-077",
+      "id": "run-078",
       "game": "奇々怪界　黒マントの謎",
       "category": "Story Mode Normal",
       "runType": "single",
@@ -1336,10 +2013,11 @@
         }
       ],
       "estimateSeconds": 2100,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1188
     },
     {
-      "id": "run-078",
+      "id": "run-079",
       "game": "悪魔城ドラキュラ 奪われた刻印",
       "category": "Shanoa Any% No Ace",
       "runType": "single",
@@ -1347,14 +2025,16 @@
       "runners": [
         {
           "name": "シャーフ",
-          "twitch": "https://www.twitch.tv/w_shaaf"
+          "twitch": "https://www.twitch.tv/w_shaaf",
+          "x": "https://x.com/weisses_schaf"
         }
       ],
       "estimateSeconds": 2100,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1191
     },
     {
-      "id": "run-079",
+      "id": "run-080",
       "game": "ファイナルファンタジーIVピクセルリマスター",
       "category": "Any%",
       "runType": "single",
@@ -1364,28 +2044,39 @@
           "name": "かしわ親方",
           "twitch": "https://www.twitch.tv/kashiwa_oyakata",
           "x": "https://x.com/kashiwa_oyakata",
-          "youtube": "https://www.youtube.com/@かしわ親方"
+          "youtube": "https://www.youtube.com/@%E3%81%8B%E3%81%97%E3%82%8F%E8%A6%AA%E6%96%B9"
         }
       ],
       "estimateSeconds": 9900,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1169,
+      "commentators": [
+        {
+          "name": "ぐみす",
+          "x": "https://x.com/katsumachi1003",
+          "youtube": "https://www.youtube.com/@%E3%81%90%E3%81%BF%E3%81%99"
+        }
+      ]
     },
     {
-      "id": "run-080",
+      "id": "run-081",
       "game": "バイオハザード ヴィレッジ",
       "category": "VR Mode NG Glitchless",
       "runType": "single",
       "platform": "PlayStation 5",
       "runners": [
         {
-          "name": "したい"
+          "name": "したい",
+          "twitch": "https://www.twitch.tv/sitai1130",
+          "x": "https://x.com/shitai_"
         }
       ],
       "estimateSeconds": 6600,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1167
     },
     {
-      "id": "run-081",
+      "id": "run-082",
       "game": "Resident Evil Gaiden",
       "category": "Any%",
       "runType": "race",
@@ -1405,10 +2096,18 @@
         }
       ],
       "estimateSeconds": 2400,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1124,
+      "commentators": [
+        {
+          "name": "ばたけ。",
+          "twitch": "https://www.twitch.tv/batake_",
+          "x": "https://x.com/oimo_batake"
+        }
+      ]
     },
     {
-      "id": "run-082",
+      "id": "run-083",
       "game": "レミングス2 ザ・トライブス",
       "category": "All Levels \"Gold%\"",
       "runType": "single",
@@ -1422,10 +2121,18 @@
         }
       ],
       "estimateSeconds": 7800,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1181,
+      "commentators": [
+        {
+          "name": "ひっしー",
+          "x": "https://x.com/Hitsheegame",
+          "youtube": "https://www.youtube.com/@Hitshee_Hotplate"
+        }
+      ]
     },
     {
-      "id": "run-083",
+      "id": "run-084",
       "game": "JUMP KING QUEST",
       "category": "Any%",
       "runType": "single",
@@ -1439,10 +2146,11 @@
         }
       ],
       "estimateSeconds": 3000,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1117
     },
     {
-      "id": "run-084",
+      "id": "run-085",
       "game": "キングダム ハーツIII",
       "category": "Any%, New Game, Critical",
       "runType": "single",
@@ -1456,10 +2164,19 @@
         }
       ],
       "estimateSeconds": 10800,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1144,
+      "commentators": [
+        {
+          "name": "Zweiair",
+          "twitch": "https://www.twitch.tv/zweiair",
+          "x": "https://x.com/zweiair",
+          "youtube": "https://www.youtube.com/@zweiair"
+        }
+      ]
     },
     {
-      "id": "run-085",
+      "id": "run-086",
       "game": "サイレントヒルf",
       "category": "NG Casual Any%",
       "runType": "single",
@@ -1472,10 +2189,18 @@
         }
       ],
       "estimateSeconds": 6000,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1149,
+      "commentators": [
+        {
+          "name": "のんのん",
+          "twitch": "https://www.twitch.tv/nonnonx",
+          "x": "https://x.com/nonnonx8"
+        }
+      ]
     },
     {
-      "id": "run-086",
+      "id": "run-087",
       "game": "妖怪ウォッチ2",
       "category": "Any% No Passwords/QR Codes/Trading",
       "runType": "single",
@@ -1489,10 +2214,24 @@
         }
       ],
       "estimateSeconds": 12600,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1189,
+      "commentators": [
+        {
+          "name": "Nozomi",
+          "twitch": "https://www.twitch.tv/Nz16626",
+          "x": "https://x.com/Nz16626",
+          "youtube": "https://www.youtube.com/@Nz16626"
+        },
+        {
+          "name": "Dokumachi",
+          "x": "https://x.com/doku_machi",
+          "youtube": "https://www.youtube.com/@2rta39"
+        }
+      ]
     },
     {
-      "id": "run-087",
+      "id": "run-088",
       "game": "Final Fantasy 2 Pixel Remaster",
       "category": "Any%",
       "runType": "single",
@@ -1506,10 +2245,19 @@
         }
       ],
       "estimateSeconds": 8100,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1109,
+      "commentators": [
+        {
+          "name": "ツジジ",
+          "twitch": "https://www.twitch.tv/gaji_tsuu",
+          "x": "https://x.com/gaji_tsuu",
+          "youtube": "https://www.youtube.com/@%E3%83%84%E3%82%B8%E3%82%B8"
+        }
+      ]
     },
     {
-      "id": "run-088",
+      "id": "run-089",
       "game": "まつけけBURST!",
       "category": "ストーリーモード7キャラ",
       "runType": "single",
@@ -1523,10 +2271,11 @@
         }
       ],
       "estimateSeconds": 2400,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1138
     },
     {
-      "id": "run-089",
+      "id": "run-090",
       "game": "スターオーシャン Till the End of Time ディレクターズカット",
       "category": "Any%",
       "runType": "single",
@@ -1540,30 +2289,47 @@
         }
       ],
       "estimateSeconds": 12600,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1152,
+      "commentators": [
+        {
+          "name": "ねこみみ",
+          "x": "https://x.com/nekomimi_so",
+          "youtube": "https://www.youtube.com/@nekomimi_maid"
+        }
+      ]
     },
     {
-      "id": "run-090",
+      "id": "run-091",
       "game": "イースⅥ-ナピシュテムの匣-",
       "category": "Any% Normal",
       "runType": "race",
       "platform": "PC",
       "runners": [
         {
-          "name": "なずな",
-          "twitch": "https://www.twitch.tv/na2na_rta",
-          "x": "https://x.com/na2na_RTA",
-          "youtube": "https://www.youtube.com/@na2na_chang"
-        },
-        {
           "name": "海苔",
           "twitch": "https://www.twitch.tv/nori_ys",
           "x": "https://x.com/Nori_RTA",
           "youtube": "https://www.youtube.com/@Nori_ys"
+        },
+        {
+          "name": "なずな",
+          "twitch": "https://www.twitch.tv/na2na_rta",
+          "x": "https://x.com/na2na_RTA",
+          "youtube": "https://www.youtube.com/@na2na_chang"
         }
       ],
       "estimateSeconds": 4800,
-      "setupSeconds": 480
+      "setupSeconds": 480,
+      "trackerRunId": 1140,
+      "commentators": [
+        {
+          "name": "Xipha",
+          "twitch": "https://www.twitch.tv/xipharta",
+          "x": "https://x.com/Xipha_fps",
+          "youtube": "https://www.youtube.com/@xipharta"
+        }
+      ]
     }
   ]
 }
