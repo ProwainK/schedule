@@ -1,0 +1,55 @@
+
+name: Update RiJW2026 JSON
+
+on:
+  schedule:
+    - cron: '0 * * * *'    # 每小時更新一次
+  workflow_dispatch:       # 支援手動觸發
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check if within 12/24 ~ 01/01
+        id: date_check
+        run: |
+          TODAY=$(date -u +"%Y-%m-%d")
+
+          if [[ "$TODAY" < "2026-12-24" || "$TODAY" > "2027-01-01" ]]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Not in target date range ($TODAY). Skipping."
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+            echo "Within target date range ($TODAY)."
+          fi
+
+      - name: Checkout
+        if: steps.date_check.outputs.run == 'true'
+        uses: actions/checkout@v4
+
+      - name: Fetch Winter 2026 Schedule
+        if: steps.date_check.outputs.run == 'true'
+        run: |
+          mkdir -p DB
+          curl -fsSL \
+            https://rtain.jp/schedule/data/rtaijw2026.json \
+            -o DB/RiJW2026-schedule.json
+
+      - name: Commit and Push
+        if: steps.date_check.outputs.run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add DB/RiJW2026-schedule.json
+
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update RiJW2026 JSON"
+            git push
+          fi
