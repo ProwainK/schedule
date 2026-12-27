@@ -300,6 +300,20 @@
       ]
     }
   },
+  "真・女神転生デビルチルドレン 闇の書": {
+    "tw": "真・女神轉生 惡魔之子 闇之書",
+    "jp": "真・女神転生デビルチルドレン 闇の書",
+    "en": "DemiKids: Dark Version",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/14883_IGDB.jpg",
+    "leaderboard": null,
+    "RiJW2026": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
   "遊☆戯☆王 真デュエルモンスターズ 封印されし記憶": {
     "tw": "遊戲王 真・決鬥怪獸 封印的記憶",
     "jp": "遊☆戯☆王 真デュエルモンスターズ 封印されし記憶",
@@ -722,7 +736,7 @@
       ]
     }
   },
-  "続ボクらの太陽太陽少年ジャンゴ (Boktai 2: Solar Boy Django)": {
+  "続・ボクらの太陽: 太陽少年ジャンゴ": {
     "tw": "續・我們的太陽 太陽少年強哥",
     "jp": "続・ボクらの太陽 太陽少年ジャンゴ",
     "en": "Boktai 2: Solar Boy Django",
