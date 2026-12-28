@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+<title>RTA in Japan Winter 2026｜Phantom Thieves Schedule</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --p5-red: #ed1b24;
+    --p5-red-deep: #b90012;
+    --p5-black: #101014;
+    --p5-paper: #f5f2e9;
+    --p5-yellow: #ffe42e;
+    --p5-gray: #c9c7c0;
+    --p5-ink: #17171b;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    height: calc(var(--vh, 1vh) * 100);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    color: var(--p5-paper);
+    background-color: var(--p5-black);
+    background-image:
+      radial-gradient(circle, rgba(255,255,255,.12) 1px, transparent 1.5px),
+      linear-gradient(132deg, transparent 0 42%, rgba(237,27,36,.98) 42% 57%, transparent 57% 100%),
+      linear-gradient(115deg, #09090c 0%, #1b1b20 58%, #09090c 100%);
+    background-size: 7px 7px, 100% 100%, 100% 100%;
+    background-attachment: fixed;
+    font-family: 'Noto Sans TC', sans-serif;
+    user-select: none;
+    text-shadow: none;
+    isolation: isolate;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    z-index: -1;
+    inset: -12% -8%;
+    pointer-events: none;
+    background: repeating-linear-gradient(132deg,
+      transparent 0 72px,
+      rgba(255,255,255,.045) 73px 76px,
+      transparent 77px 116px);
+    transform: rotate(-3deg);
+  }
+
+  body::after {
+    content: 'RTA IN JAPAN';
+    position: fixed;
+    z-index: -1;
+    right: -2.5rem;
+    bottom: 7.5rem;
+    color: rgba(255,255,255,.055);
+    font: 900 clamp(4rem, 13vw, 12rem)/.8 'Barlow Condensed', sans-serif;
+    letter-spacing: -.06em;
+    transform: rotate(-9deg);
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  .day-selector {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex: 0 0 auto;
+    gap: 3px;
+    padding: 9px 12px 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background: rgba(10,10,13,.94);
+    border-bottom: 4px solid var(--p5-red);
+    box-shadow: 0 7px 0 rgba(0,0,0,.35);
+    scrollbar-width: thin;
+    scrollbar-color: var(--p5-red) #222;
+  }
+
+  .day-button {
+    position: relative;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: .72rem .9rem .8rem;
+    border: 0;
+    color: #f5f2e9;
+    background: #25252b;
+    clip-path: polygon(7% 0,100% 0,93% 100%,0 100%);
+    font: 800 1rem/1 'Barlow Condensed', 'Noto Sans TC', sans-serif;
+    letter-spacing: .04em;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background .18s ease, color .18s ease, transform .18s ease;
+  }
+
+  .day-button:hover { background: #48484f; transform: translateY(-2px); }
+  .day-button.active {
+    color: #fff;
+    background: var(--p5-red);
+    box-shadow: inset 0 -4px 0 rgba(0,0,0,.22);
+    text-shadow: 2px 2px 0 rgba(0,0,0,.28);
+  }
+  .day-button:focus-visible { outline: 3px solid var(--p5-yellow); outline-offset: -5px; }
+
+  /* Main schedule carousel */
+  #embla {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  #embla .embla__container { display: flex; height: 100%; }
+
+  #embla .embla__slide {
+    position: relative;
+    min-width: 100%;
+    display: flex;
+    align-items: center;
+    gap: clamp(1rem, 3vw, 3rem);
+    padding: clamp(1rem, 3vw, 3rem);
+    overflow: hidden;
+  }
+
+  #embla .embla__slide::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 7% 2.5% 7% 4%;
+    background: rgba(8,8,11,.68);
+    border: 1px solid rgba(255,255,255,.12);
+    clip-path: polygon(3% 0,100% 0,97% 100%,0 100%);
+    box-shadow: 12px 12px 0 rgba(0,0,0,.35);
+  }
+
+  .left-side {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+  }
+
+  .game-boxart {
+    max-height: 70vh;
+    max-width: 25vw;
+    object-fit: contain;
+    border: 7px solid var(--p5-paper);
+    outline: 5px solid var(--p5-red);
+    border-radius: 0;
+    box-shadow: 14px 14px 0 rgba(0,0,0,.55);
+    transform: rotate(-2.5deg);
+  }
+
+  .right-side {
+    position: relative;
+    width: 59%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: .55rem;
+    padding: clamp(1.2rem, 3vw, 2.6rem) clamp(1.4rem, 3.3vw, 3rem);
+    color: var(--p5-ink);
+    background: var(--p5-paper);
+    border-left: 10px solid var(--p5-red);
+    clip-path: polygon(3.5% 0,100% 0,96.5% 100%,0 100%);
+    white-space: nowrap;
+    filter: drop-shadow(12px 12px 0 rgba(0,0,0,.38));
+  }
+
+  .right-side::before {
+    content: 'RTA  /  LIVE SCHEDULE';
+    display: block;
+    margin-bottom: .15rem;
+    color: var(--p5-red);
+    font: 900 .9rem/1 'Barlow Condensed', sans-serif;
+    letter-spacing: .16em;
+  }
+
+  .right-side h2 {
+    margin: 0 0 .2rem;
+    color: var(--p5-red);
+    font: 900 clamp(2.3rem, 5.3vw, 4.7rem)/.98 'Barlow Condensed', 'Noto Sans TC', sans-serif;
+    letter-spacing: -.035em;
+    text-shadow: 3px 3px 0 rgba(20,20,20,.12);
+    overflow-wrap: anywhere;
+  }
+
+  .right-side h3 {
+    margin: 0;
+    color: #4c4b4b;
+    font: 600 clamp(1rem, 2.4vw, 2rem)/1.1 'Barlow Condensed', 'Noto Sans TC', sans-serif;
+  }
+
+  .category-tw {
+    align-self: flex-start;
+    margin: .35rem 0 .15rem;
+    padding: .26rem .85rem .35rem;
+    color: #fff;
+    background: var(--p5-black);
+    clip-path: polygon(5% 0,100% 0,94% 100%,0 100%);
+    font-size: clamp(1.05rem, 2vw, 1.7rem);
+    font-weight: 900;
+    line-height: 1.25;
+  }
+
+  .right-side p {
+    margin: .25rem 0;
+    color: #29282b;
+    font-size: clamp(.86rem, 1.15vw, 1.05rem);
+    font-weight: 500;
+    line-height: 1.55;
+    white-space: normal;
+  }
+
+  .right-side p strong { color: #111; font-weight: 900; }
+
+  .details {
+    align-self: flex-start;
+    margin: .25rem 0 0 !important;
+    padding: .35rem .75rem;
+    color: #171717 !important;
+    background: var(--p5-yellow);
+    font-size: clamp(.9rem, 1.6vw, 1.35rem) !important;
+    font-weight: 900 !important;
+    line-height: 1.3 !important;
+    transform: rotate(-1deg);
+  }
+
+  /* Thumbnail carousel */
+  #thumbnailList {
+    position: relative;
+    z-index: 2;
+    flex: 0 0 auto;
+    overflow: hidden;
+    background: rgba(8,8,11,.96);
+    border-top: 4px solid var(--p5-red);
+    box-shadow: 0 -7px 0 rgba(0,0,0,.28);
+  }
+
+  #thumbnailList .embla__container { display: flex; padding: .75rem .85rem; }
+  #thumbnailList .embla__slide { flex: 0 0 auto; margin-right: .65rem; }
+
+  .thumbnail {
+    display: block;
+    width: 76px;
+    height: 76px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 3px solid #44444b;
+    border-radius: 0;
+    filter: grayscale(.65) brightness(.72);
+    transform: skew(-4deg);
+    transition: border-color .18s ease, filter .18s ease, transform .18s ease;
+  }
+
+  .thumbnail:hover { filter: grayscale(0) brightness(1); transform: skew(-4deg) translateY(-3px); }
+  .thumbnail.is-selected {
+    border: 4px solid var(--p5-yellow);
+    filter: none;
+    box-shadow: 5px 5px 0 var(--p5-red);
+    transform: skew(-4deg) translateY(-3px) scale(1.03);
+  }
+
+  #loadingOverlay {
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    background: var(--p5-red);
+    font: 900 clamp(2rem, 7vw, 5rem)/1 'Barlow Condensed', 'Noto Sans TC', sans-serif;
+    letter-spacing: .05em;
+    text-shadow: 5px 5px 0 #111;
+  }
+
+  .fade-out { opacity: 0; transition: opacity .6s ease; }
+  .fade-in { opacity: 1; transition: opacity .6s ease; }
+
+  @media (orientation: portrait) {
+    body { background-position: center; }
+
+    .day-selector { gap: 2px; padding: 7px 6px 9px; }
+    .day-button { padding: .7rem .38rem .75rem; font-size: .72rem; }
+
+    #embla .embla__slide { align-items: center; padding: .75rem .55rem; }
+    #embla .embla__slide::before { inset: 4% 1.5% 4% 2%; }
+    .left-side, .game-boxart { display: none !important; }
+
+    .right-side {
+      width: 100%;
+      max-height: 94%;
+      gap: .45rem;
+      padding: 1.15rem 1.2rem 1.35rem 1.35rem;
+      border-left-width: 7px;
+      white-space: normal;
+      overflow-y: auto;
+    }
+
+    .right-side::before { font-size: .72rem; }
+    .right-side h2 { font-size: clamp(1.8rem, 8vw, 2.8rem); }
+    .right-side h3 { font-size: .9rem; }
+    .category-tw { font-size: 1.05rem; }
+    .right-side p { font-size: .82rem; line-height: 1.5; }
+    .details { font-size: .95rem !important; }
+
+    #thumbnailList .embla__container { padding: .55rem; }
+    .thumbnail { width: 58px; height: 58px; }
+  }
+
+  @media (max-width: 380px) and (orientation: portrait) {
+    .day-button { font-size: .62rem; padding-inline: .25rem; }
+    .right-side { padding: 1rem; }
+    .right-side p { font-size: .76rem; }
+  }
+</style>
+</head>
+<body>
+
+<div id="loadingOverlay">Now Loading...</div>
+
+<div class="day-selector" id="daySelector"></div>
+
+<div id="embla" class="embla">
+  <div class="embla__container" id="scheduleList"></div>
+</div>
+
+<div id="thumbnailList" class="embla">
+  <div class="embla__container" id="thumbnailContainer"></div>
+</div>
+
+<script src="https://unpkg.com/embla-carousel/embla-carousel.umd.js"></script>
+<script src="https://unpkg.com/embla-carousel-wheel-gestures/dist/embla-carousel-wheel-gestures.umd.js"></script>
+<!-- <script src="renameDB.js"></script> -->
+<script>
+
+  // 顯示 loading
+  const loadingEl = document.getElementById('loadingOverlay');
+  if (loadingEl) loadingEl.style.display = 'flex'; // 顯示載入畫面
+
+  let allRuns = [];
+  let embla, thumbEmbla;
+
+  let gameDB = {};
+
+async function init() {
+
+  //const loadingEl = document.getElementById('loadingOverlay');
+  //if (loadingEl) loadingEl.style.display = 'flex'; // 顯示載入畫面
+
+
+
+  // 在 JS 裡用 fetch() 載入 JSON
+  // let gameDB = {};
+  // let renameDB = {};
+  // let rijJSON = {};
+  try {
+    // 陣列讀取寫法，但先略過不用
+    /*const [gameRes, renameRes, rijRes] = await Promise.all([
+      fetch('https://yourdomain.com/path/to/gameDB.json'),
+      fetch('https://yourdomain.com/path/to/renameDB.json'),
+      fetch('https://yourdomain.com/path/to/rijw2025.json')
+    ]);*/
+    const gameDBRes = await fetch('./DB/RiJW2026-game.json');
+
+    gameDB = await gameDBRes.json();
+    //renameDB = await renameRes.json();
+    //rijJSON = await rijRes.json();
+
+    //console.log("✅ 資料載入成功", { gameDB, renameDB, rijJSON });
+    console.log("✅ 資料載入成功", { gameDB });
+
+  } catch (e) {
+    console.error("❌ 載入 JSON 失敗：", e);
+  }
+
+
+
+  try {
+    const res = await fetch('./DB/RiJW2026-schedule.json');
+    if (!res.ok) {
+      throw new Error(`賽程 JSON 載入失敗：HTTP ${res.status}`);
+    }
+
+    const data = await res.json();
+    console.log("📦 RiJW2026-schedule.json 頂層欄位：", Object.keys(data ?? {}));
+
+    // 支援舊版 GitHub Actions 格式，以及官方 RTA JSON 的 runs 格式。
+    let sourceRuns = [];
+    let isLegacyItems = false;
+
+    if (Array.isArray(data?.data?.items)) {
+      sourceRuns = data.data.items;
+      isLegacyItems = true;
+    } else if (Array.isArray(data?.runs)) {
+      sourceRuns = data.runs;
+    } else if (Array.isArray(data?.results)) {
+      sourceRuns = data.results;
+    } else if (Array.isArray(data?.items)) {
+      sourceRuns = data.items;
+    } else if (Array.isArray(data?.data)) {
+      sourceRuns = data.data;
+    }
+
+    if (!sourceRuns.length) {
+      throw new Error(
+        `找不到可用的賽程陣列。頂層欄位：${Object.keys(data ?? {}).join(', ')}`
+      );
+    }
+
+    const durationToSeconds = value => {
+      if (typeof value === 'number' && Number.isFinite(value)) return value;
+      if (typeof value !== 'string') return 0;
+
+      // ISO 8601 duration，例如 PT1H05M 或 PT90M
+      const match = value.match(/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/);
+      if (match) {
+        return Number(match[1] || 0) * 3600 +
+               Number(match[2] || 0) * 60 +
+               Number(match[3] || 0);
+      }
+
+      const numeric = Number(value);
+      return Number.isFinite(numeric) ? numeric : 0;
+    };
+
+    const eventStartValue =
+      data?.event?.startsAt ??
+      data?.event?.startTime ??
+      data?.startsAt ??
+      data?.startTime ??
+      null;
+
+    let nextCalculatedStart = eventStartValue ? new Date(eventStartValue) : null;
+
+    allRuns = sourceRuns.map(item => {
+      let name, category, runners, consoleName, startValue, estimate, setupSeconds, type;
+
+      if (isLegacyItems) {
+        // 舊版 GitHub Actions 資料：欄位放在 item.data 的索引中
+        name = item?.data?.[0];
+        category = item?.data?.[1];
+        consoleName = item?.data?.[3];
+        runners = item?.data?.[4];
+        startValue = item?.scheduled;
+        estimate = item?.length;
+        setupSeconds = 0;
+        type = 'speedrun';
+      } else {
+        name = item?.name ?? item?.game?.name ?? item?.game;
+        category = item?.category;
+        runners = item?.runners;
+        consoleName = item?.console ?? item?.platform;
+        startValue =
+          item?.scheduled ??
+          item?.scheduledAt ??
+          item?.starttime ??
+          item?.startTime ??
+          item?.startsAt ??
+          null;
+        estimate =
+          item?.run_time ??
+          item?.length ??
+          item?.estimateSeconds ??
+          item?.estimate ??
+          null;
+        setupSeconds = Number(item?.setupSeconds ?? 0);
+        type = item?.type ?? item?.runType ?? 'speedrun';
+      }
+
+      let start;
+      if (startValue) {
+        start = new Date(startValue);
+      } else if (nextCalculatedStart && !Number.isNaN(nextCalculatedStart.getTime())) {
+        start = new Date(nextCalculatedStart);
+      } else {
+        start = new Date(NaN);
+      }
+
+      // 若來源沒有每場的固定時間，從活動起始時間依預估時長及設定時間推算。
+      if (!Number.isNaN(start.getTime())) {
+        nextCalculatedStart = new Date(
+          start.getTime() +
+          durationToSeconds(estimate) * 1000 +
+          Math.max(0, setupSeconds) * 1000
+        );
+      }
+
+      const runnerText = Array.isArray(runners)
+        ? runners.map(runner =>
+            typeof runner === 'string' ? runner : (runner?.name ?? '')
+          ).filter(Boolean).join(', ')
+        : (runners ?? '');
+
+      return {
+        game: typeof name === 'string' ? name : (name?.name ?? ''),
+        category: category ?? '',
+        runners: runnerText,
+        start,
+        estimate,
+        console: consoleName ?? '',
+        type
+      };
+    }).filter(run =>
+      (run.type === 'speedrun' || run.game) &&
+      run.game &&
+      !Number.isNaN(run.start.getTime())
+    );
+
+    if (!allRuns.length) {
+      throw new Error(
+        '已讀取 JSON，但無法產生有效賽程。請確認每場賽事有遊戲名稱及開始時間，或資料包含 event.startsAt。'
+      );
+    }
+
+    console.log(`✅ 賽程正規化完成：${allRuns.length} 場`);
+
+
+    createDayButtons(); // 建立上方的日期選單
+
+    // =============== ✅ 自動偵測目前時間的節目 ===============
+
+    const taipeiOffset = 8 * 60 * 60 * 1000; // 台北時區偏移（毫秒），目前沒用到但保留
+    const now = Date.now(); // 取得當前時間的 UTC 毫秒數
+
+    const currentRun = (() => {
+      if (!allRuns.length) return null; // 沒有節目直接回 null
+
+      // 先過濾出有開始時間的節目，並以開始時間正序排序
+      const sorted = allRuns
+        .filter(r => r.start)
+        .sort((a, b) => a.start - b.start);
+
+      // 取最後一個節目的開始時間（毫秒）
+      if (!sorted.length) return null;
+
+      const lastRunStart = sorted[sorted.length - 1].start.getTime();
+
+      // 如果現在時間已超過最後節目開始時間一小時(3600000毫秒)，表示沒節目進行中
+      if (now > lastRunStart + 3600000) return null;
+
+      // 從最新的節目開始往前找，找到第一個開始時間小於等於現在的節目
+      // 找不到的話回傳 null
+      return [...sorted].reverse().find(r => now >= r.start.getTime()) || null;
+    })();
+
+    console.log("正在直播:");
+    console.log(currentRun);
+
+    // 預設顯示第一天（若沒有節目進行中）
+    let dateStrToShow = getUniqueDates()[0];
+
+    // 若有節目正在進行，顯示該節目的日期
+    if (currentRun) {
+      const fmt = new Intl.DateTimeFormat("sv-SE", {
+        timeZone: 'Asia/Taipei',
+        year: 'numeric',
+        month: '2-digit',
+        day: '2-digit',
+      });
+      dateStrToShow = fmt.format(currentRun.start).replace(/-/g, '');
+    }
+
+    // 執行顯示指定日期的節目清單
+    if (dateStrToShow) {
+      await filterAndRender(dateStrToShow);
+
+      // 自動將對應的日期按鈕標記為 active
+      const dayButtons = document.querySelectorAll('.day-button');
+      [...dayButtons].forEach(btn => {
+        if (btn.textContent.replace(/\D/g, '') === dateStrToShow.slice(4)) {
+          btn.classList.add('active');
+        }
+      });
+
+      // 如果有進行中的項目，自動切換到對應的主輪播 slide
+      if (currentRun) {
+        const fmt = new Intl.DateTimeFormat("sv-SE", {
+          timeZone: 'Asia/Taipei',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit',
+        });
+        const targetDay = fmt.format(currentRun.start).replace(/-/g, '');
+        const filteredRuns = allRuns.filter(run =>
+          fmt.format(run.start).replace(/-/g, '') === targetDay
+        );
+        const targetIndex = filteredRuns.findIndex(r => r === currentRun);
+        if (typeof embla?.scrollTo === 'function') {
+          setTimeout(() => {
+            embla.scrollTo(targetIndex); // 自動切到那一場節目的頁面
+          }, 300); // 稍微等 Embla 初始化
+        }
+      }
+    }
+    // =========================================================
+
+  } catch (e) {
+    // 整體流程錯誤，顯示錯誤訊息
+    if (loadingEl) { loadingEl.textContent = '賽程載入失敗，請查看 Console 診斷訊息。'; }
+    console.error(e);
+  } finally {
+    // 不論成功與否，都移除 loading 畫面
+    if (loadingEl) loadingEl.style.display = 'none';
+  }
+}
+
+
+// EST Time 預計長度格式轉換 (PT1H05M → 1 小時 5 分鐘)
+function formatISODuration(duration) {
+  if (duration == null || duration === '') return '';
+
+  let totalSeconds;
+  if (typeof duration === 'number' && Number.isFinite(duration)) {
+    totalSeconds = Math.max(0, Math.floor(duration));
+  } else if (typeof duration === 'string') {
+    const match = duration.match(/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/);
+    if (!match) return duration;
+
+    totalSeconds =
+      parseInt(match[1] || '0', 10) * 3600 +
+      parseInt(match[2] || '0', 10) * 60 +
+      parseInt(match[3] || '0', 10);
+  } else {
+    return '';
+  }
+
+  const hours = Math.floor(totalSeconds / 3600);
+  const minutes = Math.floor((totalSeconds % 3600) / 60);
+  const seconds = totalSeconds % 60;
+  const parts = [];
+  if (hours > 0) parts.push(`${hours} 小時`);
+  if (minutes > 0) parts.push(`${minutes} 分鐘`);
+  if (seconds > 0 && hours === 0) parts.push(`${seconds} 秒`);
+  return parts.join(' ') || '0 分鐘';
+}
+
+
+  function getUniqueDates() {
+    const fmt = new Intl.DateTimeFormat("sv-SE", {
+      timeZone: 'Asia/Taipei',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    });
+    return [...new Set(allRuns.map(run => fmt.format(run.start).replace(/-/g, '')))].sort();
+  }
+
+  function createDayButtons() {
+    const container = document.getElementById('daySelector');
+    if (!container) { console.error('找不到日期選單容器 #daySelector'); return; }
+    container.innerHTML = '';
+    const labelFmt = new Intl.DateTimeFormat("zh-TW", {
+      timeZone: 'Asia/Taipei',
+      month: '2-digit',
+      day: '2-digit',
+      weekday: 'short'
+    });
+
+    getUniqueDates().forEach(dateStr => {
+      // yyyyMMdd
+      const y = dateStr.slice(0,4);
+      const m = dateStr.slice(4,6);
+      const d = dateStr.slice(6,8);
+      const localDate = new Date(`${y}-${m}-${d}T00:00:00`);
+
+      const btn = document.createElement('button');
+      btn.className = 'day-button';
+      // btn.textContent = labelFmt.format(localDate);
+      // let text = labelFmt.format(localDate).replace(/[（）]/g, ' ').trim(); // "07/07 週一"
+
+if (window.innerHeight > window.innerWidth) {
+  // 直式：07/07
+  text = `${m}/${d}`;
+} else {
+  // 橫式：07/07 週一
+  text = labelFmt.format(localDate).replace(/[（）]/g, ' ').trim();
+}
+
+      btn.textContent = text;
+      btn.onclick = () => {
+        document.querySelectorAll('.day-button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        filterAndRender(dateStr);
+      };
+      container.appendChild(btn);
+    });
+  }
+
+  async function filterAndRender(dateStr) {
+    const scheduleList = document.getElementById('scheduleList');
+    const thumbnailContainer = document.getElementById('thumbnailContainer');
+
+
+  const emblaEl = document.getElementById('embla');
+  const thumbListEl = document.getElementById('thumbnailList');
+
+
+
+  // 先移除 fade-in，確保動畫正確觸發
+  emblaEl.classList.remove('fade-in');
+  thumbListEl.classList.remove('fade-in');
+
+  // 加 fade-out 淡出
+  emblaEl.classList.add('fade-out');
+  thumbListEl.classList.add('fade-out');
+
+  // 強制重繪，觸發 transition
+  emblaEl.offsetHeight;
+  thumbListEl.offsetHeight;
+
+  // 等 500ms (動畫時間) 再換內容
+  await new Promise(resolve => setTimeout(resolve, 600));
+
+
+
+
+
+    scheduleList.innerHTML = '';
+    thumbnailContainer.innerHTML = '';
+
+    if (embla) embla.destroy();
+    if (thumbEmbla) thumbEmbla.destroy();
+
+    const fmt = new Intl.DateTimeFormat("sv-SE", {
+      timeZone: 'Asia/Taipei',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+    });
+
+    const filtered = allRuns.filter(run =>
+      fmt.format(run.start).replace(/-/g, '') === dateStr
+    );
+
+    if (filtered.length === 0) {
+      scheduleList.innerHTML = '<div class="embla__slide" style="color:#f00; font-size:1.5rem; padding:1rem;">該日無賽程</div>';
+      return;
+    }
+
+    filtered.forEach((item, i) => {
+
+      // renameDB 已廢除
+      //item.game = window.renameDB[item.game] || item.game;
+
+      // console.log(item.game);
+      //const info = window.gameDB[item.game] || {};
+      const info = gameDB[item.game] || {};
+      const details = (info.RiJW2026 && info.RiJW2026[item.category]) || (info.RiJW2025 && info.RiJW2025[item.category]) || [null, null];
+
+      // 主輪播 slide
+      const slide = document.createElement('div');
+      slide.className = 'embla__slide';
+      slide.innerHTML = `
+        <div class="left-side">
+          <img class="game-boxart" src="${info.boxart || 'https://static-cdn.jtvnw.net/ttv-static/404_boxart-600x800.jpg' || ''}" alt="${item.game}" />
+        </div>
+        <div class="right-side">
+          <h2>${info.tw || info.jp || info.en || item.game}</h2>
+          <h3>${info.jp || ''}</h3>
+          <h3>${info.en || ''}</h3>
+          ${details[0] ? `<p class="category-tw">${details[0]}</p><p>${item.category}</p>` : `<p class="category-tw">${item.category}</p>`}
+<p>
+  <strong>預定開跑：</strong>
+  ${item.start.toLocaleString('zh-TW', { timeZone: 'Asia/Taipei', hourCycle: 'h23', hour: '2-digit', minute: '2-digit' })}
+  　<strong>預計長度：</strong>
+  ${formatISODuration(item.estimate)}
+  　<strong>主機平台：</strong>
+  ${item.console}
+</p>
+          <p><strong>跑者：</strong>${item.runners}</p>
+          ${details[1] ? `<p class="details">${details[1]}</p>` : ''}
+        </div>
+      `;
+      scheduleList.appendChild(slide);
+
+      // 縮圖 slide
+      const thumbSlide = document.createElement('div');
+      thumbSlide.className = 'embla__slide';
+      const thumbImg = document.createElement('img');
+      thumbImg.className = 'thumbnail';
+      thumbImg.src = info.boxart || 'https://static-cdn.jtvnw.net/ttv-static/404_boxart-600x800.jpg' || '';
+      thumbImg.alt = `${item.game} 縮圖`;
+      thumbImg.dataset.index = i;
+      thumbSlide.appendChild(thumbImg);
+      thumbnailContainer.appendChild(thumbSlide);
+    });
+
+    // 初始化 Embla 主輪播
+    embla = EmblaCarousel(document.getElementById('embla'), {
+      loop: false,
+      align: 'start',
+      draggable: true,
+      dragFree: true,
+      speed: 10 },
+      [ EmblaCarouselWheelGestures({ forceWheelAxis: 'y' }) ]
+    );
+
+    // 初始化 Embla 縮圖輪播
+    thumbEmbla = EmblaCarousel(document.getElementById('thumbnailList'), {
+      containScroll: 'trimSnaps',
+      dragFree: true,
+      axis: 'x' },
+      [ EmblaCarouselWheelGestures({ forceWheelAxis: 'y' }) ]
+    );
+
+    function selectThumbnail(index) {
+      document.querySelectorAll('.thumbnail').forEach((thumb, i) => {
+        thumb.classList.toggle('is-selected', i === index);
+      });
+    }
+
+    // 主輪播切換時，同步選中縮圖並滾動縮圖輪播
+    embla.on('select', () => {
+  const index = embla.selectedScrollSnap();
+
+  // 移除所有縮圖上的選擇狀態
+  document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('is-selected'));
+
+  // 加上當前的縮圖選擇狀態
+  const selectedThumb = document.querySelector(`.thumbnail[data-index="${index}"]`);
+  if (selectedThumb) {
+    selectedThumb.classList.add('is-selected');
+    
+    // 捲動到畫面中央，而不是只靠滑入
+    selectedThumb.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+  }
+    });
+
+    // 縮圖點擊跳轉主輪播
+    document.querySelectorAll('.thumbnail').forEach(thumb => {
+      thumb.addEventListener('click', () => {
+        const index = Number(thumb.dataset.index);
+        embla.scrollTo(index);
+      });
+    });
+
+
+
+  // 淡入
+  emblaEl.classList.remove('fade-out');
+  emblaEl.classList.add('fade-in');
+  thumbListEl.classList.remove('fade-out');
+  thumbListEl.classList.add('fade-in');
+
+
+
+
+
+    // 預設選中第一張
+    embla.emit('select');
+  }
+
+  init();
+
+
+window.addEventListener('resize', () => {
+  const currentActive = document.querySelector('.day-button.active');
+  const selectedDateStr = currentActive?.textContent?.replace(/\D/g, '');
+
+  if (allRuns.length && document.getElementById('daySelector')) createDayButtons();
+
+  // 保留使用者目前選擇的日期按鈕
+  const buttons = document.querySelectorAll('.day-button');
+  const firstButton = buttons[0];
+  if (selectedDateStr && buttons.length > 0) {
+    const match = [...buttons].find(btn => btn.textContent.replace(/\D/g, '') === selectedDateStr);
+    if (match) {
+      match.classList.add('active');
+    } else {
+      firstButton?.classList.add('active');
+    }
+  }
+
+});
+
+
+function setRealVH() {
+  const vh = window.innerHeight * 0.01;
+  document.documentElement.style.setProperty('--vh', `${vh}px`);
+}
+setRealVH();
+window.addEventListener('resize', setRealVH);
+
+</script>
+
+</body>
+</html>
