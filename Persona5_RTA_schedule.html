@@ -3,70 +3,46 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-<title>RTA in Japan Winter 2026｜Phantom Thieves Schedule</title>
+<title>RTA in Japan Winter 2026｜Pastel SetUp Idol Schedule</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
   :root {
-    --p5-red: #ed1b24;
-    --p5-red-deep: #b90012;
-    --p5-black: #101014;
-    --p5-paper: #f5f2e9;
-    --p5-yellow: #ffe42e;
-    --p5-gray: #c9c7c0;
-    --p5-ink: #17171b;
+    --sky: #91c7f3;
+    --sky-deep: #6da8e7;
+    --blue: #4386c9;
+    --blue-deep: #315f91;
+    --pink: #f3a4c6;
+    --pink-deep: #df78a8;
+    --yellow: #ffe28a;
+    --chalk: #527d50;
+    --ink: #35516e;
+    --paper: rgba(255, 255, 255, .91);
   }
 
   * { box-sizing: border-box; }
 
   body {
     margin: 0;
-    min-height: 100vh;
     height: calc(var(--vh, 1vh) * 100);
+    min-height: 100vh;
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    color: var(--p5-paper);
-    background-color: var(--p5-black);
-    background-image:
-      radial-gradient(circle, rgba(255,255,255,.12) 1px, transparent 1.5px),
-      linear-gradient(132deg, transparent 0 42%, rgba(237,27,36,.98) 42% 57%, transparent 57% 100%),
-      linear-gradient(115deg, #09090c 0%, #1b1b20 58%, #09090c 100%);
-    background-size: 7px 7px, 100% 100%, 100% 100%;
-    background-attachment: fixed;
-    font-family: 'Noto Sans TC', sans-serif;
+    color: var(--ink);
+    font-family: 'M PLUS Rounded 1c', 'Noto Sans TC', sans-serif;
     user-select: none;
     text-shadow: none;
-    isolation: isolate;
-  }
-
-  body::before {
-    content: '';
-    position: fixed;
-    z-index: -1;
-    inset: -12% -8%;
-    pointer-events: none;
-    background: repeating-linear-gradient(132deg,
-      transparent 0 72px,
-      rgba(255,255,255,.045) 73px 76px,
-      transparent 77px 116px);
-    transform: rotate(-3deg);
-  }
-
-  body::after {
-    content: 'RTA IN JAPAN';
-    position: fixed;
-    z-index: -1;
-    right: -2.5rem;
-    bottom: 7.5rem;
-    color: rgba(255,255,255,.055);
-    font: 900 clamp(4rem, 13vw, 12rem)/.8 'Barlow Condensed', sans-serif;
-    letter-spacing: -.06em;
-    transform: rotate(-9deg);
-    pointer-events: none;
-    white-space: nowrap;
+    background-color: #9ecbf5;
+    background-image:
+      linear-gradient(180deg, rgba(118, 164, 230, .08), rgba(185, 225, 255, .14)),
+      url('./wallpaper9.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
   }
 
   .day-selector {
@@ -74,41 +50,48 @@
     z-index: 2;
     display: flex;
     flex: 0 0 auto;
-    gap: 3px;
-    padding: 9px 12px 12px;
+    gap: 7px;
+    padding: 10px 14px 12px;
     overflow-x: auto;
     overflow-y: hidden;
-    background: rgba(10,10,13,.94);
-    border-bottom: 4px solid var(--p5-red);
-    box-shadow: 0 7px 0 rgba(0,0,0,.35);
+    background: rgba(103, 160, 226, .64);
+    border-bottom: 3px solid rgba(255, 255, 255, .88);
+    box-shadow: 0 5px 16px rgba(53, 104, 166, .15);
+    backdrop-filter: blur(10px);
     scrollbar-width: thin;
-    scrollbar-color: var(--p5-red) #222;
+    scrollbar-color: #f0a8c9 rgba(255,255,255,.35);
   }
 
   .day-button {
-    position: relative;
     flex: 1 1 auto;
     min-width: 0;
-    padding: .72rem .9rem .8rem;
-    border: 0;
-    color: #f5f2e9;
-    background: #25252b;
-    clip-path: polygon(7% 0,100% 0,93% 100%,0 100%);
-    font: 800 1rem/1 'Barlow Condensed', 'Noto Sans TC', sans-serif;
-    letter-spacing: .04em;
+    padding: .72rem 1rem .78rem;
+    border: 2px solid rgba(255,255,255,.92);
+    border-radius: 999px;
+    color: #fff;
+    background: rgba(255,255,255,.22);
+    box-shadow: 0 3px 7px rgba(52, 104, 162, .12);
+    font: 800 1rem/1 'M PLUS Rounded 1c', 'Noto Sans TC', sans-serif;
     white-space: nowrap;
     cursor: pointer;
-    transition: background .18s ease, color .18s ease, transform .18s ease;
+    transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
   }
 
-  .day-button:hover { background: #48484f; transform: translateY(-2px); }
+  .day-button:hover {
+    color: var(--blue-deep);
+    background: rgba(255,255,255,.86);
+    transform: translateY(-2px);
+  }
+
   .day-button.active {
     color: #fff;
-    background: var(--p5-red);
-    box-shadow: inset 0 -4px 0 rgba(0,0,0,.22);
-    text-shadow: 2px 2px 0 rgba(0,0,0,.28);
+    background: linear-gradient(135deg, #f4a7c8, #e889b5);
+    border-color: #fff;
+    box-shadow: 0 4px 0 rgba(174, 91, 135, .2), 0 5px 12px rgba(73, 107, 164, .18);
+    text-shadow: 0 1px 2px rgba(130, 72, 108, .2);
   }
-  .day-button:focus-visible { outline: 3px solid var(--p5-yellow); outline-offset: -5px; }
+
+  .day-button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
 
   /* Main schedule carousel */
   #embla {
@@ -127,24 +110,16 @@
     min-width: 100%;
     display: flex;
     align-items: center;
-    gap: clamp(1rem, 3vw, 3rem);
-    padding: clamp(1rem, 3vw, 3rem);
+    justify-content: flex-start;
+    gap: clamp(.8rem, 2vw, 2rem);
+    padding: clamp(.8rem, 2vw, 2rem) clamp(1rem, 2.8vw, 2.8rem);
     overflow: hidden;
   }
 
-  #embla .embla__slide::before {
-    content: '';
-    position: absolute;
-    z-index: -1;
-    inset: 7% 2.5% 7% 4%;
-    background: rgba(8,8,11,.68);
-    border: 1px solid rgba(255,255,255,.12);
-    clip-path: polygon(3% 0,100% 0,97% 100%,0 100%);
-    box-shadow: 12px 12px 0 rgba(0,0,0,.35);
-  }
-
   .left-side {
-    width: 35%;
+    width: 21%;
+    flex: 0 1 21%;
+    max-width: 290px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -153,90 +128,114 @@
   }
 
   .game-boxart {
-    max-height: 70vh;
-    max-width: 25vw;
+    max-height: 62vh;
+    max-width: min(20vw, 300px);
     object-fit: contain;
-    border: 7px solid var(--p5-paper);
-    outline: 5px solid var(--p5-red);
-    border-radius: 0;
-    box-shadow: 14px 14px 0 rgba(0,0,0,.55);
-    transform: rotate(-2.5deg);
+    padding: 7px;
+    border: 4px solid rgba(255,255,255,.98);
+    border-radius: 22px;
+    background: rgba(255,255,255,.78);
+    box-shadow: 0 10px 25px rgba(46, 99, 157, .24), 0 0 0 5px rgba(243,164,198,.72);
   }
 
   .right-side {
     position: relative;
-    width: 59%;
+    width: 50%;
+    flex: 0 1 50%;
     min-width: 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: .55rem;
-    padding: clamp(1.2rem, 3vw, 2.6rem) clamp(1.4rem, 3.3vw, 3rem);
-    color: var(--p5-ink);
-    background: var(--p5-paper);
-    border-left: 10px solid var(--p5-red);
-    clip-path: polygon(3.5% 0,100% 0,96.5% 100%,0 100%);
+    gap: .48rem;
+    padding: clamp(1.2rem, 2.6vw, 2.4rem);
+    color: var(--ink);
+    background:
+      radial-gradient(circle, rgba(111, 174, 232, .10) 1.2px, transparent 1.5px) 0 0 / 13px 13px,
+      var(--paper);
+    border: 3px solid rgba(255,255,255,.98);
+    border-radius: 28px 28px 28px 9px;
+    box-shadow: 0 12px 28px rgba(47, 100, 158, .22), 0 0 0 5px rgba(136, 192, 240, .35);
+    backdrop-filter: blur(8px);
     white-space: nowrap;
-    filter: drop-shadow(12px 12px 0 rgba(0,0,0,.38));
+  }
+
+  .right-side::after {
+    content: '✦';
+    position: absolute;
+    top: 13px;
+    right: 18px;
+    color: rgba(232, 141, 185, .72);
+    font-size: 1.35rem;
+    pointer-events: none;
   }
 
   .right-side::before {
-    content: 'RTA  /  LIVE SCHEDULE';
-    display: block;
-    margin-bottom: .15rem;
-    color: var(--p5-red);
-    font: 900 .9rem/1 'Barlow Condensed', sans-serif;
-    letter-spacing: .16em;
+    content: '✦  RTA IN JAPAN  ·  LIVE SCHEDULE  ✦';
+    display: inline-flex;
+    align-self: flex-start;
+    margin: 0 0 .25rem;
+    padding: .32rem .8rem;
+    color: #fff;
+    background: linear-gradient(90deg, #76b7ed, #8cc9ef);
+    border: 2px solid #fff;
+    border-radius: 999px;
+    box-shadow: 0 3px 7px rgba(60, 119, 180, .15);
+    font: 800 .78rem/1.2 'M PLUS Rounded 1c', 'Noto Sans TC', sans-serif;
+    letter-spacing: .08em;
   }
 
   .right-side h2 {
-    margin: 0 0 .2rem;
-    color: var(--p5-red);
-    font: 900 clamp(2.3rem, 5.3vw, 4.7rem)/.98 'Barlow Condensed', 'Noto Sans TC', sans-serif;
-    letter-spacing: -.035em;
-    text-shadow: 3px 3px 0 rgba(20,20,20,.12);
+    margin: 0 0 .15rem;
+    color: #397dc0;
+    font: 900 clamp(2.15rem, 4.5vw, 4.3rem)/1.05 'M PLUS Rounded 1c', 'Noto Sans TC', sans-serif;
+    letter-spacing: -.025em;
+    text-shadow: 2px 3px 0 rgba(129, 190, 239, .25);
     overflow-wrap: anywhere;
   }
 
   .right-side h3 {
     margin: 0;
-    color: #4c4b4b;
-    font: 600 clamp(1rem, 2.4vw, 2rem)/1.1 'Barlow Condensed', 'Noto Sans TC', sans-serif;
+    color: #66809b;
+    font: 600 clamp(.95rem, 2vw, 1.8rem)/1.2 'M PLUS Rounded 1c', 'Noto Sans TC', sans-serif;
   }
 
   .category-tw {
     align-self: flex-start;
     margin: .35rem 0 .15rem;
-    padding: .26rem .85rem .35rem;
+    padding: .32rem .95rem .38rem;
     color: #fff;
-    background: var(--p5-black);
-    clip-path: polygon(5% 0,100% 0,94% 100%,0 100%);
-    font-size: clamp(1.05rem, 2vw, 1.7rem);
+    background: linear-gradient(135deg, #f2a6c7, #e98db9);
+    border: 2px solid rgba(255,255,255,.95);
+    border-radius: 999px;
+    box-shadow: 0 3px 8px rgba(183, 102, 144, .16);
+    font-size: clamp(1rem, 1.8vw, 1.55rem);
     font-weight: 900;
     line-height: 1.25;
   }
 
   .right-side p {
-    margin: .25rem 0;
-    color: #29282b;
-    font-size: clamp(.86rem, 1.15vw, 1.05rem);
+    margin: .22rem 0;
+    color: #536e89;
+    font-size: clamp(.84rem, 1.08vw, 1rem);
     font-weight: 500;
-    line-height: 1.55;
+    line-height: 1.6;
     white-space: normal;
   }
 
-  .right-side p strong { color: #111; font-weight: 900; }
+  .right-side p strong { color: #386fa7; font-weight: 900; }
 
   .details {
     align-self: flex-start;
     margin: .25rem 0 0 !important;
-    padding: .35rem .75rem;
-    color: #171717 !important;
-    background: var(--p5-yellow);
-    font-size: clamp(.9rem, 1.6vw, 1.35rem) !important;
-    font-weight: 900 !important;
-    line-height: 1.3 !important;
-    transform: rotate(-1deg);
+    padding: .4rem .9rem;
+    color: #8b6680 !important;
+    background: #fff0b9;
+    border: 2px solid rgba(255,255,255,.95);
+    border-radius: 16px 16px 16px 5px;
+    box-shadow: 0 4px 9px rgba(167, 139, 73, .13);
+    font-size: clamp(.88rem, 1.45vw, 1.25rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
   }
 
   /* Thumbnail carousel */
@@ -245,12 +244,13 @@
     z-index: 2;
     flex: 0 0 auto;
     overflow: hidden;
-    background: rgba(8,8,11,.96);
-    border-top: 4px solid var(--p5-red);
-    box-shadow: 0 -7px 0 rgba(0,0,0,.28);
+    background: rgba(235, 247, 255, .82);
+    border-top: 3px solid rgba(255,255,255,.95);
+    box-shadow: 0 -5px 18px rgba(52, 104, 162, .14);
+    backdrop-filter: blur(9px);
   }
 
-  #thumbnailList .embla__container { display: flex; padding: .75rem .85rem; }
+  #thumbnailList .embla__container { display: flex; padding: .65rem .85rem; }
   #thumbnailList .embla__slide { flex: 0 0 auto; margin-right: .65rem; }
 
   .thumbnail {
@@ -259,19 +259,24 @@
     height: 76px;
     object-fit: cover;
     cursor: pointer;
-    border: 3px solid #44444b;
-    border-radius: 0;
-    filter: grayscale(.65) brightness(.72);
-    transform: skew(-4deg);
-    transition: border-color .18s ease, filter .18s ease, transform .18s ease;
+    border: 3px solid rgba(255,255,255,.98);
+    border-radius: 15px;
+    background: #d8edff;
+    box-shadow: 0 3px 8px rgba(51, 104, 164, .15);
+    filter: saturate(.75) brightness(.97);
+    transition: border-color .18s ease, filter .18s ease, transform .18s ease, box-shadow .18s ease;
   }
 
-  .thumbnail:hover { filter: grayscale(0) brightness(1); transform: skew(-4deg) translateY(-3px); }
+  .thumbnail:hover {
+    filter: saturate(1.08) brightness(1.02);
+    transform: translateY(-3px) rotate(-1deg);
+  }
+
   .thumbnail.is-selected {
-    border: 4px solid var(--p5-yellow);
+    border: 4px solid #f0a0c3;
     filter: none;
-    box-shadow: 5px 5px 0 var(--p5-red);
-    transform: skew(-4deg) translateY(-3px) scale(1.03);
+    box-shadow: 0 4px 0 rgba(211, 125, 165, .2), 0 6px 12px rgba(59, 112, 169, .2);
+    transform: translateY(-3px) scale(1.04);
   }
 
   #loadingOverlay {
@@ -282,52 +287,67 @@
     align-items: center;
     justify-content: center;
     color: #fff;
-    background: var(--p5-red);
-    font: 900 clamp(2rem, 7vw, 5rem)/1 'Barlow Condensed', 'Noto Sans TC', sans-serif;
-    letter-spacing: .05em;
-    text-shadow: 5px 5px 0 #111;
+    background: linear-gradient(145deg, rgba(112, 169, 232, .96), rgba(160, 211, 249, .96));
+    font: 900 clamp(1.8rem, 6vw, 4rem)/1 'M PLUS Rounded 1c', 'Noto Sans TC', sans-serif;
+    letter-spacing: .04em;
+    text-shadow: 0 3px 0 rgba(65, 118, 176, .3);
+  }
+
+  #loadingOverlay::after {
+    content: '  ✦  ♡  ✦';
+    margin-left: .35em;
+    color: #fff0b9;
   }
 
   .fade-out { opacity: 0; transition: opacity .6s ease; }
   .fade-in { opacity: 1; transition: opacity .6s ease; }
 
   @media (orientation: portrait) {
-    body { background-position: center; }
+    body {
+      background-position: 72% center;
+      background-attachment: scroll;
+    }
 
-    .day-selector { gap: 2px; padding: 7px 6px 9px; }
-    .day-button { padding: .7rem .38rem .75rem; font-size: .72rem; }
+    .day-selector { gap: 5px; padding: 7px 7px 9px; }
+    .day-button { padding: .66rem .48rem .7rem; font-size: .72rem; }
 
-    #embla .embla__slide { align-items: center; padding: .75rem .55rem; }
-    #embla .embla__slide::before { inset: 4% 1.5% 4% 2%; }
+    #embla .embla__slide { align-items: center; justify-content: center; padding: .7rem .55rem; }
     .left-side, .game-boxart { display: none !important; }
 
     .right-side {
       width: 100%;
-      max-height: 94%;
-      gap: .45rem;
-      padding: 1.15rem 1.2rem 1.35rem 1.35rem;
-      border-left-width: 7px;
+      flex: 0 1 100%;
+      max-height: 96%;
+      gap: .42rem;
+      padding: 1.15rem 1.1rem 1.25rem;
+      border-radius: 24px 24px 24px 8px;
       white-space: normal;
       overflow-y: auto;
+      background-color: rgba(255,255,255,.94);
     }
 
-    .right-side::before { font-size: .72rem; }
-    .right-side h2 { font-size: clamp(1.8rem, 8vw, 2.8rem); }
-    .right-side h3 { font-size: .9rem; }
-    .category-tw { font-size: 1.05rem; }
-    .right-side p { font-size: .82rem; line-height: 1.5; }
-    .details { font-size: .95rem !important; }
+    .right-side::before { font-size: .67rem; }
+    .right-side h2 { font-size: clamp(1.75rem, 7.6vw, 2.65rem); }
+    .right-side h3 { font-size: .88rem; }
+    .category-tw { font-size: 1rem; }
+    .right-side p { font-size: .82rem; line-height: 1.52; }
+    .details { font-size: .92rem !important; }
 
-    #thumbnailList .embla__container { padding: .55rem; }
-    .thumbnail { width: 58px; height: 58px; }
+    #thumbnailList .embla__container { padding: .5rem; }
+    .thumbnail { width: 58px; height: 58px; border-radius: 12px; }
   }
 
   @media (max-width: 380px) and (orientation: portrait) {
-    .day-button { font-size: .62rem; padding-inline: .25rem; }
-    .right-side { padding: 1rem; }
+    .day-button { font-size: .62rem; padding-inline: .32rem; }
+    .right-side { padding: .95rem; }
     .right-side p { font-size: .76rem; }
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+  }
 </style>
+
 </head>
 <body>
 
