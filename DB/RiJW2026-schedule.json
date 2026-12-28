@@ -13,7 +13,7 @@
       "twitch": "rtainjapan",
       "youtube": "@rtainjapan"
     },
-    "updatedAt": "2026-12-28T17:37:02.716Z",
+    "updatedAt": "2026-12-28T20:59:46.719Z",
     "trackerEventId": 13,
     "theme": "rij-winter"
   },
@@ -1373,7 +1373,7 @@
           "youtube": "https://www.youtube.com/@suwa_xa"
         }
       ],
-      "estimateSeconds": 3360,
+      "estimateSeconds": 4500,
       "setupSeconds": 480,
       "trackerRunId": 1123,
       "commentators": [
@@ -1411,7 +1411,7 @@
           "youtube": "https://www.youtube.com/@DrakodanSRL"
         }
       ],
-      "estimateSeconds": 6900,
+      "estimateSeconds": 6780,
       "setupSeconds": 480,
       "trackerRunId": 1198,
       "commentators": [
