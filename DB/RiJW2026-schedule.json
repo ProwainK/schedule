@@ -13,7 +13,7 @@
       "twitch": "rtainjapan",
       "youtube": "@rtainjapan"
     },
-    "updatedAt": "2026-12-27T16:01:44.545Z",
+    "updatedAt": "2026-12-28T07:52:16.980Z",
     "trackerEventId": 13,
     "theme": "rij-winter"
   },
@@ -883,7 +883,7 @@
         }
       ],
       "estimateSeconds": 3600,
-      "setupSeconds": 480,
+      "setupSeconds": 600,
       "trackerRunId": 1127,
       "showcase": true,
       "commentators": [
@@ -917,7 +917,7 @@
         }
       ],
       "estimateSeconds": 3000,
-      "setupSeconds": 480,
+      "setupSeconds": 1440,
       "trackerRunId": 1132,
       "showcase": true,
       "commentators": [
@@ -952,7 +952,7 @@
         }
       ],
       "estimateSeconds": 2100,
-      "setupSeconds": 480,
+      "setupSeconds": 1560,
       "trackerRunId": 1142
     },
     {
@@ -970,7 +970,7 @@
         }
       ],
       "estimateSeconds": 4500,
-      "setupSeconds": 480,
+      "setupSeconds": 720,
       "trackerRunId": 1119,
       "commentators": [
         {
@@ -992,7 +992,7 @@
         }
       ],
       "estimateSeconds": 2100,
-      "setupSeconds": 480,
+      "setupSeconds": 1200,
       "trackerRunId": 1112,
       "commentators": [
         {
@@ -1016,7 +1016,7 @@
           "youtube": "https://www.youtube.com/@balbalgabaltan"
         }
       ],
-      "estimateSeconds": 13500,
+      "estimateSeconds": 11880,
       "setupSeconds": 480,
       "trackerRunId": 1163
     },
@@ -1033,7 +1033,7 @@
           "x": "https://x.com/oimo_batake"
         }
       ],
-      "estimateSeconds": 3300,
+      "estimateSeconds": 3120,
       "setupSeconds": 480,
       "trackerRunId": 1147
     },
@@ -1051,7 +1051,7 @@
           "youtube": "https://www.youtube.com/@aca220"
         }
       ],
-      "estimateSeconds": 6900,
+      "estimateSeconds": 6060,
       "setupSeconds": 480,
       "trackerRunId": 1143,
       "bids": [
@@ -1179,28 +1179,6 @@
     },
     {
       "id": "run-045",
-      "game": "Terraria",
-      "category": "Reduced All Achievements",
-      "runType": "single",
-      "platform": "PC",
-      "runners": [
-        {
-          "name": "Camel",
-          "x": "https://x.com/drift3theyou"
-        }
-      ],
-      "estimateSeconds": 5700,
-      "setupSeconds": 480,
-      "trackerRunId": 1129,
-      "commentators": [
-        {
-          "name": "ジェットP",
-          "x": "https://x.com/JetP_Mk2"
-        }
-      ]
-    },
-    {
-      "id": "run-046",
       "game": "わびさび寿司ダービー",
       "category": "Any% Normal （Ver.1.0.0‐1.0.2）",
       "runType": "race",
@@ -1232,7 +1210,7 @@
       ]
     },
     {
-      "id": "run-047",
+      "id": "run-046",
       "game": "スター・ウォーズ ローグ スコードロン III：レベルストライク",
       "category": "NG+ All Missions",
       "runType": "single",
@@ -1252,6 +1230,28 @@
         {
           "name": "世界遺産(ゴロー)",
           "x": "https://x.com/orega_sekaiisan"
+        }
+      ]
+    },
+    {
+      "id": "run-047",
+      "game": "Terraria",
+      "category": "Reduced All Achievements",
+      "runType": "single",
+      "platform": "PC",
+      "runners": [
+        {
+          "name": "Camel",
+          "x": "https://x.com/drift3theyou"
+        }
+      ],
+      "estimateSeconds": 5700,
+      "setupSeconds": 480,
+      "trackerRunId": 1129,
+      "commentators": [
+        {
+          "name": "ジェットP",
+          "x": "https://x.com/JetP_Mk2"
         }
       ]
     },
@@ -1283,6 +1283,33 @@
     },
     {
       "id": "run-049",
+      "game": "東方地霊殿 〜 Subterranean Animism.",
+      "category": "Lunatic スコアアタック",
+      "runType": "single",
+      "platform": "PC",
+      "runners": [
+        {
+          "name": "かも猫",
+          "twitch": "https://www.twitch.tv/kamoneko_nonaku",
+          "x": "https://x.com/kamoneko_nonaku",
+          "youtube": "https://www.youtube.com/@kamoneko_nonaku"
+        }
+      ],
+      "estimateSeconds": 2820,
+      "setupSeconds": 480,
+      "trackerRunId": 1195,
+      "showcase": true,
+      "commentators": [
+        {
+          "name": "ごぼう",
+          "twitch": "https://www.twitch.tv/gobousa",
+          "x": "https://x.com/gobou_th",
+          "youtube": "https://www.youtube.com/@%E3%81%86%E3%81%95%E3%81%93th"
+        }
+      ]
+    },
+    {
+      "id": "run-050",
       "game": "ベヨネッタ2",
       "category": "Any% Rosa ∞ Climax",
       "runType": "single",
@@ -1312,33 +1339,6 @@
           "title": "目隠しでスタッフロール戦闘",
           "url": "https://tracker.rtain.jp/bid/3329",
           "hasGoal": true
-        }
-      ]
-    },
-    {
-      "id": "run-050",
-      "game": "東方地霊殿 〜 Subterranean Animism.",
-      "category": "Lunatic スコアアタック",
-      "runType": "single",
-      "platform": "PC",
-      "runners": [
-        {
-          "name": "かも猫",
-          "twitch": "https://www.twitch.tv/kamoneko_nonaku",
-          "x": "https://x.com/kamoneko_nonaku",
-          "youtube": "https://www.youtube.com/@kamoneko_nonaku"
-        }
-      ],
-      "estimateSeconds": 2820,
-      "setupSeconds": 480,
-      "trackerRunId": 1195,
-      "showcase": true,
-      "commentators": [
-        {
-          "name": "ごぼう",
-          "twitch": "https://www.twitch.tv/gobousa",
-          "x": "https://x.com/gobou_th",
-          "youtube": "https://www.youtube.com/@%E3%81%86%E3%81%95%E3%81%93th"
         }
       ]
     },
@@ -1526,24 +1526,27 @@
     },
     {
       "id": "run-058",
-      "game": "EASTWARD",
-      "category": "Any% FGS",
+      "game": "マリオ&ルイージRPG2",
+      "category": "Any%",
       "runType": "single",
-      "platform": "PC",
+      "platform": "DS",
       "runners": [
         {
-          "name": "ひなめが",
-          "twitch": "https://www.twitch.tv/hinamega",
-          "x": "https://x.com/hinamega"
+          "name": "とんこつ",
+          "twitch": "https://www.twitch.tv/tonkotsu_tnkt",
+          "x": "https://x.com/tnkt_kong",
+          "youtube": "https://www.youtube.com/@tonkotsu_tnkt"
         }
       ],
-      "estimateSeconds": 9600,
+      "estimateSeconds": 8700,
       "setupSeconds": 480,
-      "trackerRunId": 1106,
+      "trackerRunId": 1175,
       "commentators": [
         {
-          "name": "ぼぶそん",
-          "x": "https://x.com/BOBSON27"
+          "name": "りふ",
+          "twitch": "https://www.twitch.tv/ref0417",
+          "x": "https://x.com/ref0417",
+          "youtube": "https://www.youtube.com/@ref0417"
         }
       ]
     },
@@ -1597,27 +1600,24 @@
     },
     {
       "id": "run-061",
-      "game": "マリオ&ルイージRPG2",
-      "category": "Any%",
+      "game": "EASTWARD",
+      "category": "Any% FGS",
       "runType": "single",
-      "platform": "DS",
+      "platform": "PC",
       "runners": [
         {
-          "name": "とんこつ",
-          "twitch": "https://www.twitch.tv/tonkotsu_tnkt",
-          "x": "https://x.com/tnkt_kong",
-          "youtube": "https://www.youtube.com/@tonkotsu_tnkt"
+          "name": "ひなめが",
+          "twitch": "https://www.twitch.tv/hinamega",
+          "x": "https://x.com/hinamega"
         }
       ],
-      "estimateSeconds": 8700,
+      "estimateSeconds": 9600,
       "setupSeconds": 480,
-      "trackerRunId": 1175,
+      "trackerRunId": 1106,
       "commentators": [
         {
-          "name": "りふ",
-          "twitch": "https://www.twitch.tv/ref0417",
-          "x": "https://x.com/ref0417",
-          "youtube": "https://www.youtube.com/@ref0417"
+          "name": "ぼぶそん",
+          "x": "https://x.com/BOBSON27"
         }
       ]
     },
@@ -1698,6 +1698,23 @@
     },
     {
       "id": "run-065",
+      "game": "Do You even Forklift?",
+      "category": "Any%",
+      "runType": "single",
+      "platform": "PC",
+      "runners": [
+        {
+          "name": "カゲタロ",
+          "twitch": "https://www.twitch.tv/kagetar0",
+          "x": "https://x.com/kagetar0"
+        }
+      ],
+      "estimateSeconds": 1680,
+      "setupSeconds": 480,
+      "trackerRunId": 1103
+    },
+    {
+      "id": "run-066",
       "game": "モンスターハンター4G",
       "category": "Caravan Any% (Shagaru Magala)",
       "runType": "single",
@@ -1713,23 +1730,6 @@
       "estimateSeconds": 12600,
       "setupSeconds": 480,
       "trackerRunId": 1179
-    },
-    {
-      "id": "run-066",
-      "game": "Do You even Forklift?",
-      "category": "Any%",
-      "runType": "single",
-      "platform": "PC",
-      "runners": [
-        {
-          "name": "カゲタロ",
-          "twitch": "https://www.twitch.tv/kagetar0",
-          "x": "https://x.com/kagetar0"
-        }
-      ],
-      "estimateSeconds": 1680,
-      "setupSeconds": 480,
-      "trackerRunId": 1103
     },
     {
       "id": "run-067",
@@ -2108,26 +2108,25 @@
     },
     {
       "id": "run-083",
-      "game": "レミングス2 ザ・トライブス",
-      "category": "All Levels \"Gold%\"",
+      "game": "サイレントヒルf",
+      "category": "NG Casual Any%",
       "runType": "single",
-      "platform": "MS-DOS",
+      "platform": "PC",
       "runners": [
         {
-          "name": "ピロ彦",
-          "twitch": "https://www.twitch.tv/pirohiko",
-          "x": "https://x.com/pirohiko",
-          "youtube": "https://www.youtube.com/@pirohiko"
+          "name": "志々島",
+          "twitch": "https://www.twitch.tv/shishijima402",
+          "x": "https://x.com/shishijima402"
         }
       ],
-      "estimateSeconds": 7800,
+      "estimateSeconds": 6000,
       "setupSeconds": 480,
-      "trackerRunId": 1181,
+      "trackerRunId": 1149,
       "commentators": [
         {
-          "name": "ひっしー",
-          "x": "https://x.com/Hitsheegame",
-          "youtube": "https://www.youtube.com/@Hitshee_Hotplate"
+          "name": "のんのん",
+          "twitch": "https://www.twitch.tv/nonnonx",
+          "x": "https://x.com/nonnonx8"
         }
       ]
     },
@@ -2177,25 +2176,26 @@
     },
     {
       "id": "run-086",
-      "game": "サイレントヒルf",
-      "category": "NG Casual Any%",
+      "game": "レミングス2 ザ・トライブス",
+      "category": "All Levels \"Gold%\"",
       "runType": "single",
-      "platform": "PC",
+      "platform": "MS-DOS",
       "runners": [
         {
-          "name": "志々島",
-          "twitch": "https://www.twitch.tv/shishijima402",
-          "x": "https://x.com/shishijima402"
+          "name": "ピロ彦",
+          "twitch": "https://www.twitch.tv/pirohiko",
+          "x": "https://x.com/pirohiko",
+          "youtube": "https://www.youtube.com/@pirohiko"
         }
       ],
-      "estimateSeconds": 6000,
+      "estimateSeconds": 7800,
       "setupSeconds": 480,
-      "trackerRunId": 1149,
+      "trackerRunId": 1181,
       "commentators": [
         {
-          "name": "のんのん",
-          "twitch": "https://www.twitch.tv/nonnonx",
-          "x": "https://x.com/nonnonx8"
+          "name": "ひっしー",
+          "x": "https://x.com/Hitsheegame",
+          "youtube": "https://www.youtube.com/@Hitshee_Hotplate"
         }
       ]
     },
