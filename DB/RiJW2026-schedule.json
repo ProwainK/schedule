@@ -13,7 +13,7 @@
       "twitch": "rtainjapan",
       "youtube": "@rtainjapan"
     },
-    "updatedAt": "2026-12-28T10:54:03.293Z",
+    "updatedAt": "2026-12-28T17:37:02.716Z",
     "trackerEventId": 13,
     "theme": "rij-winter"
   },
@@ -1223,7 +1223,7 @@
           "youtube": "https://www.youtube.com/@metroidpyonkichi4189"
         }
       ],
-      "estimateSeconds": 6000,
+      "estimateSeconds": 5460,
       "setupSeconds": 480,
       "trackerRunId": 1153,
       "commentators": [
@@ -1245,7 +1245,7 @@
           "x": "https://x.com/drift3theyou"
         }
       ],
-      "estimateSeconds": 5700,
+      "estimateSeconds": 4140,
       "setupSeconds": 480,
       "trackerRunId": 1129,
       "commentators": [
@@ -1269,7 +1269,7 @@
           "youtube": "https://www.youtube.com/@nicoyutapon"
         }
       ],
-      "estimateSeconds": 1200,
+      "estimateSeconds": 1080,
       "setupSeconds": 480,
       "trackerRunId": 1146,
       "commentators": [
@@ -1295,7 +1295,7 @@
           "youtube": "https://www.youtube.com/@kamoneko_nonaku"
         }
       ],
-      "estimateSeconds": 2820,
+      "estimateSeconds": 2160,
       "setupSeconds": 480,
       "trackerRunId": 1195,
       "showcase": true,
@@ -1355,7 +1355,7 @@
           "x": "https://x.com/nagai_megm"
         }
       ],
-      "estimateSeconds": 900,
+      "estimateSeconds": 1320,
       "setupSeconds": 480,
       "trackerRunId": 1136
     },
@@ -1504,7 +1504,21 @@
       ],
       "estimateSeconds": 4680,
       "setupSeconds": 480,
-      "trackerRunId": 1158
+      "trackerRunId": 1158,
+      "bids": [
+        {
+          "id": "bid-3236",
+          "title": "ファイル名の選択",
+          "url": "https://tracker.rtain.jp/bid/3236",
+          "hasGoal": false
+        },
+        {
+          "id": "bid-3327",
+          "title": "目隠しでラスボス撃破",
+          "url": "https://tracker.rtain.jp/bid/3327",
+          "hasGoal": true
+        }
+      ]
     },
     {
       "id": "run-057",
@@ -1522,7 +1536,15 @@
       ],
       "estimateSeconds": 2640,
       "setupSeconds": 480,
-      "trackerRunId": 1160
+      "trackerRunId": 1160,
+      "bids": [
+        {
+          "id": "bid-3328",
+          "title": "Raft Skipに挑戦",
+          "url": "https://tracker.rtain.jp/bid/3328",
+          "hasGoal": true
+        }
+      ]
     },
     {
       "id": "run-058",
