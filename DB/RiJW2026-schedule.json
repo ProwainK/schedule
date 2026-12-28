@@ -13,7 +13,7 @@
       "twitch": "rtainjapan",
       "youtube": "@rtainjapan"
     },
-    "updatedAt": "2026-12-28T07:52:16.980Z",
+    "updatedAt": "2026-12-28T10:54:03.293Z",
     "trackerEventId": 13,
     "theme": "rij-winter"
   },
@@ -1108,7 +1108,7 @@
         }
       ],
       "estimateSeconds": 14700,
-      "setupSeconds": 480,
+      "setupSeconds": 720,
       "trackerRunId": 1171,
       "commentators": [
         {
@@ -1141,7 +1141,7 @@
         }
       ],
       "estimateSeconds": 1740,
-      "setupSeconds": 480,
+      "setupSeconds": 1680,
       "trackerRunId": 1150,
       "commentators": [
         {
@@ -1167,7 +1167,7 @@
         }
       ],
       "estimateSeconds": 1800,
-      "setupSeconds": 480,
+      "setupSeconds": 720,
       "trackerRunId": 1156,
       "commentators": [
         {
@@ -2035,48 +2035,6 @@
     },
     {
       "id": "run-080",
-      "game": "ファイナルファンタジーIVピクセルリマスター",
-      "category": "Any%",
-      "runType": "single",
-      "platform": "PC",
-      "runners": [
-        {
-          "name": "かしわ親方",
-          "twitch": "https://www.twitch.tv/kashiwa_oyakata",
-          "x": "https://x.com/kashiwa_oyakata",
-          "youtube": "https://www.youtube.com/@%E3%81%8B%E3%81%97%E3%82%8F%E8%A6%AA%E6%96%B9"
-        }
-      ],
-      "estimateSeconds": 9900,
-      "setupSeconds": 480,
-      "trackerRunId": 1169,
-      "commentators": [
-        {
-          "name": "ぐみす",
-          "x": "https://x.com/katsumachi1003",
-          "youtube": "https://www.youtube.com/@%E3%81%90%E3%81%BF%E3%81%99"
-        }
-      ]
-    },
-    {
-      "id": "run-081",
-      "game": "バイオハザード ヴィレッジ",
-      "category": "VR Mode NG Glitchless",
-      "runType": "single",
-      "platform": "PlayStation 5",
-      "runners": [
-        {
-          "name": "したい",
-          "twitch": "https://www.twitch.tv/sitai1130",
-          "x": "https://x.com/shitai_"
-        }
-      ],
-      "estimateSeconds": 6600,
-      "setupSeconds": 480,
-      "trackerRunId": 1167
-    },
-    {
-      "id": "run-082",
       "game": "Resident Evil Gaiden",
       "category": "Any%",
       "runType": "race",
@@ -2105,6 +2063,48 @@
           "x": "https://x.com/oimo_batake"
         }
       ]
+    },
+    {
+      "id": "run-081",
+      "game": "ファイナルファンタジーIVピクセルリマスター",
+      "category": "Any%",
+      "runType": "single",
+      "platform": "PC",
+      "runners": [
+        {
+          "name": "かしわ親方",
+          "twitch": "https://www.twitch.tv/kashiwa_oyakata",
+          "x": "https://x.com/kashiwa_oyakata",
+          "youtube": "https://www.youtube.com/@%E3%81%8B%E3%81%97%E3%82%8F%E8%A6%AA%E6%96%B9"
+        }
+      ],
+      "estimateSeconds": 9900,
+      "setupSeconds": 480,
+      "trackerRunId": 1169,
+      "commentators": [
+        {
+          "name": "ぐみす",
+          "x": "https://x.com/katsumachi1003",
+          "youtube": "https://www.youtube.com/@%E3%81%90%E3%81%BF%E3%81%99"
+        }
+      ]
+    },
+    {
+      "id": "run-082",
+      "game": "バイオハザード ヴィレッジ",
+      "category": "VR Mode NG Glitchless",
+      "runType": "single",
+      "platform": "PlayStation 5",
+      "runners": [
+        {
+          "name": "したい",
+          "twitch": "https://www.twitch.tv/sitai1130",
+          "x": "https://x.com/shitai_"
+        }
+      ],
+      "estimateSeconds": 6600,
+      "setupSeconds": 480,
+      "trackerRunId": 1167
     },
     {
       "id": "run-083",
