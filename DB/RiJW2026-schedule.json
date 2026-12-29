@@ -13,7 +13,7 @@
       "twitch": "rtainjapan",
       "youtube": "@rtainjapan"
     },
-    "updatedAt": "2026-12-28T20:59:46.719Z",
+    "updatedAt": "2026-12-29T06:34:18.501Z",
     "trackerEventId": 13,
     "theme": "rij-winter"
   },
@@ -1476,7 +1476,7 @@
           "youtube": "https://www.youtube.com/@swan.46"
         }
       ],
-      "estimateSeconds": 12300,
+      "estimateSeconds": 11940,
       "setupSeconds": 480,
       "trackerRunId": 1159,
       "commentators": [
@@ -1502,7 +1502,7 @@
           "youtube": "https://www.youtube.com/@thunderbolt773"
         }
       ],
-      "estimateSeconds": 4680,
+      "estimateSeconds": 4380,
       "setupSeconds": 480,
       "trackerRunId": 1158,
       "bids": [
@@ -1534,7 +1534,7 @@
           "youtube": "https://www.youtube.com/@cron119"
         }
       ],
-      "estimateSeconds": 2640,
+      "estimateSeconds": 3180,
       "setupSeconds": 480,
       "trackerRunId": 1160,
       "bids": [
@@ -1560,7 +1560,7 @@
           "youtube": "https://www.youtube.com/@tonkotsu_tnkt"
         }
       ],
-      "estimateSeconds": 8700,
+      "estimateSeconds": 9060,
       "setupSeconds": 480,
       "trackerRunId": 1175,
       "commentators": [
@@ -1585,8 +1585,8 @@
           "x": "https://x.com/kmatz723"
         }
       ],
-      "estimateSeconds": 2520,
-      "setupSeconds": 480,
+      "estimateSeconds": 1800,
+      "setupSeconds": 360,
       "trackerRunId": 1199,
       "commentators": [
         {
@@ -1716,6 +1716,14 @@
           "x": "https://x.com/iFuyusango",
           "youtube": "https://www.youtube.com/@iFuyusango"
         }
+      ],
+      "bids": [
+        {
+          "id": "bid-3287",
+          "title": "プレイヤーの名前",
+          "url": "https://tracker.rtain.jp/bid/3287",
+          "hasGoal": false
+        }
       ]
     },
     {
@@ -1733,7 +1741,15 @@
       ],
       "estimateSeconds": 1680,
       "setupSeconds": 480,
-      "trackerRunId": 1103
+      "trackerRunId": 1103,
+      "bids": [
+        {
+          "id": "bid-3316",
+          "title": "All Levels に変更",
+          "url": "https://tracker.rtain.jp/bid/3316",
+          "hasGoal": true
+        }
+      ]
     },
     {
       "id": "run-066",
@@ -1751,7 +1767,15 @@
       ],
       "estimateSeconds": 12600,
       "setupSeconds": 480,
-      "trackerRunId": 1179
+      "trackerRunId": 1179,
+      "bids": [
+        {
+          "id": "bid-3295",
+          "title": "使用する武器",
+          "url": "https://tracker.rtain.jp/bid/3295",
+          "hasGoal": false
+        }
+      ]
     },
     {
       "id": "run-067",
@@ -1769,7 +1793,15 @@
       ],
       "estimateSeconds": 2100,
       "setupSeconds": 480,
-      "trackerRunId": 1174
+      "trackerRunId": 1174,
+      "bids": [
+        {
+          "id": "bid-3330",
+          "title": "DLC要素追加",
+          "url": "https://tracker.rtain.jp/bid/3330",
+          "hasGoal": true
+        }
+      ]
     },
     {
       "id": "run-068",
