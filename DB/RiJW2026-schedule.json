@@ -13,7 +13,7 @@
       "twitch": "rtainjapan",
       "youtube": "@rtainjapan"
     },
-    "updatedAt": "2026-12-29T08:24:29.090Z",
+    "updatedAt": "2026-12-29T13:47:01.252Z",
     "trackerEventId": 13,
     "theme": "rij-winter"
   },
@@ -1633,8 +1633,8 @@
           "x": "https://x.com/hinamega"
         }
       ],
-      "estimateSeconds": 9600,
-      "setupSeconds": 480,
+      "estimateSeconds": 8820,
+      "setupSeconds": 240,
       "trackerRunId": 1106,
       "commentators": [
         {
@@ -1664,8 +1664,16 @@
         }
       ],
       "estimateSeconds": 960,
-      "setupSeconds": 480,
-      "trackerRunId": 1190
+      "setupSeconds": 240,
+      "trackerRunId": 1190,
+      "commentators": [
+        {
+          "name": "KeynNaka",
+          "twitch": "https://www.twitch.tv/keynnaka",
+          "x": "https://x.com/keynnaka",
+          "youtube": "https://www.youtube.com/@keynnaka"
+        }
+      ]
     },
     {
       "id": "run-063",
@@ -1681,8 +1689,8 @@
           "youtube": "https://www.youtube.com/@sabbo_master"
         }
       ],
-      "estimateSeconds": 2700,
-      "setupSeconds": 480,
+      "estimateSeconds": 2340,
+      "setupSeconds": 240,
       "trackerRunId": 1116,
       "commentators": [
         {
@@ -1706,7 +1714,7 @@
           "youtube": "https://www.youtube.com/@aKaFuKuSnap"
         }
       ],
-      "estimateSeconds": 1680,
+      "estimateSeconds": 1320,
       "setupSeconds": 480,
       "trackerRunId": 1172,
       "commentators": [
@@ -1740,7 +1748,7 @@
         }
       ],
       "estimateSeconds": 1680,
-      "setupSeconds": 480,
+      "setupSeconds": 1200,
       "trackerRunId": 1103,
       "bids": [
         {
@@ -1753,32 +1761,6 @@
     },
     {
       "id": "run-066",
-      "game": "モンスターハンター4G",
-      "category": "Caravan Any% (Shagaru Magala)",
-      "runType": "single",
-      "platform": "3DS",
-      "runners": [
-        {
-          "name": "mosstkm(もす)",
-          "twitch": "https://www.twitch.tv/mosstkm",
-          "x": "https://x.com/Creeping_LUIGI",
-          "youtube": "https://www.youtube.com/@tkmmoss4806"
-        }
-      ],
-      "estimateSeconds": 12600,
-      "setupSeconds": 480,
-      "trackerRunId": 1179,
-      "bids": [
-        {
-          "id": "bid-3295",
-          "title": "使用する武器",
-          "url": "https://tracker.rtain.jp/bid/3295",
-          "hasGoal": false
-        }
-      ]
-    },
-    {
-      "id": "run-067",
       "game": "マイティ・グース",
       "category": "Any% - Normal",
       "runType": "single",
@@ -1804,7 +1786,7 @@
       ]
     },
     {
-      "id": "run-068",
+      "id": "run-067",
       "game": "シャドウゲイト",
       "category": "Glitched",
       "runType": "single",
@@ -1829,7 +1811,7 @@
       ]
     },
     {
-      "id": "run-069",
+      "id": "run-068",
       "game": "ドンキーコング バナンザ",
       "category": "Any% Restricted 1P",
       "runType": "race",
@@ -1861,7 +1843,7 @@
       ]
     },
     {
-      "id": "run-070",
+      "id": "run-069",
       "game": "スーパードンキーコング2 ディクシー&ディディー",
       "category": "True Ending",
       "runType": "single",
@@ -1882,7 +1864,7 @@
       ]
     },
     {
-      "id": "run-071",
+      "id": "run-070",
       "game": "タイムクライシス2",
       "category": "Single_Controller_Ammo:Normal",
       "runType": "single",
@@ -1899,7 +1881,7 @@
       "trackerRunId": 1162
     },
     {
-      "id": "run-072",
+      "id": "run-071",
       "game": "Doom 64 (2020)",
       "category": "Watch Me Die-Max",
       "runType": "single",
@@ -1914,10 +1896,25 @@
       ],
       "estimateSeconds": 5700,
       "setupSeconds": 480,
-      "trackerRunId": 1104
+      "trackerRunId": 1104,
+      "bids": [
+        {
+          "id": "bid-3317",
+          "title": "Fun Levels に挑戦",
+          "url": "https://tracker.rtain.jp/bid/3317",
+          "hasGoal": true
+        }
+      ],
+      "commentators": [
+        {
+          "name": "タツカコ",
+          "x": "https://x.com/tatsurd",
+          "youtube": "https://www.youtube.com/@tatsurdcacocaco"
+        }
+      ]
     },
     {
-      "id": "run-073",
+      "id": "run-072",
       "game": "リング",
       "category": "Any%",
       "runType": "single",
@@ -1931,10 +1928,18 @@
       ],
       "estimateSeconds": 4500,
       "setupSeconds": 480,
-      "trackerRunId": 1180
+      "trackerRunId": 1180,
+      "bids": [
+        {
+          "id": "bid-3331",
+          "title": "呪いのビデオ",
+          "url": "https://tracker.rtain.jp/bid/3331",
+          "hasGoal": true
+        }
+      ]
     },
     {
-      "id": "run-074",
+      "id": "run-073",
       "game": "九日ナインソール",
       "category": "Any% Restricted",
       "runType": "single",
@@ -1954,10 +1959,18 @@
           "twitch": "https://www.twitch.tv/foxqoo",
           "x": "https://x.com/foxqoo3969"
         }
+      ],
+      "bids": [
+        {
+          "id": "bid-3333",
+          "title": "MODボスと対決",
+          "url": "https://tracker.rtain.jp/bid/3333",
+          "hasGoal": true
+        }
       ]
     },
     {
-      "id": "run-075",
+      "id": "run-074",
       "game": "マリオパーティDS",
       "category": "Story Mode",
       "runType": "single",
@@ -1979,7 +1992,7 @@
       ]
     },
     {
-      "id": "run-076",
+      "id": "run-075",
       "game": "ポケモン不思議のダンジョン 空の探検隊",
       "category": "Any% No-WM",
       "runType": "single",
@@ -2005,7 +2018,7 @@
       ]
     },
     {
-      "id": "run-077",
+      "id": "run-076",
       "game": "New スーパーマリオブラザーズ Wii",
       "category": "Any%",
       "runType": "race",
@@ -2055,7 +2068,7 @@
       ]
     },
     {
-      "id": "run-078",
+      "id": "run-077",
       "game": "奇々怪界　黒マントの謎",
       "category": "Story Mode Normal",
       "runType": "single",
@@ -2071,7 +2084,7 @@
       "trackerRunId": 1188
     },
     {
-      "id": "run-079",
+      "id": "run-078",
       "game": "悪魔城ドラキュラ 奪われた刻印",
       "category": "Shanoa Any% No Ace",
       "runType": "single",
@@ -2088,7 +2101,7 @@
       "trackerRunId": 1191
     },
     {
-      "id": "run-080",
+      "id": "run-079",
       "game": "Resident Evil Gaiden",
       "category": "Any%",
       "runType": "race",
@@ -2119,7 +2132,7 @@
       ]
     },
     {
-      "id": "run-081",
+      "id": "run-080",
       "game": "ファイナルファンタジーIVピクセルリマスター",
       "category": "Any%",
       "runType": "single",
@@ -2144,7 +2157,7 @@
       ]
     },
     {
-      "id": "run-082",
+      "id": "run-081",
       "game": "バイオハザード ヴィレッジ",
       "category": "VR Mode NG Glitchless",
       "runType": "single",
@@ -2161,7 +2174,7 @@
       "trackerRunId": 1167
     },
     {
-      "id": "run-083",
+      "id": "run-082",
       "game": "サイレントヒルf",
       "category": "NG Casual Any%",
       "runType": "single",
@@ -2185,7 +2198,7 @@
       ]
     },
     {
-      "id": "run-084",
+      "id": "run-083",
       "game": "JUMP KING QUEST",
       "category": "Any%",
       "runType": "single",
@@ -2203,7 +2216,7 @@
       "trackerRunId": 1117
     },
     {
-      "id": "run-085",
+      "id": "run-084",
       "game": "キングダム ハーツIII",
       "category": "Any%, New Game, Critical",
       "runType": "single",
@@ -2229,7 +2242,7 @@
       ]
     },
     {
-      "id": "run-086",
+      "id": "run-085",
       "game": "レミングス2 ザ・トライブス",
       "category": "All Levels \"Gold%\"",
       "runType": "single",
@@ -2254,7 +2267,7 @@
       ]
     },
     {
-      "id": "run-087",
+      "id": "run-086",
       "game": "妖怪ウォッチ2",
       "category": "Any% No Passwords/QR Codes/Trading",
       "runType": "single",
@@ -2285,7 +2298,7 @@
       ]
     },
     {
-      "id": "run-088",
+      "id": "run-087",
       "game": "Final Fantasy 2 Pixel Remaster",
       "category": "Any%",
       "runType": "single",
@@ -2311,7 +2324,7 @@
       ]
     },
     {
-      "id": "run-089",
+      "id": "run-088",
       "game": "まつけけBURST!",
       "category": "ストーリーモード7キャラ",
       "runType": "single",
@@ -2329,7 +2342,7 @@
       "trackerRunId": 1138
     },
     {
-      "id": "run-090",
+      "id": "run-089",
       "game": "スターオーシャン Till the End of Time ディレクターズカット",
       "category": "Any%",
       "runType": "single",
@@ -2354,7 +2367,7 @@
       ]
     },
     {
-      "id": "run-091",
+      "id": "run-090",
       "game": "イースⅥ-ナピシュテムの匣-",
       "category": "Any% Normal",
       "runType": "race",
