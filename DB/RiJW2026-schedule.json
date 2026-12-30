@@ -13,7 +13,7 @@
       "twitch": "rtainjapan",
       "youtube": "@rtainjapan"
     },
-    "updatedAt": "2026-12-29T13:47:01.252Z",
+    "updatedAt": "2026-12-30T07:53:33.803Z",
     "trackerEventId": 13,
     "theme": "rij-winter"
   },
@@ -1800,7 +1800,7 @@
         }
       ],
       "estimateSeconds": 720,
-      "setupSeconds": 480,
+      "setupSeconds": 2100,
       "trackerRunId": 1151,
       "commentators": [
         {
@@ -1812,6 +1812,44 @@
     },
     {
       "id": "run-068",
+      "game": "スーパードンキーコング2 ディクシー&ディディー",
+      "category": "True Ending",
+      "runType": "single",
+      "platform": "SFC",
+      "runners": [
+        {
+          "name": "Leftover",
+          "twitch": "https://www.twitch.tv/leftover0w0"
+        }
+      ],
+      "estimateSeconds": 2160,
+      "setupSeconds": 240,
+      "trackerRunId": 1154,
+      "commentators": [
+        {
+          "name": "炎龍"
+        }
+      ]
+    },
+    {
+      "id": "run-069",
+      "game": "タイムクライシス2",
+      "category": "Single_Controller_Ammo:Normal",
+      "runType": "single",
+      "platform": "PlayStation 2",
+      "runners": [
+        {
+          "name": "いいだ先生",
+          "twitch": "https://www.twitch.tv/iida_teacher",
+          "x": "https://x.com/iida_teacher"
+        }
+      ],
+      "estimateSeconds": 1080,
+      "setupSeconds": 480,
+      "trackerRunId": 1162
+    },
+    {
+      "id": "run-070",
       "game": "ドンキーコング バナンザ",
       "category": "Any% Restricted 1P",
       "runType": "race",
@@ -1830,7 +1868,7 @@
           "youtube": "https://www.youtube.com/@Haitexas"
         }
       ],
-      "estimateSeconds": 4800,
+      "estimateSeconds": 4200,
       "setupSeconds": 480,
       "trackerRunId": 1164,
       "commentators": [
@@ -1841,44 +1879,6 @@
           "youtube": "https://www.youtube.com/@tonkotsu_tnkt"
         }
       ]
-    },
-    {
-      "id": "run-069",
-      "game": "スーパードンキーコング2 ディクシー&ディディー",
-      "category": "True Ending",
-      "runType": "single",
-      "platform": "SFC",
-      "runners": [
-        {
-          "name": "Leftover",
-          "twitch": "https://www.twitch.tv/leftover0w0"
-        }
-      ],
-      "estimateSeconds": 2160,
-      "setupSeconds": 480,
-      "trackerRunId": 1154,
-      "commentators": [
-        {
-          "name": "炎龍"
-        }
-      ]
-    },
-    {
-      "id": "run-070",
-      "game": "タイムクライシス2",
-      "category": "Single_Controller_Ammo:Normal",
-      "runType": "single",
-      "platform": "PlayStation 2",
-      "runners": [
-        {
-          "name": "いいだ先生",
-          "twitch": "https://www.twitch.tv/iida_teacher",
-          "x": "https://x.com/iida_teacher"
-        }
-      ],
-      "estimateSeconds": 1200,
-      "setupSeconds": 480,
-      "trackerRunId": 1162
     },
     {
       "id": "run-071",
@@ -1927,7 +1927,7 @@
         }
       ],
       "estimateSeconds": 4500,
-      "setupSeconds": 480,
+      "setupSeconds": 240,
       "trackerRunId": 1180,
       "bids": [
         {
@@ -1940,6 +1940,28 @@
     },
     {
       "id": "run-073",
+      "game": "マリオパーティDS",
+      "category": "Story Mode",
+      "runType": "single",
+      "platform": "DS",
+      "runners": [
+        {
+          "name": "じっくりアルゴン",
+          "x": "https://x.com/argonzikkuri",
+          "youtube": "https://www.youtube.com/@18argon19"
+        }
+      ],
+      "estimateSeconds": 9300,
+      "setupSeconds": 480,
+      "trackerRunId": 1177,
+      "commentators": [
+        {
+          "name": "うやくん"
+        }
+      ]
+    },
+    {
+      "id": "run-074",
       "game": "九日ナインソール",
       "category": "Any% Restricted",
       "runType": "single",
@@ -1950,7 +1972,7 @@
           "x": "https://x.com/p0chi_LgA"
         }
       ],
-      "estimateSeconds": 4200,
+      "estimateSeconds": 4140,
       "setupSeconds": 480,
       "trackerRunId": 1185,
       "commentators": [
@@ -1970,28 +1992,6 @@
       ]
     },
     {
-      "id": "run-074",
-      "game": "マリオパーティDS",
-      "category": "Story Mode",
-      "runType": "single",
-      "platform": "DS",
-      "runners": [
-        {
-          "name": "じっくりアルゴン",
-          "x": "https://x.com/argonzikkuri",
-          "youtube": "https://www.youtube.com/@18argon19"
-        }
-      ],
-      "estimateSeconds": 10200,
-      "setupSeconds": 480,
-      "trackerRunId": 1177,
-      "commentators": [
-        {
-          "name": "うやくん"
-        }
-      ]
-    },
-    {
       "id": "run-075",
       "game": "ポケモン不思議のダンジョン 空の探検隊",
       "category": "Any% No-WM",
@@ -2005,7 +2005,7 @@
           "youtube": "https://www.youtube.com/@icarus0219"
         }
       ],
-      "estimateSeconds": 17700,
+      "estimateSeconds": 17820,
       "setupSeconds": 480,
       "trackerRunId": 1173,
       "commentators": [
@@ -2049,8 +2049,8 @@
           "youtube": "https://www.youtube.com/@Noz1150"
         }
       ],
-      "estimateSeconds": 1800,
-      "setupSeconds": 480,
+      "estimateSeconds": 1200,
+      "setupSeconds": 240,
       "trackerRunId": 1122,
       "commentators": [
         {
@@ -2080,7 +2080,7 @@
         }
       ],
       "estimateSeconds": 2100,
-      "setupSeconds": 480,
+      "setupSeconds": 240,
       "trackerRunId": 1188
     },
     {
@@ -2096,7 +2096,7 @@
           "x": "https://x.com/weisses_schaf"
         }
       ],
-      "estimateSeconds": 2100,
+      "estimateSeconds": 1320,
       "setupSeconds": 480,
       "trackerRunId": 1191
     },
@@ -2121,7 +2121,7 @@
         }
       ],
       "estimateSeconds": 2400,
-      "setupSeconds": 480,
+      "setupSeconds": 900,
       "trackerRunId": 1124,
       "commentators": [
         {
@@ -2171,7 +2171,15 @@
       ],
       "estimateSeconds": 6600,
       "setupSeconds": 480,
-      "trackerRunId": 1167
+      "trackerRunId": 1167,
+      "bids": [
+        {
+          "id": "bid-3279",
+          "title": "とどめを刺す武器",
+          "url": "https://tracker.rtain.jp/bid/3279",
+          "hasGoal": false
+        }
+      ]
     },
     {
       "id": "run-082",
@@ -2263,6 +2271,14 @@
           "name": "ひっしー",
           "x": "https://x.com/Hitsheegame",
           "youtube": "https://www.youtube.com/@Hitshee_Hotplate"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3332",
+          "title": "無犠牲全救出チャレンジ",
+          "url": "https://tracker.rtain.jp/bid/3332",
+          "hasGoal": true
         }
       ]
     },
@@ -2395,6 +2411,14 @@
           "twitch": "https://www.twitch.tv/xipharta",
           "x": "https://x.com/Xipha_fps",
           "youtube": "https://www.youtube.com/@xipharta"
+        }
+      ],
+      "bids": [
+        {
+          "id": "bid-3324",
+          "title": "オープニングを見る",
+          "url": "https://tracker.rtain.jp/bid/3324",
+          "hasGoal": true
         }
       ]
     }
