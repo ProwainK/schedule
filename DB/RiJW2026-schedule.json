@@ -13,7 +13,7 @@
       "twitch": "rtainjapan",
       "youtube": "@rtainjapan"
     },
-    "updatedAt": "2026-12-30T14:44:43.240Z",
+    "updatedAt": "2026-12-31T09:51:01.652Z",
     "trackerEventId": 13,
     "theme": "rij-winter"
   },
@@ -34,7 +34,13 @@
       ],
       "estimateSeconds": 7500,
       "setupSeconds": 2640,
-      "trackerRunId": 1183
+      "trackerRunId": 1183,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=4pzioJqeNHQ",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-002",
@@ -57,6 +63,12 @@
           "name": "shiro",
           "twitch": "https://www.twitch.tv/shirokirby",
           "youtube": "https://www.youtube.com/@shirokirby"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=60ngbGXfic8",
+          "type": "youtube"
         }
       ]
     },
@@ -97,6 +109,12 @@
           "url": "https://tracker.rtain.jp/bid/3247",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=eYjzwW3osqA",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -123,6 +141,12 @@
           "x": "https://x.com/aki19911016",
           "youtube": "https://www.youtube.com/@rantan1016"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=ACnBTEw5g8A",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -144,6 +168,12 @@
       "commentators": [
         {
           "name": "くらげ"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=i6yf_ByCJHY",
+          "type": "youtube"
         }
       ]
     },
@@ -178,6 +208,12 @@
           "url": "https://tracker.rtain.jp/bid/3334",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=eG2rhss79sE",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -196,7 +232,13 @@
       ],
       "estimateSeconds": 3480,
       "setupSeconds": 480,
-      "trackerRunId": 1115
+      "trackerRunId": 1115,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=9qeMvD4hqGA",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-008",
@@ -220,6 +262,12 @@
           "name": "ZIEQ",
           "twitch": "https://www.twitch.tv/zieq_",
           "x": "https://x.com/_ZIEQ_"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=_8yj0o07uyY",
+          "type": "youtube"
         }
       ]
     },
@@ -245,6 +293,12 @@
           "twitch": "https://www.twitch.tv/helixfossilrta",
           "x": "https://x.com/kainokaseki",
           "youtube": "https://www.youtube.com/@kainokaseki"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=i0gUfSB1NHU",
+          "type": "youtube"
         }
       ]
     },
@@ -280,6 +334,12 @@
           "url": "https://tracker.rtain.jp/bid/3292",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=mU2po-4TN2k",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -312,6 +372,12 @@
           "url": "https://tracker.rtain.jp/bid/3237",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Vb0Ruonzoo0",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -330,7 +396,13 @@
       ],
       "estimateSeconds": 5460,
       "setupSeconds": 480,
-      "trackerRunId": 1101
+      "trackerRunId": 1101,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=1bALurAqOx0",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-013",
@@ -348,7 +420,13 @@
       ],
       "estimateSeconds": 3720,
       "setupSeconds": 480,
-      "trackerRunId": 1161
+      "trackerRunId": 1161,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=_qhqd8c0aHM",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-014",
@@ -373,6 +451,12 @@
           "twitch": "https://www.twitch.tv/tonkotsu_tnkt",
           "x": "https://x.com/tnkt_kong",
           "youtube": "https://www.youtube.com/@tonkotsu_tnkt"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=9WSaU9CvB6E",
+          "type": "youtube"
         }
       ]
     },
@@ -400,6 +484,12 @@
           "x": "https://x.com/hukujunn",
           "youtube": "https://www.youtube.com/@hist1889"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=drSHUI1OYkg",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -416,7 +506,13 @@
       ],
       "estimateSeconds": 7200,
       "setupSeconds": 240,
-      "trackerRunId": 1145
+      "trackerRunId": 1145,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=YOwmzTh12R0",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-017",
@@ -441,6 +537,12 @@
           "twitch": "https://www.twitch.tv/namatasu",
           "x": "https://x.com/nama_tasu",
           "youtube": "https://www.youtube.com/@namatasu"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=KDKS6Av_lzs",
+          "type": "youtube"
         }
       ]
     },
@@ -473,6 +575,12 @@
           "twitch": "https://www.twitch.tv/maya_bansui",
           "x": "https://x.com/maya_bansui",
           "youtube": "https://www.youtube.com/@maya_bansui"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=DJ_O5UAEy68",
+          "type": "youtube"
         }
       ]
     },
@@ -512,6 +620,12 @@
           "url": "https://tracker.rtain.jp/bid/3319",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Ue2a9bHwf-s",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -538,6 +652,12 @@
           "x": "https://x.com/akiinui1109",
           "youtube": "https://www.youtube.com/@%E3%81%84%E3%81%AC%E3%81%84%E3%81%82%E3%81%8D"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=4kSYlvNAUFA",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -560,6 +680,12 @@
         {
           "name": "うづきちゃん",
           "x": "https://x.com/4910_hok"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=yD-sGzio3pY",
+          "type": "youtube"
         }
       ]
     },
@@ -624,6 +750,12 @@
           "url": "https://tracker.rtain.jp/bid/3311",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=5ryb_qK2WwE",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -658,6 +790,12 @@
           "url": "https://tracker.rtain.jp/bid/3325",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=qznxKfX40TQ",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -684,6 +822,12 @@
           "x": "https://x.com/nec_os",
           "youtube": "https://www.youtube.com/@nec_os"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=QVBwBrJoyRc",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -702,7 +846,13 @@
       ],
       "estimateSeconds": 1260,
       "setupSeconds": 720,
-      "trackerRunId": 1155
+      "trackerRunId": 1155,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=9DUWKPjXQZM",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-027",
@@ -734,6 +884,12 @@
           "url": "https://tracker.rtain.jp/bid/3318",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=h8Wv8Ad5OeQ",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -759,6 +915,12 @@
           "twitch": "https://www.twitch.tv/tarisuman",
           "x": "https://x.com/freedommanzo",
           "youtube": "https://www.youtube.com/@tarisuman"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=VdHXTTLzjvk",
+          "type": "youtube"
         }
       ]
     },
@@ -792,6 +954,12 @@
           "url": "https://tracker.rtain.jp/bid/3299",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=cMKsT3C5OvQ",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -816,6 +984,12 @@
           "name": "きつねソーダ",
           "twitch": "https://www.twitch.tv/kitsun3soda",
           "x": "https://x.com/kitsun3soda"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=IgOW1iuZ6Dg",
+          "type": "youtube"
         }
       ]
     },
@@ -843,6 +1017,12 @@
           "x": "https://x.com/Wakaza_wkz",
           "youtube": "https://www.youtube.com/@Wakaza"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=cb-UsPQJ12E",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -861,7 +1041,13 @@
       ],
       "estimateSeconds": 1800,
       "setupSeconds": 660,
-      "trackerRunId": 1128
+      "trackerRunId": 1128,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=KhvM0RPPhrw",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-033",
@@ -901,6 +1087,12 @@
           "url": "https://tracker.rtain.jp/bid/3322",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=MzfizpIyBxo",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -935,6 +1127,12 @@
           "url": "https://tracker.rtain.jp/bid/3323",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=O2t5wArreNw",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -953,7 +1151,13 @@
       ],
       "estimateSeconds": 2100,
       "setupSeconds": 1560,
-      "trackerRunId": 1142
+      "trackerRunId": 1142,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=eQi2j4U6XWU",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-036",
@@ -976,6 +1180,12 @@
         {
           "name": "ぼぶそん",
           "x": "https://x.com/BOBSON27"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=6_hYTKz6kDo",
+          "type": "youtube"
         }
       ]
     },
@@ -1001,6 +1211,12 @@
           "x": "https://x.com/Kusomushi_Bxtr",
           "youtube": "https://www.youtube.com/@hachi_cham"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=JSghAJLpKVk",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1018,7 +1234,13 @@
       ],
       "estimateSeconds": 11880,
       "setupSeconds": 480,
-      "trackerRunId": 1163
+      "trackerRunId": 1163,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=dyZI4IDuux8",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-039",
@@ -1035,7 +1257,13 @@
       ],
       "estimateSeconds": 3120,
       "setupSeconds": 480,
-      "trackerRunId": 1147
+      "trackerRunId": 1147,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=ObH3c6VnOcQ",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-040",
@@ -1067,6 +1295,12 @@
           "url": "https://tracker.rtain.jp/bid/3261",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=b2-wv9kbeMg",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1090,6 +1324,12 @@
         {
           "name": "ぼぶそん",
           "x": "https://x.com/BOBSON27"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=_jS7sLuMz90",
+          "type": "youtube"
         }
       ]
     },
@@ -1124,6 +1364,12 @@
           "url": "https://tracker.rtain.jp/bid/3282",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=tNBMqRAT3SY",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1150,6 +1396,12 @@
           "x": "https://x.com/hiromunny",
           "youtube": "https://www.youtube.com/@%E3%83%A0%E3%82%A5%E3%83%8B%E3%82%A3-r9h"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=0Dl9mzAP-FQ",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1174,6 +1426,12 @@
           "name": "グラタン",
           "twitch": "https://www.twitch.tv/guratan_315315",
           "x": "https://x.com/guratan_315315"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=YF8Pp_vVQMM",
+          "type": "youtube"
         }
       ]
     },
@@ -1207,6 +1465,12 @@
           "x": "https://x.com/yuyuyuburger",
           "youtube": "https://www.youtube.com/@yuyuyuburger"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=SGhMgrJfbyE",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1231,6 +1495,12 @@
           "name": "世界遺産(ゴロー)",
           "x": "https://x.com/orega_sekaiisan"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Fi_6KzlNYMs",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1252,6 +1522,12 @@
         {
           "name": "ジェットP",
           "x": "https://x.com/JetP_Mk2"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=MDqRHYtbJ90",
+          "type": "youtube"
         }
       ]
     },
@@ -1279,6 +1555,12 @@
           "x": "https://x.com/mikurom12",
           "youtube": "https://www.youtube.com/@mikurom12"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=xG6OS5R_amc",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1305,6 +1587,12 @@
           "twitch": "https://www.twitch.tv/gobousa",
           "x": "https://x.com/gobou_th",
           "youtube": "https://www.youtube.com/@%E3%81%86%E3%81%95%E3%81%93th"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=iD3nR76dkow",
+          "type": "youtube"
         }
       ]
     },
@@ -1340,6 +1628,12 @@
           "url": "https://tracker.rtain.jp/bid/3329",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=kh31ctujFSQ",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1357,7 +1651,13 @@
       ],
       "estimateSeconds": 1320,
       "setupSeconds": 480,
-      "trackerRunId": 1136
+      "trackerRunId": 1136,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=rPJRq-UyVOM",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-052",
@@ -1395,6 +1695,12 @@
           "url": "https://tracker.rtain.jp/bid/3321",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=i3boELs0RuI",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1419,6 +1725,12 @@
           "name": "えむてぃ",
           "twitch": "https://www.twitch.tv/mttkm",
           "x": "https://x.com/info_mt_"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=LfR_eL0qGYg",
+          "type": "youtube"
         }
       ]
     },
@@ -1460,6 +1772,12 @@
           "url": "https://tracker.rtain.jp/bid/3272",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=GizyJ7Epxd0",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1485,6 +1803,12 @@
           "twitch": "https://www.twitch.tv/tapekun",
           "x": "https://x.com/tapetape_000",
           "youtube": "https://www.youtube.com/@tapekun_1003"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=82tUTVIc_pk",
+          "type": "youtube"
         }
       ]
     },
@@ -1518,6 +1842,12 @@
           "url": "https://tracker.rtain.jp/bid/3327",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=r_Hi4PoPg3E",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1543,6 +1873,12 @@
           "title": "Raft Skipに挑戦",
           "url": "https://tracker.rtain.jp/bid/3328",
           "hasGoal": true
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=beqOcfWr9MI",
+          "type": "youtube"
         }
       ]
     },
@@ -1570,6 +1906,12 @@
           "x": "https://x.com/ref0417",
           "youtube": "https://www.youtube.com/@ref0417"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=hnX9lcLngdE",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1593,6 +1935,12 @@
           "name": "おとといむらびと",
           "twitch": "https://www.twitch.tv/ototoimurabito",
           "youtube": "https://www.youtube.com/@ototoimurabito"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=_LspIeXaZeo",
+          "type": "youtube"
         }
       ]
     },
@@ -1618,6 +1966,12 @@
           "name": "ぼぶそん",
           "x": "https://x.com/BOBSON27"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=eBqUvvOoKqM",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1640,6 +1994,12 @@
         {
           "name": "ぼぶそん",
           "x": "https://x.com/BOBSON27"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=4evBGhe3Nqc",
+          "type": "youtube"
         }
       ]
     },
@@ -1673,6 +2033,12 @@
           "x": "https://x.com/keynnaka",
           "youtube": "https://www.youtube.com/@keynnaka"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=-cztcbvlgR0",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1697,6 +2063,12 @@
           "name": "赤猫",
           "twitch": "https://www.twitch.tv/akanekocats",
           "x": "https://x.com/akanekocats"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=aCfVgL-Cm0c",
+          "type": "youtube"
         }
       ]
     },
@@ -1732,6 +2104,12 @@
           "url": "https://tracker.rtain.jp/bid/3287",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Y9q_BWeuVJc",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1756,6 +2134,12 @@
           "title": "All Levels に変更",
           "url": "https://tracker.rtain.jp/bid/3316",
           "hasGoal": true
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=am16KLNOZWM",
+          "type": "youtube"
         }
       ]
     },
@@ -1783,6 +2167,12 @@
           "url": "https://tracker.rtain.jp/bid/3330",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=QHIMO7Bt-sc",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1808,6 +2198,12 @@
           "twitch": "https://www.twitch.tv/asasumi",
           "x": "https://x.com/asasumi"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=hRyZpUZk484",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1829,6 +2225,12 @@
         {
           "name": "炎龍"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Do0PjN_Y4IE",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1846,7 +2248,13 @@
       ],
       "estimateSeconds": 1080,
       "setupSeconds": 480,
-      "trackerRunId": 1162
+      "trackerRunId": 1162,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=jS_6PoUmwXY",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-070",
@@ -1877,6 +2285,12 @@
           "twitch": "https://www.twitch.tv/tonkotsu_tnkt",
           "x": "https://x.com/tnkt_kong",
           "youtube": "https://www.youtube.com/@tonkotsu_tnkt"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=1gQ_gaHE_Vs",
+          "type": "youtube"
         }
       ]
     },
@@ -1911,6 +2325,12 @@
           "x": "https://x.com/tatsurd",
           "youtube": "https://www.youtube.com/@tatsurdcacocaco"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=4ZyM98x3spE",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1936,6 +2356,12 @@
           "url": "https://tracker.rtain.jp/bid/3331",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=ewH1YWt3tjk",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -1957,6 +2383,12 @@
       "commentators": [
         {
           "name": "うやくん"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=QPZTtKSOTsk",
+          "type": "youtube"
         }
       ]
     },
@@ -1989,6 +2421,12 @@
           "url": "https://tracker.rtain.jp/bid/3333",
           "hasGoal": true
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=s_H28bYw10Q",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -2014,6 +2452,12 @@
           "twitch": "https://www.twitch.tv/laioxy",
           "x": "https://x.com/Laioxy",
           "youtube": "https://www.youtube.com/@%E3%83%A9%E3%82%A4%E3%81%AD%E3%82%8B"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=qonMLwPG21g",
+          "type": "youtube"
         }
       ]
     },
@@ -2065,6 +2509,12 @@
           "x": "https://x.com/TanishyRTA",
           "youtube": "https://www.youtube.com/@tanishy"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=mLpOjWvCPoc",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -2081,7 +2531,13 @@
       ],
       "estimateSeconds": 2100,
       "setupSeconds": 240,
-      "trackerRunId": 1188
+      "trackerRunId": 1188,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=T52SbnDqfNs",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-078",
@@ -2098,7 +2554,13 @@
       ],
       "estimateSeconds": 1320,
       "setupSeconds": 480,
-      "trackerRunId": 1191
+      "trackerRunId": 1191,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=s7wBXRd4ALc",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-079",
@@ -2129,6 +2591,12 @@
           "twitch": "https://www.twitch.tv/batake_",
           "x": "https://x.com/oimo_batake"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=JmOuVKcL7Yo",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -2153,6 +2621,12 @@
           "name": "ぐみす",
           "x": "https://x.com/katsumachi1003",
           "youtube": "https://www.youtube.com/@%E3%81%90%E3%81%BF%E3%81%99"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=1NOoc_B-nlU",
+          "type": "youtube"
         }
       ]
     },
@@ -2179,6 +2653,12 @@
           "url": "https://tracker.rtain.jp/bid/3279",
           "hasGoal": false
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=59VBMmKIPZw",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -2203,6 +2683,12 @@
           "twitch": "https://www.twitch.tv/nonnonx",
           "x": "https://x.com/nonnonx8"
         }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=yk-l13Jg1cg",
+          "type": "youtube"
+        }
       ]
     },
     {
@@ -2221,7 +2707,13 @@
       ],
       "estimateSeconds": 3000,
       "setupSeconds": 480,
-      "trackerRunId": 1117
+      "trackerRunId": 1117,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=zkKcFXR5Um0",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-084",
@@ -2237,8 +2729,8 @@
           "youtube": "https://www.youtube.com/@amia_xiii"
         }
       ],
-      "estimateSeconds": 10800,
-      "setupSeconds": 480,
+      "estimateSeconds": 10500,
+      "setupSeconds": 420,
       "trackerRunId": 1144,
       "commentators": [
         {
@@ -2246,6 +2738,12 @@
           "twitch": "https://www.twitch.tv/zweiair",
           "x": "https://x.com/zweiair",
           "youtube": "https://www.youtube.com/@zweiair"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=0RUs9v5SnPA",
+          "type": "youtube"
         }
       ]
     },
@@ -2264,7 +2762,7 @@
         }
       ],
       "estimateSeconds": 7800,
-      "setupSeconds": 480,
+      "setupSeconds": 720,
       "trackerRunId": 1181,
       "commentators": [
         {
@@ -2279,6 +2777,12 @@
           "title": "無犠牲全救出チャレンジ",
           "url": "https://tracker.rtain.jp/bid/3332",
           "hasGoal": true
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=wVevQfXpHk4",
+          "type": "youtube"
         }
       ]
     },
@@ -2296,7 +2800,7 @@
           "youtube": "https://www.youtube.com/@yw2_Pepen"
         }
       ],
-      "estimateSeconds": 12600,
+      "estimateSeconds": 11220,
       "setupSeconds": 480,
       "trackerRunId": 1189,
       "commentators": [
@@ -2310,6 +2814,12 @@
           "name": "Dokumachi",
           "x": "https://x.com/doku_machi",
           "youtube": "https://www.youtube.com/@2rta39"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=556wM0SbrgM",
+          "type": "youtube"
         }
       ]
     },
@@ -2327,7 +2837,7 @@
           "youtube": "https://www.youtube.com/@tansu_kaguno"
         }
       ],
-      "estimateSeconds": 8100,
+      "estimateSeconds": 7920,
       "setupSeconds": 480,
       "trackerRunId": 1109,
       "commentators": [
@@ -2336,6 +2846,12 @@
           "twitch": "https://www.twitch.tv/gaji_tsuu",
           "x": "https://x.com/gaji_tsuu",
           "youtube": "https://www.youtube.com/@%E3%83%84%E3%82%B8%E3%82%B8"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=N2U3B-KVbx8",
+          "type": "youtube"
         }
       ]
     },
@@ -2353,9 +2869,15 @@
           "youtube": "https://www.youtube.com/@aizaraki3"
         }
       ],
-      "estimateSeconds": 2400,
+      "estimateSeconds": 1920,
       "setupSeconds": 480,
-      "trackerRunId": 1138
+      "trackerRunId": 1138,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=VhtIK-hLYpQ",
+          "type": "youtube"
+        }
+      ]
     },
     {
       "id": "run-089",
@@ -2371,14 +2893,20 @@
           "youtube": "https://www.youtube.com/@amae4480"
         }
       ],
-      "estimateSeconds": 12600,
-      "setupSeconds": 480,
+      "estimateSeconds": 10800,
+      "setupSeconds": 1080,
       "trackerRunId": 1152,
       "commentators": [
         {
           "name": "ねこみみ",
           "x": "https://x.com/nekomimi_so",
           "youtube": "https://www.youtube.com/@nekomimi_maid"
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=tyVZUzo0Zt4",
+          "type": "youtube"
         }
       ]
     },
@@ -2419,6 +2947,12 @@
           "title": "オープニングを見る",
           "url": "https://tracker.rtain.jp/bid/3324",
           "hasGoal": true
+        }
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=pNG1SW6mcfA",
+          "type": "youtube"
         }
       ]
     }
