@@ -4,6 +4,10 @@
 
 ## RTA in Japan
   
+RTA in Japan Winter 2026  
+https://prowaink.github.io/schedule/rijw2026  
+12/25 - 12/31 (UTC+8)  
+  
 RTAちゃんの夏休み (2026)  
 https://prowaink.github.io/schedule/rijchans2026  
 08/09 - 08/15 (UTC+8)  
@@ -19,7 +23,11 @@ https://prowaink.github.io/schedule/rijs2025
 
 
 ## Games Done Quick
-
+  
+Awesome Games Done Quick 2027  
+https://prowaink.github.io/schedule/agdq2027  
+01/04 - 01/10 (UTC+8)  
+  
 Summer Games Done Quick 2026  
 https://prowaink.github.io/schedule/sgdq2026  
 07/06 - 07/12 (UTC+8)  
