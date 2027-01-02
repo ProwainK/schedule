@@ -1272,11 +1272,556 @@
       ]
     }
   },
+  "VHOLUME": {
+    "tw": null,
+    "jp": null,
+    "en": "VHOLUME",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1714438563_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Main Levels Race": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Lil Gator Game": {
+    "tw": "小鱷魚遊戲",
+    "jp": null,
+    "en": "Lil Gator Game",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1632379839_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Base Game + DLC)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Bubsy 4D": {
+    "tw": "大笨貓 4D",
+    "jp": null,
+    "en": "Bubsy 4D",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/357582639_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (LTS)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Ghost Sweeper Mikami: Joreishi wa Nice Body": {
+    "tw": "GS 美神 ～Nice Body 除靈師～",
+    "jp": "GS 美神 ～除霊師はナイスバディ～",
+    "en": "Ghost Sweeper Mikami: Joreishi wa Nice Body",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/30340_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Spider-Man": {
+    "tw": "蜘蛛人 (SFC)",
+    "jp": null,
+    "en": "Spider-Man",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/509510_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Super Adventure Island": {
+    "tw": "高橋名人之大冒險島",
+    "jp": "高橋名人の大冒険島",
+    "en": "Super Adventure Island",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/5628_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Dynamite Headdy": {
+    "tw": "螞蟻超人",
+    "jp": "ダイナマイトヘッディー",
+    "en": "Dynamite Headdy",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/6336_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Beat the Game": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "A Nightmare on Elm Street": {
+    "tw": "半夜鬼上床",
+    "jp": null,
+    "en": "A Nightmare on Elm Street",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/10858_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Co-op)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "The Guardian Legend": {
+    "tw": "嘉蒂外傳",
+    "jp": "ガーディック外伝",
+    "en": "The Guardian Legend",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/12424_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Rockman World 5": {
+    "tw": "洛克人世界 5",
+    "jp": "ロックマンワールド 5",
+    "en": "Rockman World 5",
+    "boxart": "https://images.igdb.com/igdb/image/upload/t_cover_big/co556q.webp",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Mega Man X2": {
+    "tw": "洛克人 X2",
+    "jp": "ロックマン X2",
+    "en": "Rockman X2 / Mega Man X2",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/18114_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Kirby Super Star": {
+    "tw": "星之卡比 超級豪華版",
+    "jp": "星のカービィ スーパーデラックス",
+    "en": "Kirby Super Star",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/8466_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Dressmaker": {
+    "tw": "針影裁夢",
+    "jp": null,
+    "en": "Dressmaker",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1288749557_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Dress Design Choice": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Civilization VI": {
+    "tw": "文明帝國 VI",
+    "jp": null,
+    "en": "Civilization VI",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/492553_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (1v1, Deity)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
 
 
+  "Parking Garage Rally Circuit": {
+    "tw": "停車場拉力賽道",
+    "jp": null,
+    "en": "Parking Garage Rally Circuit",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/480878399_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "2v2 Relay Race — Ultra World Tour": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "The Legend of Zelda: The Wind Waker HD": {
+    "tw": "薩爾達傳說 風之律動 HD",
+    "jp": "ゼルダの伝説 風のタクト HD",
+    "en": "The Legend of Zelda: The Wind Waker HD",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/368205_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (2 Players 1 Controller)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "DELTARUNE": {
+    "tw": null,
+    "jp": null,
+    "en": "DELTARUNE",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/965771331_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Chapter 5 — Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Castlevania III: Dracula's Curse": {
+    "tw": "惡魔城 3",
+    "jp": "悪魔城伝説",
+    "en": "Castlevania III: Dracula's Curse",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1165126140_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Trevor Only": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Not Dracula's Castle": {
+    "tw": "這不是惡魔城",
+    "jp": null,
+    "en": "Not Dracula's Castle",
+    "boxart": "https://www.speedrun.com/static/game/k6q4qzxd/cover.png",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "100%": [
+        null,
+        "SFC《超級瑪利歐世界》Kaizo 改造版",
+        null
+      ]
+    }
+  },
+  "Dustforce DX": {
+    "tw": null,
+    "jp": null,
+    "en": "Dustforce DX",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/29093_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "TAS — SS All Levels": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Halo: Reach": {
+    "tw": "最後一戰：瑞曲之戰",
+    "jp": null,
+    "en": "Halo: Reach",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/24203_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Legendary All Skulls On (No Iron)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Queen's Domain": {
+    "tw": "女王領地",
+    "jp": null,
+    "en": "Queen's Domain",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1934479857_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Ending 2 (Unrestricted)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "The Legend of Zelda: Ocarina of Time (2026)": {
+    "tw": "薩爾達傳說 時之笛 (2026)",
+    "jp": "ゼルダの伝説 時のオカリナ",
+    "en": "The Legend of Zelda: Ocarina of Time (2026)",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2067181260_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "All Night Nippon Super Mario Bros.": {
+    "tw": "通宵日本 超級瑪利歐兄弟",
+    "jp": "オールナイトニッポン スーパーマリオブラザーズ",
+    "en": "All Night Nippon Super Mario Bros.",
+    "boxart": "https://i.ytimg.com/vi/tfz8-QdNvl8/maxresdefault.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Warpless": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Spelunky 2": {
+    "tw": "洞穴探險 2",
+    "jp": null,
+    "en": "Spelunky 2",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/499859_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Characters": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Super Bunny Man": {
+    "tw": "超級兔子人",
+    "jp": null,
+    "en": "Super Bunny Man",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/509147_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Co-op)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Grapple Dogs: Cosmic Canines": {
+    "tw": "狗鉤：宇宙征程",
+    "jp": null,
+    "en": "Grapple Dogs: Cosmic Canines",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1831227802_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Main Stages": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "South of Midnight": {
+    "tw": "午夜以南",
+    "jp": null,
+    "en": "South of Midnight",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2045265684_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Restricted)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Jumping Flash! 2": {
+    "tw": "跳閃！2 阿羅哈男爵大傷腦筋之卷",
+    "jp": "ジャンピングフラッシュ! 2 アロハ男爵大弱りの巻",
+    "en": "Jumping Flash! 2",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/794_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "VIVIDLOPE": {
+    "tw": null,
+    "jp": null,
+    "en": "VIVIDLOPE",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/337335816_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Items)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Gun Frog": {
+    "tw": null,
+    "jp": null,
+    "en": "Gun Frog",
+    "boxart": "https://www.speedrun.com/static/game/3dxy79p6/cover.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Bosses": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "MediEvil (2019)": {
+    "tw": "骷髏戰士 (2019)",
+    "jp": null,
+    "en": "MediEvil (2019)",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/3176_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Mega Man 5": {
+    "tw": "洛克人 5",
+    "jp": "ロックマン 5",
+    "en": "Rockman 5 / Mega Man 5",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1124_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (2 Players 1 Controller)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "The Adventures of Maddog Williams in the Dungeons of Duridian": {
+    "tw": "瘋狗威廉斯在杜里迪安地牢的冒險",
+    "jp": null,
+    "en": "The Adventures of Maddog Williams in the Dungeons of Duridian",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/10150_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "The House of Hikmah": {
+    "tw": "智慧之家",
+    "jp": null,
+    "en": "The House of Hikmah",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1785492408_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Star Wars: Knights of the Old Republic II — The Sith Lords": {
+    "tw": "星際大戰舊共和國武士 II：西斯領主",
+    "jp": null,
+    "en": "Star Wars: Knights of the Old Republic II — The Sith Lords",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/8118_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Max Quests (Unrestricted)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Yoshi and the Mysterious Book": {
+    "tw": "耀西與不可思議的圖鑑",
+    "jp": "ヨッシーとフカシギの図鑑",
+    "en": "Yoshi and the Mysterious Book",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1031154138_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
 
 
-
+  "Super Mario All-Stars": {
+    "tw": "超級瑪利歐收藏輯",
+    "jp": "スーパーマリオコレクション",
+    "en": "Super Mario All-Stars",
+    "boxart": "https://www.speedrun.com/static/game/46w3jl1r/cover.png",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (All Five Games)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Minecraft: Java Edition": {
+    "tw": "Minecraft：Java 版",
+    "jp": null,
+    "en": "Minecraft: Java Edition",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/27471_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Advancements (Random Seed Glitchless)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
 
 
 
