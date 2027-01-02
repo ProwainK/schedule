@@ -211,9 +211,9 @@
     }
   },
   "Ratchet & Clank: Full Frontal Assault": {
-    "tw": "拉捷特與克拉克：Q 戰隊",
+    "tw": null,
     "jp": null,
-    "en": "Ratchet & Clank: Full Frontal Assault (QForce)",
+    "en": "Ratchet & Clank: Full Frontal Assault",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/65877_IGDB.jpg",
     "leaderboard": null,
     "AGDQ2027": {
@@ -365,8 +365,8 @@
     }
   },
   "Bayonetta 3": {
-    "tw": "魔兵驚天錄3",
-    "jp": "ベヨネッタ3",
+    "tw": "魔兵驚天錄 3",
+    "jp": "ベヨネッタ 3",
     "en": "Bayonetta 3",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/500621_IGDB.jpg",
     "leaderboard": null,
@@ -435,7 +435,7 @@
     }
   },
   "Stranger of Paradise: Final Fantasy Origin": {
-    "tw": "樂園的異鄉人 Final Fantasy起源",
+    "tw": "樂園的異鄉人 Final Fantasy 起源",
     "jp": null,
     "en": "Stranger of Paradise: Final Fantasy Origin",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/216020981_IGDB.jpg",
@@ -477,8 +477,8 @@
     }
   },
   "Octopath Traveler 0": {
-    "tw": "歧路旅人0",
-    "jp": null,
+    "tw": "歧路旅人 0",
+    "jp": "オクトパストラベラー 0",
     "en": "Octopath Traveler 0",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1834407033_IGDB.jpg",
     "leaderboard": null,
@@ -493,8 +493,8 @@
 
 
   "MLB Power Pros 2008": {
-    "tw": "實況野球大聯盟3",
-    "jp": "実況パワフルメジャーリーグ3",
+    "tw": "實況野球大聯盟 3",
+    "jp": "実況パワフルメジャーリーグ 3",
     "en": "MLB Power Pros 2008",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/18907_IGDB.jpg",
     "leaderboard": null,
@@ -506,17 +506,309 @@
       ]
     }
   },
+  "Mario Super Sluggers": {
+    "tw": "超級瑪利歐家庭棒球",
+    "jp": "スーパーマリオスタジアム ファミリーベースボール",
+    "en": "Mario Super Sluggers",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/19128_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Super Smash Bros. Brawl": {
+    "tw": "任天堂明星大亂鬥 X",
+    "jp": "大乱闘スマッシュブラザーズ X",
+    "en": "Super Smash Bros. Brawl",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/18833_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Subspace Emissary — Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Big Walk": {
+    "tw": "大步走",
+    "jp": null,
+    "en": "Big Walk",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/676802825_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "12 Player Glitchless (Big Game, No Save + Quit)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Metal Gear Solid: Peace Walker": {
+    "tw": "潛龍諜影 和平先驅",
+    "jp": "メタルギアソリッド ピースウォーカー",
+    "en": "Metal Gear Solid: Peace Walker",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/24226_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "First Ending S-Rank (NG+, Co-op)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Phantom Blade Zero": {
+    "tw": "影之刃零",
+    "jp": null,
+    "en": "Phantom Blade Zero",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/306019403_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (NG+, Hellwalker)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "BONUS — Call of Duty: Black Ops III": {
+    "tw": "決勝時刻：黑色行動 III",
+    "jp": null,
+    "en": "Call of Duty: Black Ops III",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/489401_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Zombies — Der Eisendrache Main Quest": [
+        null,
+        "加碼遊戲 BONUS GAME",
+        null
+      ]
+    }
+  },
+  "DMC Devil May Cry: Vergil's Downfall": {
+    "tw": "DmC 惡魔獵人：維吉爾的墮落 (DLC)",
+    "jp": null,
+    "en": "DMC Devil May Cry: Vergil's Downfall",
+    "boxart": "https://i.ytimg.com/vi/RaONx1N_vE0/maxresdefault.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (NG, Human)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Star Wars: Rogue Squadron": {
+    "tw": "星際大戰：俠盜中隊",
+    "jp": null,
+    "en": "Star Wars: Rogue Squadron",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/3663_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Descent: Freespace — The Great War": {
+    "tw": null,
+    "jp": null,
+    "en": "Descent: Freespace — The Great War",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/9461_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Sonic Unleashed Recompiled": {
+    "tw": "音速小子解放 Recompiled",
+    "jp": null,
+    "en": "Sonic Unleashed Recompiled",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1601389319_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Day Stages": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Hydro Thunder": {
+    "tw": null,
+    "jp": null,
+    "en": "Hydro Thunder",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/12147_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Tracks": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Saturn Bomberman": {
+    "tw": "土星炸彈人",
+    "jp": "サターンボンバーマン",
+    "en": "Saturn Bomberman",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/16369_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Normal Mode (Co-op)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Disney Epic Mickey: Rebrushed": {
+    "tw": "迪士尼傳奇米奇：重製版",
+    "jp": null,
+    "en": "Disney Epic Mickey: Rebrushed",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/218022830_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Zexion": {
+    "tw": "澤克西昂",
+    "jp": null,
+    "en": "Zexion",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1978820201_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Splodey": {
+    "tw": null,
+    "jp": null,
+    "en": "Splodey",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2067171365_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "LEGO Voyagers": {
+    "tw": null,
+    "jp": null,
+    "en": "LEGO Voyagers",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1706971195_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Co-op)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "DEATH BURGER": {
+    "tw": "死亡漢堡",
+    "jp": "デスバーガー",
+    "en": "DEATH BURGER",
+    "boxart": "https://i.ytimg.com/vi/2VivNM9sCNc/maxresdefault.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Super Hard)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Rollerdrome": {
+    "tw": "室內滑輪賽",
+    "jp": null,
+    "en": "Rollerdrome",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/772915712_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "NG+": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Hypnospace Outlaw": {
+    "tw": "夢界狂徒",
+    "jp": null,
+    "en": "Hypnospace Outlaw",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/508333_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (All Cases)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Final Fantasy V Pixel Remaster": {
+    "tw": "Final Fantasy V 像素複刻版",
+    "jp": null,
+    "en": "Final Fantasy V Pixel Remaster",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/4382_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% Boost (Level 1, Cutscene Remover)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
 
 
-
-
+  "Tekken 4": {
+    "tw": "鐵拳 4",
+    "jp": null,
+    "en": "Tekken 4",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/13474_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Tekken Force": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
 
 
 
   "TODO": {
     "tw": null,
     "jp": null,
-    "en": null,
+    "en": "TODO",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/XXXX_IGDB.jpg",
     "leaderboard": null,
     "AGDQ2027": {
@@ -600,7 +892,7 @@
     }
   },
   "Mario Kart 8 Deluxe": {
-    "tw": "瑪利歐賽車8 豪華版",
+    "tw": "瑪利歐賽車 8 豪華版",
     "jp": null,
     "en": "Mario Kart 8 Deluxe",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/941530474_IGDB.jpg",
@@ -614,7 +906,7 @@
     }
   },
   "Portal 2": {
-    "tw": "傳送門2",
+    "tw": "傳送門 2",
     "jp": null,
     "en": "Portal 2",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/19731_IGDB.jpg",
@@ -656,8 +948,8 @@
     }
   },
   "Kingdom Hearts III": {
-    "tw": "王國之心III",
-    "jp": null,
+    "tw": "王國之心 III",
+    "jp": "キングダム ハーツ III",
     "en": "Kingdom Hearts III",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/369585_IGDB.jpg",
     "leaderboard": null,
