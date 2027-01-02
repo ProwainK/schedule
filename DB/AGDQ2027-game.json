@@ -1822,18 +1822,95 @@
       ]
     }
   },
-
-
-
-
-
-
-
-  "TODO": {
+  "Hades 2": {
+    "tw": "黑帝斯 II",
+    "jp": null,
+    "en": "Hades II",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/376500771_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "62 Fear (All Regions)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Pokémon Blue": {
+    "tw": "寶可夢 藍",
+    "jp": "ポケットモンスター 青",
+    "en": "Pokémon Blue",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/3623_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Catch 'em All": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "BONUS — Sekiro: Shadows Die Twice": {
+    "tw": "隻狼：暗影雙死",
+    "jp": null,
+    "en": "Sekiro: Shadows Die Twice",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/506415_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Shura (Glitchless, Dance Pad)": [
+        null,
+        "加碼遊戲 BONUS GAME",
+        null
+      ]
+    }
+  },
+  "Dark Souls: Remastered": {
+    "tw": "黑暗靈魂：重製版",
+    "jp": null,
+    "en": "Dark Souls: Remastered",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1122982998_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Item Randomizer": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Doom: The Dark Ages — Revelations": {
+    "tw": "毀滅戰士：黑暗時代「啟示錄」DLC",
+    "jp": null,
+    "en": "Doom: The Dark Ages — Revelations",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/XXXX_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Restricted, Nightmare)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Shadow the Hedgehog": {
+    "tw": "夏特",
+    "jp": "シャドウ・ザ・ヘッジホッグ",
+    "en": "Shadow the Hedgehog",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/17794_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Neutral (Glitchless)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "ENTROPOLY": {
     "tw": null,
     "jp": null,
-    "en": "TODO",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/XXXX_IGDB.jpg",
+    "en": "ENTROPOLY",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/841506926_IGDB.jpg",
     "leaderboard": null,
     "AGDQ2027": {
       "Any%": [
@@ -1843,16 +1920,118 @@
       ]
     }
   },
-
-
-
-
-
-
-
-
-
-
+  "WarioWare, Inc.: Mega Microgame$!": {
+    "tw": "瓦利歐製造",
+    "jp": "メイド イン ワリオ",
+    "en": "WarioWare, Inc.: Mega Microgames$!",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/13223_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "MIO: Memories In Orbit": {
+    "tw": "米歐：軌道記憶",
+    "jp": null,
+    "en": "MIO: Memories In Orbit",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1450127331_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Ati Ending)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "NecroVisioN": {
+    "tw": "死靈幻象",
+    "jp": null,
+    "en": "NecroVisioN",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/19606_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Claw": {
+    "tw": null,
+    "jp": null,
+    "en": "Claw",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/9800_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Megabonk": {
+    "tw": null,
+    "jp": null,
+    "en": "Megabonk",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/98473926_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Tier 3% (Modded)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Yohane the Parhelion: Blaze in the Deepblue": {
+    "tw": "幻日夜羽 -湛海耀光-",
+    "jp": "幻日のヨハネ -BLAZE in the DEEPBLUE-",
+    "en": "Yohane the Parhelion: Blaze in the Deepblue",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/640991769_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (120 FPS)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Creature Kitchen": {
+    "tw": null,
+    "jp": null,
+    "en": "Creature Kitchen",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1049660771_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (NMS)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Runescape: Dragonwilds": {
+    "tw": "符文世界：龍之荒野",
+    "jp": null,
+    "en": "Runescape: Dragonwilds",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2124871354_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Dragon Slayer)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
   "Nintendo Power (Half) Hour": {
     "tw": null,
     "jp": null,
