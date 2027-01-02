@@ -15,7 +15,7 @@
       ]
     }
   },
-  "Finale": {
+  "AGDQ 2027 Finale": {
     "tw": "閉幕典禮",
     "jp": "フィナーレ",
     "en": "Finale",
@@ -240,6 +240,150 @@
       ]
     }
   },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  "Nintendo Power (Half) Hour": {
+    "tw": null,
+    "jp": null,
+    "en": "Nintendo Power (Half) Hour",
+    "boxart": "https://i.ytimg.com/vi/DC1zkSmjBqU/maxresdefault.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Nintendo Power (Half) Hour": [
+        null,
+        "在（半）小時內連續通關多款紅白機小品遊戲<br>破完一款隨機抽下一個",
+        null
+      ]
+    }
+  },
+  "Valuable & Beautiful": {
+    "tw": null,
+    "jp": null,
+    "en": "Valuable & Beautiful",
+    "boxart": "https://i.ytimg.com/vi/Ryv-NwJ2ZNo/maxresdefault.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Exits": [
+        null,
+        "SFC《超級瑪利歐世界》Kaizo 改造版",
+        null
+      ]
+    }
+  },
+
+
+  "Factorio": {
+    "tw": "異星工廠",
+    "jp": null,
+    "en": "Factorio",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/130942_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "TAS — Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Ori and the Blind Forest Definitive Edition": {
+    "tw": "聖靈之光：決定版",
+    "jp": null,
+    "en": "Ori and the Blind Forest Definitive Edition",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2058307543_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Skills": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Mario Kart 8 Deluxe": {
+    "tw": "瑪利歐賽車 8 豪華版",
+    "jp": null,
+    "en": "Mario Kart 8 Deluxe",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/941530474_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "3v3 Relay — 48 Tracks (200cc, No Items)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Portal 2": {
+    "tw": "傳送門 2",
+    "jp": null,
+    "en": "Portal 2",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/19731_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Randomized Testing Initiative (25 Chambers)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Mina the Hollower": {
+    "tw": "探地者米娜",
+    "jp": null,
+    "en": "Mina the Hollower",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1657993903_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (No Out of Bounds)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "BONUS — Castlevania: Belmont's Curse": {
+    "tw": "惡魔城：貝爾蒙特的詛咒",
+    "jp": null,
+    "en": "Castlevania: Belmont's Curse",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1736572793_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "True Ending (Unrestricted)": [
+        null,
+        "加碼遊戲 BONUS GAME",
+        null
+      ]
+    }
+  },
+  "Kingdom Hearts III": {
+    "tw": "王國之心 III",
+    "jp": null,
+    "en": "Kingdom Hearts III",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/369585_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Beginner)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+
+
 
 
 
