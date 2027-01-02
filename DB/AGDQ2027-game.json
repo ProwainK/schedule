@@ -180,6 +180,12 @@
     "en": "Mystery Game",
     "boxart": null
   },
+  "The Awful Rundown": {
+    "tw": "ㄈ到笑簡報",
+    "jp": null,
+    "en": "The Awful Rundown",
+    "boxart": "https://gdq-assets.gamesdonequick.com/assets/logos/rundown-transparent.webp"
+  },
 
 
   "SpongeBob SquarePants: Battle for Bikini Bottom": {
@@ -1172,7 +1178,7 @@
     "tw": null,
     "jp": null,
     "en": "Mega Man 4: The Sequel Wars",
-    "boxart": "https://i.ytimg.com/vi/Pf7J25t57A/maxresdefault.jpg",
+    "boxart": "https://i.ytimg.com/vi/iPf7J25t57A/maxresdefault.jpg",
     "leaderboard": null,
     "AGDQ2027": {
       "Man%": [
@@ -1200,7 +1206,7 @@
     "tw": "寶可夢 紫",
     "jp": "ポケットモンスター バイオレット",
     "en": "Pokémon Violet",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/670867987_IGDB.jpg",
+    "boxart": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5sfa.webp",
     "leaderboard": null,
     "AGDQ2027": {
       "Indigo Disk": [
@@ -1210,10 +1216,62 @@
       ]
     }
   },
-
-
-
-
+  "Star Fox (2026)": {
+    "tw": "星際火狐 (2026)",
+    "jp": null,
+    "en": "Star Fox (2026)",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/589680527_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Score Attack Showdown": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Metal Gear Solid 4: Guns of the Patriots": {
+    "tw": "潛龍諜影 4 愛國者之槍",
+    "jp": null,
+    "en": "Metal Gear Solid 4: Guns of the Patriots",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/18893_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Gold Camo Only (NG+, The Boss Extreme)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "BONUS — The Binding of Isaac Repentance": {
+    "tw": "以撒的結合：懺悔",
+    "jp": null,
+    "en": "The Binding of Isaac Repentance",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1414860634_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Season 2": [
+        null,
+        "加碼遊戲 BONUS GAME",
+        null
+      ]
+    }
+  },
+  "Metroid Prime": {
+    "tw": "密特羅德 究極",
+    "jp": null,
+    "en": "Metroid Prime",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/14198_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "100%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
 
 
 
