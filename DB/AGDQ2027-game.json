@@ -183,21 +183,7 @@
 
 
   "SpongeBob SquarePants: Battle for Bikini Bottom": {
-    "tw": "海綿寶寶：為比奇堡而戰 -重新灌水-",
-    "jp": null,
-    "en": "SpongeBob SquarePants: Battle for Bikini Bottom",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1064909817_IGDB.jpg",
-    "leaderboard": null,
-    "AGDQ2027": {
-      "100%": [
-        null,
-        null,
-        null
-      ]
-    }
-  },
-  "SpongeBob SquarePants: Battle for Bikini Bottom": {
-    "tw": "海綿寶寶：為比奇堡而戰 -重新灌水-",
+    "tw": "海綿寶寶：為比奇堡而戰",
     "jp": null,
     "en": "SpongeBob SquarePants: Battle for Bikini Bottom",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1064909817_IGDB.jpg",
@@ -224,6 +210,307 @@
       ]
     }
   },
+  "Ratchet & Clank: Full Frontal Assault": {
+    "tw": "拉捷特與克拉克：Q 戰隊",
+    "jp": null,
+    "en": "Ratchet & Clank: Full Frontal Assault (QForce)",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/65877_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "NG+": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Sonic Mania Plus": {
+    "tw": "音速小子狂熱 Plus",
+    "jp": null,
+    "en": "Sonic Mania Plus",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/493877_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Encore Mode — All Emeralds": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Perfect Dark (2000)": {
+    "tw": "完美女煞星",
+    "jp": "パーフェクトダーク",
+    "en": "Perfect Dark (2000)",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2686_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Agent)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "The Legend of Zelda: Skyward Sword": {
+    "tw": "薩爾達傳說 禦天之劍",
+    "jp": "ゼルダの伝説 スカイウォードソード",
+    "en": "The Legend of Zelda: Skyward Sword",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/24324_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Star Wars: Galactic Racer": {
+    "tw": "星際大戰：銀河賽車手",
+    "jp": null,
+    "en": "Star Wars: Galactic Racer",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/474709880_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Sebulba% Race (NG+)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Pokémon Snap": {
+    "tw": "寶可夢隨樂拍",
+    "jp": "ポケモンスナップ",
+    "en": "Pokémon Snap",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/9192_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Denshattack!": {
+    "tw": "電車炫客",
+    "jp": "電車アタック",
+    "en": "Denshattack!",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1890194721_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Boss Rush Race": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "KilaFlow": {
+    "tw": null,
+    "jp": null,
+    "en": "KilaFlow",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1527543491_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Chameleon Twist 2": {
+    "tw": null,
+    "jp": null,
+    "en": "Chameleon Twist 2",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1104756815_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Marble Blast Ultra": {
+    "tw": null,
+    "jp": null,
+    "en": "Marble Blast Ultra",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/7375_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Levels": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Tomb Raider: Underworld": {
+    "tw": "古墓奇兵：地城奪寶",
+    "jp": null,
+    "en": "Tomb Raider: Underworld",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/18915_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Bayonetta 3": {
+    "tw": "魔兵驚天錄3",
+    "jp": "ベヨネッタ3",
+    "en": "Bayonetta 3",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/500621_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (NG+, Expert)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Skelattack": {
+    "tw": null,
+    "jp": null,
+    "en": "Skelattack",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/494688_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Typoman Revised": {
+    "tw": null,
+    "jp": null,
+    "en": "Typoman Revised",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/294735477_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any%": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Ghostland Yard": {
+    "tw": null,
+    "jp": null,
+    "en": "Ghostland Yard",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/737965745_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% Race": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Over the Hedge": {
+    "tw": "森林保衛戰",
+    "jp": null,
+    "en": "Over the Hedge",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/7286_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "All Levels": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Stranger of Paradise: Final Fantasy Origin": {
+    "tw": "樂園的異鄉人 Final Fantasy起源",
+    "jp": null,
+    "en": "Stranger of Paradise: Final Fantasy Origin",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/216020981_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Any% (Story)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Claire a la Mode": {
+    "tw": null,
+    "jp": null,
+    "en": "Claire a la Mode",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1541757778_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Story Mode (Vivian)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Spider-Man: Shattered Dimensions": {
+    "tw": "蜘蛛人：破碎次元",
+    "jp": null,
+    "en": "Spider-Man: Shattered Dimensions",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/27398_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Full Arsenal Mode": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "Octopath Traveler 0": {
+    "tw": "歧路旅人0",
+    "jp": null,
+    "en": "Octopath Traveler 0",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1834407033_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Category Choice": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+
+
+  "MLB Power Pros 2008": {
+    "tw": "實況野球大聯盟3",
+    "jp": "実況パワフルメジャーリーグ3",
+    "en": "MLB Power Pros 2008",
+    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/18907_IGDB.jpg",
+    "leaderboard": null,
+    "AGDQ2027": {
+      "Success Mode (Fielder)": [
+        null,
+        null,
+        null
+      ]
+    }
+  },
+
+
+
+
+
 
 
   "TODO": {
@@ -313,7 +600,7 @@
     }
   },
   "Mario Kart 8 Deluxe": {
-    "tw": "瑪利歐賽車 8 豪華版",
+    "tw": "瑪利歐賽車8 豪華版",
     "jp": null,
     "en": "Mario Kart 8 Deluxe",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/941530474_IGDB.jpg",
@@ -327,7 +614,7 @@
     }
   },
   "Portal 2": {
-    "tw": "傳送門 2",
+    "tw": "傳送門2",
     "jp": null,
     "en": "Portal 2",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/19731_IGDB.jpg",
@@ -369,7 +656,7 @@
     }
   },
   "Kingdom Hearts III": {
-    "tw": "王國之心 III",
+    "tw": "王國之心III",
     "jp": null,
     "en": "Kingdom Hearts III",
     "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/369585_IGDB.jpg",
@@ -379,1999 +666,6 @@
         null,
         null,
         null
-      ]
-    }
-  },
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  "Donkey Kong Country 2: Diddy's Kong-Quest": {
-    "tw": "超級大金剛2 迪科斯與迪迪",
-    "jp": "スーパードンキーコング2 ディクシー＆ディディー",
-    "en": "Donkey Kong Country 2: Diddy's Kong-Quest",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/15483_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/dkc2",
-    "SGDQ2026": {
-      "102%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=YeR1Laks_Y4"
-      ]
-    }
-  },
-  "The Talos Principle": {
-    "tw": "塔羅斯的法則",
-    "jp": null,
-    "en": "The Talos Principle",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/460639_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/talos_principle",
-    "SGDQ2026": {
-      "All Sigils": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=zNRD4q91Udc"
-      ]
-    }
-  },
-  "Fire Emblem: Three Houses": {
-    "tw": "聖火降魔錄 風花雪月",
-    "jp": "ファイアーエムブレム 風花雪月",
-    "en": "Fire Emblem: Three Houses",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/495202_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/fe3h",
-    "SGDQ2026": {
-      "Blue Lions — NG+ (Azure Moon)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=eaSrhSRfVPQ"
-      ]
-    }
-  },
-  "I Am Your Beast": {
-    "tw": null,
-    "jp": null,
-    "en": "I Am Your Beast",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/346866979_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/iayb",
-    "SGDQ2026": {
-      "All Story Levels (100%)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=JKQoepm1cmI"
-      ]
-    }
-  },
-  "Devil May Cry 5: Special Edition": {
-    "tw": "惡魔獵人5 特別版",
-    "jp": null,
-    "en": "Devil May Cry 5: Special Edition",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/506412_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/dmc5se",
-    "SGDQ2026": {
-      "NG (Human)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=zC4l_Wp4weI"
-      ]
-    }
-  },
-  "Castlevania: Symphony of the Night": {
-    "tw": "惡魔城X 月下夜想曲",
-    "jp": "悪魔城ドラキュラX 月下の夜想曲",
-    "en": "Castlevania: Symphony of the Night",
-    "boxart": "https://www.speedrun.com/static/game/46wlwl1r/cover.png",
-    "leaderboard": "https://www.speedrun.com/sotn",
-    "SGDQ2026": {
-      "Any% (Luck Mode)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=QBGBBRH2_ZY"
-      ]
-    }
-  },
-  "Kirby Air Riders": {
-    "tw": "卡比的馭天飛行者",
-    "jp": "カービィのエアライダー",
-    "en": "Kirby Air Riders",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2086806174_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/kars",
-    "SGDQ2026": {
-      "Air Ride — All Tracks": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=oAFHR5Yjpbc"
-      ]
-    }
-  },
-  "Crypt of the NecroDancer: Synchrony": {
-    "tw": "節奏地牢 Synchrony (DLC)",
-    "jp": null,
-    "en": "Crypt of the NecroDancer: Synchrony",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/313444_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/crypt_of_the_necrodancer",
-    "SGDQ2026": {
-      "Story Mode": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=n4go0Bi4LFo"
-      ]
-    }
-  },
-  "Spyro: Year of the Dragon & Spyro Reignited Trilogy": {
-    "tw": "寶貝龍：龍年 (原版 vs. 合輯版)",
-    "jp": null,
-    "en": "Spyro: Year of the Dragon & Spyro Reignited Trilogy",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1598_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/spyro3",
-    "SGDQ2026": {
-      "Spyro 3 Race": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Pj87jNaBfOo"
-      ]
-    }
-  },
-  "No More Heroes": {
-    "tw": "英雄不再",
-    "jp": null,
-    "en": "No More Heroes",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/5123_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/nmh",
-    "SGDQ2026": {
-      "Any% NG+ (Bitter)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=au1S7EOHuCs"
-      ]
-    }
-  },
-  "Supraland": {
-    "tw": null,
-    "jp": null,
-    "en": "Supraland",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/504059_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/supraland",
-    "SGDQ2026": {
-      "Any% (Glitchless)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=QjzmXpw7D90"
-      ]
-    }
-  },
-  "Thirsty Suitors": {
-    "tw": "渴望求婚者",
-    "jp": null,
-    "en": "Thirsty Suitors",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1561086632_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Thirsty_Suitors",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=ZbSyN8fxkyM"
-      ]
-    }
-  },
-  "Snowboard Kids": {
-    "tw": "滑雪板小子",
-    "jp": null,
-    "en": "Snowboard Kids",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/16564_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/sbk",
-    "SGDQ2026": {
-      "Copper Pass Race": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=XgOztm17qiQ"
-      ]
-    }
-  },
-  "Death's Door": {
-    "tw": "死亡之門",
-    "jp": null,
-    "en": "Death's Door",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1566403385_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/deaths_door",
-    "SGDQ2026": {
-      "True Ending (Restricted)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=MfcLBHsUQLo"
-      ]
-    }
-  },
-  "Absolum": {
-    "tw": "絕對魔權",
-    "jp": null,
-    "en": "Absolum",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/79499989_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Absolum",
-    "SGDQ2026": {
-      "Co-Op (Warpless)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=z2-diB5KvWw"
-      ]
-    }
-  },
-  "Blue Fire": {
-    "tw": "藍色火焰",
-    "jp": null,
-    "en": "Blue Fire",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/517495_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/bf",
-    "SGDQ2026": {
-      "Any% (NMG)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=DeJLAkwz0dE"
-      ]
-    }
-  },
-  "Dragon Quest XI": {
-    "tw": "勇者鬥惡龍XI 尋覓逝去的時光",
-    "jp": "ドラゴンクエストXI 過ぎ去りし時を求めて",
-    "en": "Dragon Quest XI: Echoes of an Elusive Age",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/479862517_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/dqxi",
-    "SGDQ2026": {
-      "Sword of Light%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=uu1RIqOqJT4"
-      ]
-    }
-  },
-  "Constance": {
-    "tw": "康斯坦絲",
-    "jp": null,
-    "en": "Constance",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/435756294_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Constance",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=BuBOWo2rkRM"
-      ]
-    }
-  },
-
-
-  "SSX Tricky vs. SSX3": {
-    "tw": "SSX 2代 vs. 3代",
-    "jp": null,
-    "en": "SSX Tricky vs. SSX3",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/17222_IGDB.jpg",
-    "leaderboard": null,
-    "SGDQ2026": {
-      "All Races (No Major Glitches)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=sEo5kqjnh8o"
-      ]
-    }
-  },
-  "Don’t Stop, Girlypop!": {
-    "tw": "暴走甜心！",
-    "jp": null,
-    "en": "Don’t Stop, Girlypop!",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/295305996_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Dont_Stop_Girlypop",
-    "SGDQ2026": {
-      "Any% (Inbounds)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=RtN3-WWtDeA"
-      ]
-    }
-  },
-  "Super Monkey Ball: Stardust": {
-    "tw": null,
-    "jp": null,
-    "en": "Super Monkey Ball: Stardust",
-    "boxart": "https://www.speedrun.com/static/game/ldewm85d/cover.png",
-    "leaderboard": "https://www.speedrun.com/smbstardust",
-    "SGDQ2026": {
-      "All Stunt Goals": [
-        null,
-        "GC《超級猴子球2》改造版",
-        "https://www.youtube.com/watch?v=nSHX9l7UAOY"
-      ]
-    }
-  },
-  "UFO 50": {
-    "tw": null,
-    "jp": null,
-    "en": "UFO 50",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/498215_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/UFO_50",
-    "SGDQ2026": {
-      "Rail Heist — Gold": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=S_wcLslgPK8"
-      ],
-      "Vainger — Cherry": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Y548Ker1cmE"
-      ]
-    }
-  },
-  "VVVVVV": {
-    "tw": null,
-    "jp": null,
-    "en": "VVVVVV",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/26821_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/vvvvvv",
-    "SGDQ2026": {
-      "100%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=jY-sZ4gkZ5c"
-      ]
-    }
-  },
-  "TUNIC": {
-    "tw": null,
-    "jp": null,
-    "en": "TUNIC",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/497432_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/tunic",
-    "SGDQ2026": {
-      "100% (NMG)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=kkDskxbTz3M"
-      ]
-    }
-  },
-  "Super Mario Odyssey": {
-    "tw": "超級瑪利歐 奧德賽",
-    "jp": "スーパーマリオ オデッセイ",
-    "en": "Super Mario Odyssey",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/493997_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/smo",
-    "SGDQ2026": {
-      "All Story Moons": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=E-hAWQGRtik"
-      ]
-    }
-  },
-  "BONUS GAME — Hey You, Pikachu!": {
-    "tw": "皮卡丘啾有精神",
-    "jp": "ピカチュウげんきでちゅう",
-    "en": "Hey You, Pikachu!",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/15695_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/hey_you_pikachu",
-    "SGDQ2026": {
-      "Discovery Days Race": [
-        null,
-        "加碼遊戲 BONUS GAME 1",
-        "https://www.youtube.com/watch?v=C2kAqCWJm8E"
-      ]
-    }
-  },
-  "Ratchet & Clank: Rift Apart": {
-    "tw": "拉捷特與克拉克：時空裂縫",
-    "jp": null,
-    "en": "Ratchet & Clank: Rift Apart",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/518016_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/rac_ra",
-    "SGDQ2026": {
-      "All Gold Bolts": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=e9_BcwI4PSk"
-      ]
-    }
-  },
-  "Gordon & Daxter": {
-    "tw": null,
-    "jp": null,
-    "en": "Gordon & Daxter",
-    "boxart": "https://www.speedrun.com/static/game/j1npeqx6/cover.png",
-    "leaderboard": "https://www.speedrun.com/Gordon_and_Daxter",
-    "SGDQ2026": {
-      "No LTS": [
-        null,
-        "PS2《傑克與達斯特》粉絲移植 PC 版 + MOD 改造",
-        "https://www.youtube.com/watch?v=1-vD-V0T1JU"
-      ]
-    }
-  },
-  "BioShock Infinite": {
-    "tw": "生化奇兵：無限之城",
-    "jp": null,
-    "en": "BioShock Infinite",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/29099_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/bsi",
-    "SGDQ2026": {
-      "Any% (HRH Mod)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Uhx0RHrrMx0"
-      ]
-    }
-  },
-  "System Shock 2": {
-    "tw": "網絡奇兵2",
-    "jp": null,
-    "en": "System Shock 2 (1999)",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/8135_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/systemshock2",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=EVGrgqdv2eI"
-      ]
-    }
-  },
-  "Star Wars Jedi Knight: Dark Forces II": {
-    "tw": "星際大戰 絕地武士：黑暗力量II",
-    "jp": null,
-    "en": "Star Wars Jedi Knight: Dark Forces II",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/6795_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/jkdf2",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Xdt_gFcKfP4"
-      ]
-    }
-  },
-  "Ogre Battle: The March of the Black Queen": {
-    "tw": "傳說的奧迦戰爭 (皇家騎士團)",
-    "jp": "伝説のオウガバトル",
-    "en": "Ogre Battle: The March of the Black Queen",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2260_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/obmotbq",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=iDz9IyXkX4k"
-      ]
-    }
-  },
-  "Disney's Magical Quest 3 starring Mickey & Donald": {
-    "tw": "米老鼠與唐老鴨魔幻冒險3",
-    "jp": "ミッキーとドナルド マジカルアドベンチャー3",
-    "en": "Disney's Magical Quest 3 starring Mickey & Donald",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/446313975_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/magical_quest_3_starring_mickey_and_donald",
-    "SGDQ2026": {
-      "Any% (Mickey)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=cHR0dG4ZpKU"
-      ]
-    }
-  },
-  "Sparkster": {
-    "tw": "火箭騎士",
-    "jp": "スパークスター",
-    "en": "Sparkster",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/18217_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/sparkstersnes",
-    "SGDQ2026": {
-      "Normal": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=8I18R8EyQgI"
-      ]
-    }
-  },
-  "Streets of Rage 2: New Era": {
-    "tw": null,
-    "jp": null,
-    "en": "Streets of Rage 2: New Era",
-    "boxart": "https://www.speedrun.com/static/game/v1pxkj46/cover.jpg",
-    "leaderboard": "https://www.speedrun.com/sor2newera",
-    "SGDQ2026": {
-      "Hardest%": [
-        null,
-        "MD《怒之鐵拳II》粉絲移植 PC 版",
-        "https://www.youtube.com/watch?v=i2483KQMqvA"
-      ]
-    }
-  },
-  "The Gunk": {
-    "tw": "黏液",
-    "jp": null,
-    "en": "The Gunk",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/518874_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/the_gunk",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=kiG26UOUJGM"
-      ]
-    }
-  },
-  "Gex: Enter the Gecko": {
-    "tw": null,
-    "jp": null,
-    "en": "Gex: Enter the Gecko",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/10436_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/gex2",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=W5rs1REpvkM"
-      ]
-    }
-  },
-  "Isopod: A Webbed Spin-off": {
-    "tw": "等足目：Webbed 外傳",
-    "jp": null,
-    "en": "Isopod: A Webbed Spin-off",
-    "boxart": "https://www.speedrun.com/static/game/ldewqzed/cover.jpg",
-    "leaderboard": "https://www.speedrun.com/Isopod",
-    "SGDQ2026": {
-      "Any% (NMG)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=vFM46OhiBX4"
-      ]
-    }
-  },
-  "Dunkadillo": {
-    "tw": null,
-    "jp": null,
-    "en": "Dunkadillo",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1737423975_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/dunkadillo",
-    "SGDQ2026": {
-      "Any% (All Worlds)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=JQ5i1CL0l10"
-      ]
-    }
-  },
-  "Missland 2": {
-    "tw": "找錯處2",
-    "jp": "ミスランド2",
-    "en": "Missland 2",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/238742375_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Missland_2",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=--qQwD0Y3g0"
-      ]
-    }
-  },
-  "Bomberman Fantasy Race": {
-    "tw": "炸彈超人 夢幻競速",
-    "jp": "ボンバーマン ファンタジーレース",
-    "en": "Bomberman Fantasy Race",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/18614_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/bfr",
-    "SGDQ2026": {
-      "Any% (Normal Courses)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=vPYjwYNFEms"
-      ]
-    }
-  },
-
-
-  "Stardew Valley": {
-    "tw": "星露谷物語",
-    "jp": null,
-    "en": "Stardew Valley",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/490744_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/stardew_valley",
-    "SGDQ2026": {
-      "Mines vs. Crafts Room Race": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=aVPM6GsbjVY"
-      ]
-    }
-  },
-  "Sonic 3 & Knuckles": {
-    "tw": "索尼克3 & 納克魯斯",
-    "jp": "ソニック・ザ・ヘッジホッグ3 & ナックルズ",
-    "en": "Sonic 3 & Knuckles",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/580954130_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/s3k",
-    "SGDQ2026": {
-      "Beat The Game — Glitched (Sonic)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=_hK-a-OsWeE"
-      ]
-    }
-  },
-  "Star Wars Jedi: Fallen Order": {
-    "tw": "星際大戰 絕地：組織殞落",
-    "jp": null,
-    "en": "Star Wars Jedi: Fallen Order",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/503446_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/jfo",
-    "SGDQ2026": {
-      "Any% (Unrestricted)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=-8n_s8vzV0g"
-      ]
-    }
-  },
-  "Paper Mario: The Thousand-Year Door": {
-    "tw": "紙片瑪利歐RPG (千年之門)",
-    "jp": "ペーパーマリオRPG",
-    "en": "Paper Mario: The Thousand-Year Door",
-    "boxart": "https://www.speedrun.com/static/game/m1zjo360/cover.png",
-    "leaderboard": "https://www.speedrun.com/ttyd",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=ZKJF94cK7Fg"
-      ]
-    }
-  },
-  "Super Meat Boy 3D": {
-    "tw": "超級肉肉男孩 3D",
-    "jp": null,
-    "en": "Super Meat Boy 3D",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1050659518_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/SMB_3D",
-    "SGDQ2026": {
-      "Any% (Meat Boy 64)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Mk-tJKqjBok"
-      ]
-    }
-  },
-  "Hollow Knight: Silksong": {
-    "tw": "空洞騎士：絲綢之歌",
-    "jp": null,
-    "en": "Hollow Knight: Silksong",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/511391_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/silksong",
-    "SGDQ2026": {
-      "Awoo% (All Fleas)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=jUf7ZLCpong"
-      ]
-    }
-  },
-  "Monster Hunter Wilds": {
-    "tw": "魔物獵人 荒野",
-    "jp": "モンスターハンターワイルズ",
-    "en": "Monster Hunter Wilds",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1286077738_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/mhwilds",
-    "SGDQ2026": {
-      "Pick My Weapon — Storyless Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=2YbVfA5UjOE"
-      ]
-    }
-  },
-  "DUSK": {
-    "tw": null,
-    "jp": null,
-    "en": "DUSK",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/493813_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/dusk",
-    "SGDQ2026": {
-      "Any% (Inbounds)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=8gCIZl0Cei8"
-      ]
-    }
-  },
-  "PRAGMATA": {
-    "tw": "人機迷網",
-    "jp": "プラグマタ",
-    "en": "PRAGMATA",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/518018_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/PRAGMATA",
-    "SGDQ2026": {
-      "Any% (Casual)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=VttCZp1eOLQ"
-      ]
-    }
-  },
-  "The Evil Within 2": {
-    "tw": "邪靈入侵2",
-    "jp": null,
-    "en": "The Evil Within 2",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/497437_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/the_evil_within_2",
-    "SGDQ2026": {
-      "Any% (NG+, No Intro)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=5T0dJiceyhE"
-      ]
-    }
-  },
-  "Mary Shelley's Frankenstein": {
-    "tw": "瑪麗雪萊之科學怪人",
-    "jp": null,
-    "en": "Mary Shelley's Frankenstein",
-    "boxart": "https://www.speedrun.com/static/game/3dxkmkg1/cover.jpg",
-    "leaderboard": "https://www.speedrun.com/mary_shelleys_frankenstein",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=QV37wjrS3QM"
-      ]
-    }
-  },
-  "Kuon": {
-    "tw": "九怨",
-    "jp": null,
-    "en": "Kuon",
-    "boxart": "https://upload.wikimedia.org/wikipedia/zh/thumb/4/47/Kuon_Cover.jpg/250px-Kuon_Cover.jpg",
-    "leaderboard": "https://www.speedrun.com/kuon",
-    "SGDQ2026": {
-      "Yin Phase": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=HlemOdhTaV8"
-      ]
-    }
-  },
-  "In Stars and Time": {
-    "tw": null,
-    "jp": null,
-    "en": "In Stars and Time",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1941028989_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/isat",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=UaHv36S-6zM"
-      ]
-    }
-  },
-  "Maiden & Spell": {
-    "tw": "少女與魔法",
-    "jp": null,
-    "en": "Maiden & Spell",
-    "boxart": "https://www.speedrun.com/static/game/o1y9mz46/cover.png",
-    "leaderboard": "https://www.speedrun.com/Maiden_Spell",
-    "SGDQ2026": {
-      "Story — Single Character (Hard)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=1N9vdhTkE6o"
-      ]
-    }
-  },
-  "Kao the Kangaroo: Mystery of the Volcano": {
-    "tw": "袋鼠小天王：火山之謎",
-    "jp": null,
-    "en": "Kao the Kangaroo: Mystery of the Volcano",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/108935_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/kao3",
-    "SGDQ2026": {
-      "All Artifacts (Speedrun Mod)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=rCTIXMzBrY8"
-      ]
-    }
-  },
-  "Wario World": {
-    "tw": "瓦利歐世界",
-    "jp": "ワリオワールド",
-    "en": "Wario World",
-    "boxart": "https://www.speedrun.com/static/game/nd28wqd0/cover.png",
-    "leaderboard": "https://www.speedrun.com/ww",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=mVY3eCOQVvk"
-      ]
-    }
-  },
-  "SANABI": {
-    "tw": null,
-    "jp": null,
-    "en": "SANABI",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1296062304_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/sanabi",
-    "SGDQ2026": {
-      "Speedrun Mode": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=5j7WM_9SJQw"
-      ]
-    }
-  },
-  "PEAK": {
-    "tw": "合力攻頂",
-    "jp": null,
-    "en": "PEAK",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1081998272_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/PEAK",
-    "SGDQ2026": {
-      "Peak% (NMG, Solo)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Uom1Sr_yjLw"
-      ]
-    }
-  },
-  "VS. Super Mario Bros.": {
-    "tw": "VS. 超級瑪利歐兄弟",
-    "jp": null,
-    "en": "VS. Super Mario Bros.",
-    "boxart": "https://www.speedrun.com/static/game/o1ywwvdq/cover.png",
-    "leaderboard": "https://www.speedrun.com/vssmb",
-    "SGDQ2026": {
-      "Warpless": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Cb0YUb4wa8w"
-      ]
-    }
-  },
-
-
-  "Super Princess Peach": {
-    "tw": "超級碧姬公主",
-    "jp": null,
-    "en": "Super Princess Peach",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/9061_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/spp_",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Yx8vq2lLXLg"
-      ]
-    }
-  },
-  "Transformers: War For Cybertron": {
-    "tw": "變形金剛：賽博坦之戰",
-    "jp": null,
-    "en": "Transformers: War For Cybertron",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/26522_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/tfwfc",
-    "SGDQ2026": {
-      "Autobot vs. Decepticon Campaign": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=OEEXJk-oBoA"
-      ]
-    }
-  },
-  "Pokémon FireRed": {
-    "tw": "寶可夢 火紅",
-    "jp": "ポケットモンスター ファイアレッド",
-    "en": "Pokémon FireRed",
-    "boxart": "https://www.speedrun.com/static/game/w6j7726j/cover.png",
-    "leaderboard": "https://www.speedrun.com/pkmnfrlg",
-    "SGDQ2026": {
-      "Elite Four Round 2": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=m-U9KVXeyDM"
-      ]
-    }
-  },
-  "Super Mario and Luigi World: Brotherhood": {
-    "tw": null,
-    "jp": null,
-    "en": "Super Mario and Luigi World: Brotherhood",
-    "boxart": "https://i.ytimg.com/vi/mYv_ZqvtcDI/maxresdefault.jpg",
-    "leaderboard": null,
-    "SGDQ2026": {
-      "1st Playthrough — All Exits": [
-        null,
-        "SFC《超級瑪利歐世界》Kaizo 改造版",
-        "https://www.youtube.com/watch?v=2VzC9SexNzo"
-      ]
-    }
-  },
-  "Quickie World": {
-    "tw": null,
-    "jp": null,
-    "en": "Quickie World",
-    "boxart": "https://www.speedrun.com/static/game/k6q49vod/cover.png",
-    "leaderboard": "https://www.speedrun.com/quickie_world",
-    "SGDQ2026": {
-      "Encore Race": [
-        null,
-        "SFC《超級瑪利歐世界》Kaizo 改造版",
-        "https://www.youtube.com/watch?v=ldRQ5iv-yz4"
-      ]
-    }
-  },
-  "BONUS GAME — Wii Sports": {
-    "tw": "Wii 運動",
-    "jp": null,
-    "en": "Wii Sports",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/12232_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/wiisports",
-    "SGDQ2026": {
-      "GDQ Sports": [
-        null,
-        "加碼遊戲 BONUS GAME 2",
-        "https://www.youtube.com/watch?v=KYh-jQgxOaY"
-      ]
-    }
-  },
-  "EarthBound Beginnings": {
-    "tw": "地球冒險",
-    "jp": null,
-    "en": "MOTHER (EarthBound Beginnings)",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/793447520_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/mother1",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=3zmmG0FIDN4"
-      ]
-    }
-  },
-  "Crash Bandicoot 4: It's About Time": {
-    "tw": "袋狼大進擊4：時空之旅",
-    "jp": null,
-    "en": "Crash Bandicoot 4: It's About Time",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/518222_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/crash4",
-    "SGDQ2026": {
-      "Any% (No OoB)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Ux75QLnoMhw"
-      ]
-    }
-  },
-  "Banjo-Tooie": {
-    "tw": "阿邦阿卡大冒險2",
-    "jp": "バンジョーとカズーイの大冒険2",
-    "en": "Banjo-Tooie",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2634_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/bt",
-    "SGDQ2026": {
-      "Any% (No Bitclips)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=64yj6yukXWc"
-      ]
-    }
-  },
-  "Yooka-Laylee and the Impossible Lair": {
-    "tw": "尤卡萊莉與無妄巢穴",
-    "jp": null,
-    "en": "Yooka-Laylee and the Impossible Lair",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/512940_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/ylil",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=EMKfnVHUA6Q"
-      ]
-    }
-  },
-  "Sheepy: A Short Adventure": {
-    "tw": null,
-    "jp": null,
-    "en": "Sheepy: A Short Adventure",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/726310368_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/sheepy_a_short_adventure",
-    "SGDQ2026": {
-      "Glitchless%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=m_1WHN9x0u8"
-      ]
-    }
-  },
-  "Dai-chan's Great Adventure: World's End": {
-    "tw": "大醬的大冒險 世界崩壞 End of World",
-    "jp": "大ちゃんの大冒険 世界崩壊 End of World",
-    "en": "Dai-chan's Great Adventure: World's End",
-    "boxart": "https://www.speedrun.com/static/game/9d3wowg1/cover.png",
-    "leaderboard": "https://www.speedrun.com/daichan_end_of_world",
-    "SGDQ2026": {
-      "Good Ending": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=CePiIKa7V4Q"
-      ]
-    }
-  },
-  "Memoirs of Magic": {
-    "tw": null,
-    "jp": null,
-    "en": "Memoirs of Magic",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2074104805_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/memoirs_of_magic",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=4dr1C-Vyn6I"
-      ]
-    }
-  },
-  "The Nightmare Before Christmas: Oogie's Revenge": {
-    "tw": "聖誕夜驚魂：巫奇的復仇",
-    "jp": null,
-    "en": "The Nightmare Before Christmas: Oogie's Revenge",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/17061_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/nbc",
-    "SGDQ2026": {
-      "All Bosses": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=JsiWcRDhD84"
-      ]
-    }
-  },
-  "Die Hard: Nakatomi Plaza": {
-    "tw": "終極警探：大廈驚魂",
-    "jp": null,
-    "en": "Die Hard: Nakatomi Plaza",
-    "boxart": "https://www.speedrun.com/static/game/3690g86l/cover.png",
-    "leaderboard": "https://www.speedrun.com/die_hard_nakatomi_plaza",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=wmVa5H0D1uE"
-      ]
-    }
-  },
-  "The Peanuts Movie: Snoopy's Grand Adventure": {
-    "tw": "史努比壯闊歷險記",
-    "jp": null,
-    "en": "The Peanuts Movie: Snoopy's Grand Adventure",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/491976_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/snoopygrandadventure",
-    "SGDQ2026": {
-      "All Friends (NG+)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=i0KmQ4VM20M"
-      ]
-    }
-  },
-  "Snoopy": {
-    "tw": "史努比",
-    "jp": null,
-    "en": "Snoopy (C64)",
-    "boxart": "https://www.speedrun.com/static/game/9d3xggdl/cover.png",
-    "leaderboard": "https://www.speedrun.com/snoopy_c64",
-    "SGDQ2026": {
-      "9 Loops": [
-        null,
-        "Silly Game 傻瓜遊戲專區～開始！",
-        "https://www.youtube.com/watch?v=HaNZEnloy_U"
-      ]
-    }
-  },
-  "Knuckle Bash": {
-    "tw": "貓王快打",
-    "jp": null,
-    "en": "Knuckle Bash",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/32157_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/knuckle_bash",
-    "SGDQ2026": {
-      "Cutscene%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=VMrgz9Pfl1I"
-      ]
-    }
-  },
-  "American Idol": {
-    "tw": "美國偶像",
-    "jp": null,
-    "en": "American Idol",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2889_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/american_idol",
-    "SGDQ2026": {
-      "Low%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=RawxnJ-hSfU"
-      ]
-    }
-  },
-  "Drywall Eating Simulator": {
-    "tw": "吃乾牆模擬器",
-    "jp": null,
-    "en": "Drywall Eating Simulator",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1032078704_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Drywall_Eating_Simulator",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=4WS4eUIko-Q"
-      ]
-    }
-  },
-  "Grandma, No!": {
-    "tw": "阿嬤，麥安捏啦！",
-    "jp": null,
-    "en": "Grandma, No!",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/381414899_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Grandma_No",
-    "SGDQ2026": {
-      "All Main Tasks": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=rlR7fLqV70Q"
-      ]
-    }
-  },
-  "Power Shovel": {
-    "tw": "挖土機",
-    "jp": null,
-    "en": "Power Shovel",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/11211_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/power_shovel",
-    "SGDQ2026": {
-      "All Minigames": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=lZBrqh7x-OQ"
-      ]
-    }
-  },
-  "Manual Samuel": {
-    "tw": "手動的塞繆爾",
-    "jp": null,
-    "en": "Manual Samuel",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/492192_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/manual_samuel",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=jD5MaMUaCaU"
-      ]
-    }
-  },
-  "WHAT THE GOLF?": {
-    "tw": null,
-    "jp": null,
-    "en": "WHAT THE GOLF?",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/504451_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/whatthegolf",
-    "SGDQ2026": {
-      "Slime Time! — Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=kVPxRH85m8Y"
-      ]
-    }
-  },
-  "SABOR": {
-    "tw": null,
-    "jp": null,
-    "en": "SABOR",
-    "boxart": "https://www.speedrun.com/static/game/o6gnzpx1/cover.png",
-    "leaderboard": "https://www.speedrun.com/sabor",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=bxFjU2aRSxM"
-      ]
-    }
-  },
-  "Cyberia": {
-    "tw": null,
-    "jp": null,
-    "en": "Cyberia",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/16572_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/cyberia1",
-    "SGDQ2026": {
-      "All Unique Deaths (No TF-22)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=NK9FhhUO9Z0"
-      ]
-    }
-  },
-
-
-  "Randall The Grape Jelly Cube goes to Soda Valley for some reason": {
-    "tw": "葡萄果凍方塊蘭德爾莫名其妙就跑去蘇打山谷",
-    "jp": null,
-    "en": "Randall The Grape Jelly Cube goes to Soda Valley for some reason",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1448900166_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Randall_the_Grape_Jelly_Cube_goes_to_Soda_Valley_for_some_reason",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=TdJlNnYtxio"
-      ]
-    }
-  },
-  "Mr. Bones": {
-    "tw": "骨頭先生",
-    "jp": null,
-    "en": "Mr. Bones",
-    "boxart": "https://www.speedrun.com/static/game/w6jl975d/cover.png",
-    "leaderboard": "https://www.speedrun.com/mr._bones",
-    "SGDQ2026": {
-      "Any% Race": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=1W5MaSkqrrI"
-      ]
-    }
-  },
-  "Bait & Tackle": {
-    "tw": null,
-    "jp": null,
-    "en": "Bait & Tackle",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1652813853_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/BaitAndTackle",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=PUP5xasXEH4"
-      ]
-    }
-  },
-  "Sonic Schoolhouse": {
-    "tw": "索尼克小學堂",
-    "jp": null,
-    "en": "Sonic Schoolhouse",
-    "boxart": "https://www.speedrun.com/static/game/pd0w2pv1/cover.png",
-    "leaderboard": "https://www.speedrun.com/sonics_schoolhouse",
-    "SGDQ2026": {
-      "All Subjects": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=2-xlq4cF9J4"
-      ]
-    }
-  },
-  "Mega Man (DOS)": {
-    "tw": "洛克人 (DOS)",
-    "jp": null,
-    "en": "Mega Man (DOS)",
-    "boxart": "https://www.speedrun.com/static/game/m1mgnp12/cover.png",
-    "leaderboard": "https://www.speedrun.com/mega_man_dos",
-    "SGDQ2026": {
-      "Buster Only": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=W1-PxuybZaw"
-      ]
-    }
-  },
-  "Zelda: The Wand of Gamelon": {
-    "tw": "薩爾達：伽美隆之杖 (CD-i 第二部)",
-    "jp": null,
-    "en": "Zelda: The Wand of Gamelon",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/16246_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/wandofgamelon",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        "Silly Game 傻瓜遊戲專區～結束！",
-        "https://www.youtube.com/watch?v=NDdufY2ttKs"
-      ]
-    }
-  },
-  "The Legend of Zelda: Tears of the Kingdom": {
-    "tw": "薩爾達傳說 王國之淚",
-    "jp": "ゼルダの伝説 ティアーズ オブ ザ キングダム",
-    "en": "The Legend of Zelda: Tears of the Kingdom",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/512998_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/totk",
-    "SGDQ2026": {
-      "Any% (Glitchless)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=64kkmokdyKQ"
-      ]
-    }
-  },
-  "UNBEATABLE": {
-    "tw": null,
-    "jp": null,
-    "en": "UNBEATABLE",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1652175477_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/UNBEATABLE",
-    "SGDQ2026": {
-      "Arcade Mode — Showcase": [
-        null,
-        "節奏遊戲表演",
-        "https://www.youtube.com/watch?v=jAJBIZGXIKo"
-      ]
-    }
-  },
-  "Total Nuclear Annihilation": {
-    "tw": "全核殲滅",
-    "jp": null,
-    "en": "Total Nuclear Annihilation",
-    "boxart": "https://i.ytimg.com/vi/IasvDaz0VXk/maxresdefault.jpg",
-    "leaderboard": null,
-    "SGDQ2026": {
-      "9 Reactors": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=4FHv0KH94ys"
-      ]
-    }
-  },
-  "Sonic Dream Team": {
-    "tw": "索尼克夢境小隊",
-    "jp": null,
-    "en": "Sonic Dream Team",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/933203405_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/sdt",
-    "SGDQ2026": {
-      "Adventure — Any% Race": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=4b5JT33N8r8"
-      ]
-    }
-  },
-  "Elden Ring": {
-    "tw": "艾爾登法環",
-    "jp": "エルデンリング",
-    "en": "Elden Ring",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/512953_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/eldenring",
-    "SGDQ2026": {
-      "All Bosses Co-op": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=S0kR-n2q6mg"
-      ]
-    }
-  },
-  "Metroid Dread": {
-    "tw": "密特羅德 生存恐懼",
-    "jp": "メトロイド ドレッド",
-    "en": "Metroid Dread",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/212029556_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/mdread",
-    "SGDQ2026": {
-      "All Bosses (Unrestricted)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=y4xygz_zcU0"
-      ]
-    }
-  },
-  "SEGA AGES Puyo Puyo": {
-    "tw": "魔法氣泡通 (SEGA AGES)",
-    "jp": null,
-    "en": "Puyo Puyo 2 SEGA AGES",
-    "boxart": "https://www.speedrun.com/static/game/m1zjprz6/cover.png",
-    "leaderboard": "https://www.speedrun.com/puyo_puyo_2_sega_ages",
-    "SGDQ2026": {
-      "Puyo Puyo 2 — Endurance Mode": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=4Q68As2JOhY"
-      ]
-    }
-  },
-  "Hypogea": {
-    "tw": null,
-    "jp": null,
-    "en": "Hypogea",
-    "boxart": "https://www.speedrun.com/static/game/9d3wj4w1/cover.jpg",
-    "leaderboard": "https://www.speedrun.com/hypogea",
-    "SGDQ2026": {
-      "All Chapters": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=lJH6uIpg-V4"
-      ]
-    }
-  },
-  "The Chaos Engine (Remastered)": {
-    "tw": null,
-    "jp": null,
-    "en": "The Chaos Engine",
-    "boxart": "https://www.speedrun.com/static/game/o6g0m5d2/cover.png",
-    "leaderboard": "https://www.speedrun.com/the_chaos_engine_soldiers_of_fortune",
-    "SGDQ2026": {
-      "Preacher/Mercenary (Co-op)": [
-        null,
-        "原版 Amiga 平台移植上 PC",
-        "https://www.youtube.com/watch?v=c7lzomYKtZY"
-      ]
-    }
-  },
-  "Abyssus": {
-    "tw": "深淵之潮",
-    "jp": null,
-    "en": "Abyssus",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1207546328_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Abyssus_",
-    "SGDQ2026": {
-      "True Ending": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=e5MyqrNKYBA"
-      ]
-    }
-  },
-  "Teenage Mutant Ninja Turtles 4: Turtles in Time": {
-    "tw": "忍者龜4：時空之旅",
-    "jp": null,
-    "en": "Teenage Mutant Ninja Turtles 4: Turtles in Time",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/16537_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/teenage_mutant_ninja_turtles_iv_turtles_in_time",
-    "SGDQ2026": {
-      "Any% (1P1C)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=vIaPTIghV-Q"
-      ]
-    }
-  },
-  "Towerbolt": {
-    "tw": null,
-    "jp": null,
-    "en": "Towerbolt",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/16416044_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Towerbolt",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=XRVzt9AqFCg"
-      ]
-    }
-  },
-  "Epic Battle Fantasy Collection": {
-    "tw": "史詩戰鬥幻想合輯",
-    "jp": null,
-    "en": "Epic Battle Fantasy Collection",
-    "boxart": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1469620/header.jpg",
-    "leaderboard": null,
-    "SGDQ2026": {
-      "Epic Battle Fantasy 1&2 Biathalon": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=ROP0-Mae70A"
-      ]
-    }
-  },
-  "SWORN": {
-    "tw": "騎士誓約",
-    "jp": null,
-    "en": "SWORN",
-    "boxart": "https://www.speedrun.com/static/game/369w5r8d/cover.jpg",
-    "leaderboard": "https://www.speedrun.com/Sworn",
-    "SGDQ2026": {
-      "Any% (Sovereign)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=qTTJXSH2SbQ"
-      ]
-    }
-  },
-  "Kirby: Nightmare in Dream Land": {
-    "tw": "星之卡比 夢之泉DX",
-    "jp": "星のカービィ 夢の泉デラックス",
-    "en": "Kirby: Nightmare in Dream Land",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/992773884_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/knidl",
-    "SGDQ2026": {
-      "Any% Race": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=ck7zzg99f3w"
-      ]
-    }
-  },
-  "Kirby's Dream Land 2": {
-    "tw": "星之卡比2",
-    "jp": "星のカービィ2",
-    "en": "Kirby's Dream Land 2",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/4089_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/kdl2",
-    "SGDQ2026": {
-      "Rick%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=35Vwil7Rwvs"
-      ]
-    }
-  },
-  "The Legend of Zelda: The Wind Waker": {
-    "tw": "薩爾達傳說 風之律動",
-    "jp": "ゼルダの伝説 風のタクト",
-    "en": "The Legend of Zelda: The Wind Waker",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/16967_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/tww",
-    "SGDQ2026": {
-      "Randomizer — Co-op": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=zA6-lU6P_nc"
-      ]
-    }
-  },
-
-
-  "SAROS": {
-    "tw": "沙羅週期",
-    "jp": null,
-    "en": "SAROS",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/30651912_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/SAROS",
-    "SGDQ2026": {
-      "NG+ (All Bosses)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=MevXnOqHPqI"
-      ]
-    }
-  },
-  "Slay the Spire II": {
-    "tw": "殺戮尖塔2",
-    "jp": null,
-    "en": "Slay the Spire II",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1435206302_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Slay_the_Spire_2",
-    "SGDQ2026": {
-      "Skeleton War (Ascension 10, Glitchless, Unseeded)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=5WgKJpKFk9A"
-      ]
-    }
-  },
-  "Balatro": {
-    "tw": "小丑牌",
-    "jp": null,
-    "en": "Balatro",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/745589378_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Balatro",
-    "SGDQ2026": {
-      "naneinf": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=A7Go7IXlYLg"
-      ]
-    }
-  },
-  "Tetris": {
-    "tw": "俄羅斯方塊",
-    "jp": "テトリス",
-    "en": "Tetris",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1835475218_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/tetrisnes",
-    "SGDQ2026": {
-      "Tournament Finals": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=Iuq2uZ5sr5s"
-      ]
-    }
-  },
-  "Super Mario Maker 2": {
-    "tw": "超級瑪利歐創作家2",
-    "jp": "スーパーマリオメーカー2",
-    "en": "Super Mario Maker 2",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/511399_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/smm2",
-    "SGDQ2026": {
-      "Troll Showcase": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=hkIwSRSIRGU"
-      ]
-    }
-  },
-  "Resident Evil: Requiem": {
-    "tw": "惡靈古堡 安魂曲",
-    "jp": "バイオハザード レクイエム",
-    "en": "Resident Evil: Requiem",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1597660489_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/RE9",
-    "SGDQ2026": {
-      "New Game (Casual, No Intro)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=3KaxHiGka5s"
-      ]
-    }
-  },
-  "BONUS GAME — Resident Evil 3: Nemesis": {
-    "tw": "惡靈古堡3 (1999)",
-    "jp": "バイオハザード3 LAST ESCAPE",
-    "en": "Resident Evil 3: Nemesis",
-    "boxart": "https://www.speedrun.com/static/game/j1lq8v6g/cover.png",
-    "leaderboard": "https://www.speedrun.com/re3",
-    "SGDQ2026": {
-      "Crkd Guitar Controller — Nemesis% (Heavy, REbirth)": [
-        "追跡者全擊殺 ft. CRKD 吉他控制器",
-        "加碼遊戲 BONUS GAME 3",
-        "https://www.youtube.com/watch?v=i4Zk2lA3KLE"
-      ]
-    }
-  },
-  "Dying Light": {
-    "tw": "消逝的光芒",
-    "jp": null,
-    "en": "Dying Light",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/369380_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/dyinglight",
-    "SGDQ2026": {
-      "Any% HSG": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=J5UzGqxzFpI"
-      ]
-    }
-  },
-  "Ghosts 'n Goblins": {
-    "tw": "魔界村",
-    "jp": null,
-    "en": "Ghosts 'n Goblins",
-    "boxart": "https://www.speedrun.com/static/game/nd2eo5d0/cover.png",
-    "leaderboard": "https://www.speedrun.com/ghosts_n_goblins",
-    "SGDQ2026": {
-      "1CC (Arcade, JP)": [
-        "日版一幣通關，使用街機移植 PS3 版",
-        null,
-        "https://www.youtube.com/watch?v=Hp2Xj442H2Q"
-      ]
-    }
-  },
-  "Fragrance Point": {
-    "tw": null,
-    "jp": null,
-    "en": "Fragrance Point",
-    "boxart": "https://www.speedrun.com/static/game/2689j9o1/cover.jpg",
-    "leaderboard": "https://www.speedrun.com/fragrancepoint",
-    "SGDQ2026": {
-      "Good Ending": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=hWmSJ2f6eAw"
-      ]
-    }
-  },
-  "Windswept": {
-    "tw": "隨風飄蕩",
-    "jp": null,
-    "en": "Windswept",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1182799864_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/windswept",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=79SlVAkUhKI"
-      ]
-    }
-  },
-  "Fubuki: Zero in on Holoearth": {
-    "tw": "白上吹雪～在 Holoearth 集中砲火～",
-    "jp": null,
-    "en": "Fubuki: Zero in on Holoearth",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/812858681_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/FUBUKI_zero_in_on_Holoearth_HOLOLIVE_ALTERNATIVE",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=nXYdlltBf-8"
-      ]
-    }
-  },
-  "Environmental Station Alpha": {
-    "tw": null,
-    "jp": null,
-    "en": "Environmental Station Alpha",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/67809_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/esalpha",
-    "SGDQ2026": {
-      "Any% (Inbounds)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=4Z0cpb9btfQ"
-      ]
-    }
-  },
-  "20XX": {
-    "tw": null,
-    "jp": null,
-    "en": "20XX",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/460129_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/20xx",
-    "SGDQ2026": {
-      "Random Seed": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=bYbg9cTjn2c"
-      ]
-    }
-  },
-  "Mighty Gunvolt Burst": {
-    "tw": "麥提鋼佛特 BURST",
-    "jp": null,
-    "en": "Mighty Gunvolt Burst",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/497067_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/mighty_gunvolt_burst",
-    "SGDQ2026": {
-      "Any% (Copen)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=ncp3PNeJU8Q"
-      ]
-    }
-  },
-  "Clash at Demonhead": {
-    "tw": "電擊超人",
-    "jp": "電撃ビッグバン！",
-    "en": "Clash at Demonhead",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/14843_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/clash_at_demonhead",
-    "SGDQ2026": {
-      "Single Suits": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=RhfJctD-3pw"
-      ]
-    }
-  },
-  "The Rocketeer": {
-    "tw": "火箭人",
-    "jp": null,
-    "en": "The Rocketeer",
-    "boxart": "https://www.speedrun.com/static/game/3699p86l/cover.png",
-    "leaderboard": "https://www.speedrun.com/the_rocketeer",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=gYBhZdRmHos"
-      ]
-    }
-  },
-  "Gauntlet": {
-    "tw": "鐵手套",
-    "jp": null,
-    "en": "Gauntlet",
-    "boxart": "https://www.speedrun.com/static/game/pd0jz26e/cover.png",
-    "leaderboard": "https://www.speedrun.com/gauntlet_nes",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=IrC_z0EDcB0"
-      ]
-    }
-  },
-  "Castlevania": {
-    "tw": "惡魔城",
-    "jp": "悪魔城ドラキュラ",
-    "en": "Castlevania",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1397886152_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/cv1",
-    "SGDQ2026": {
-      "OHKO": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=7iWN8-v-QkI"
-      ]
-    }
-  },
-  "SpongeBob SquarePants: Titans of the Tide": {
-    "tw": "海綿寶寶：海洋巨頭之亂",
-    "jp": null,
-    "en": "SpongeBob SquarePants: Titans of the Tide",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1331738068_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/titans",
-    "SGDQ2026": {
-      "Any% Race (Vers. 1.1)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=1yv-1nzLj2Y"
-      ]
-    }
-  },
-  "Scooby-Doo! Night of 100 Frights": {
-    "tw": "史酷比：百夜驚魂",
-    "jp": null,
-    "en": "Scooby-Doo! Night of 100 Frights",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/13868_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/n100f",
-    "SGDQ2026": {
-      "All Bosses": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=HE-btHcPuPA"
-      ]
-    }
-  },
-  "Ed, Edd n Eddy: The Mis-Edventures": {
-    "tw": "搗蛋三傻：混亂大冒險",
-    "jp": null,
-    "en": "Ed, Edd n Eddy: The Mis-Edventures",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/173_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/eeetme",
-    "SGDQ2026": {
-      "All Scams": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=lMt97L9UhDc"
-      ]
-    }
-  },
-  "Pizza Tower": {
-    "tw": "披薩塔",
-    "jp": null,
-    "en": "Pizza Tower",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/1774510513_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/pizza_tower",
-    "SGDQ2026": {
-      "Any% (Swap Mode 2P, NMG)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=pW6Hbxjipf0"
-      ]
-    }
-  },
-
-
-  "MOUSE: P.I. For Hire": {
-    "tw": "鼠探：私家偵探",
-    "jp": null,
-    "en": "MOUSE: P.I. For Hire",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2080936601_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/Mouse_PI_For_Hire",
-    "SGDQ2026": {
-      "Any% (No 20FPS)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=gNZ1VS96GJk"
-      ]
-    }
-  },
-  "Mass Effect 3": {
-    "tw": "質量效應3 (合輯版)",
-    "jp": null,
-    "en": "Mass Effect 3 (2021)",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/26992_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/mele",
-    "SGDQ2026": {
-      "Any% (Mod)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=godaRW20tu8"
-      ]
-    }
-  },
-  "Kingdom Hearts II: Final Mix": {
-    "tw": "王國之心II Final Mix",
-    "jp": "キングダム ハーツII ファイナル ミックス",
-    "en": "Kingdom Hearts II: Final Mix",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/116910466_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/kh2fm",
-    "SGDQ2026": {
-      "Randomizer — Hitlist Co-op": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=ttJw9Wm1Bvg"
-      ]
-    }
-  },
-  "Rift of the NecroDancer": {
-    "tw": "節奏裂隙",
-    "jp": null,
-    "en": "Rift of the NecroDancer",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/28200239_IGDB.jpg",
-    "leaderboard": null,
-    "SGDQ2026": {
-      "Impossible Showcase": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=wDglIkrmnTQ"
-      ]
-    }
-  },
-  "Super Mario 64": {
-    "tw": "超級瑪利歐64",
-    "jp": "スーパーマリオ64",
-    "en": "Super Mario 64",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/2692_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/sm64",
-    "SGDQ2026": {
-      "120 Star TAS": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=9JhYbnx_h0w"
-      ]
-    }
-  },
-  "The Legend of Zelda: A Link to the Past": {
-    "tw": "薩爾達傳說 眾神的三角神力",
-    "jp": "ゼルダの伝説 神々のトライフォース",
-    "en": "The Legend of Zelda: A Link to the Past",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/9435_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/alttp",
-    "SGDQ2026": {
-      "All Dungeons (Restricted Major Glitches)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=q4vXYQeWD_Y"
-      ]
-    }
-  },
-  "BONUS GAME — Super Dram World 3": {
-    "tw": null,
-    "jp": null,
-    "en": "Super Dram World 3",
-    "boxart": "https://i.ytimg.com/vi/5x_twrg_fIE/maxresdefault.jpg",
-    "leaderboard": "https://www.speedrun.com/Super_Dram_World_3",
-    "SGDQ2026": {
-      "Any%": [
-        null,
-        "加碼遊戲 BONUS GAME 4",
-        "https://www.youtube.com/watch?v=Y1jwZekUBjo"
-      ]
-    }
-  },
-  "Clair Obscur: Expedition 33": {
-    "tw": "光與影：33 號遠征隊",
-    "jp": null,
-    "en": "Clair Obscur: Expedition 33",
-    "boxart": "https://static-cdn.jtvnw.net/ttv-boxart/36799602_IGDB.jpg",
-    "leaderboard": "https://www.speedrun.com/coe33",
-    "SGDQ2026": {
-      "Any% (Restricted)": [
-        null,
-        null,
-        "https://www.youtube.com/watch?v=E7Y0yy3UDUI"
       ]
     }
   },
